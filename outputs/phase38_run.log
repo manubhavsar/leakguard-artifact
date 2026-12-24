@@ -1,0 +1,90 @@
+loading suites...
+  73 benchmarks
+
+  [ 1] iris                   spread +0.020/-0.007   corr 0.889/0.938   (13s)
+  [ 2] wine                   spread +0.079/+0.000   corr 0.691/0.855   (16s)
+  [ 3] breast_cancer          spread +0.065/+0.007   corr 0.809/0.796   (37s)
+  [ 4] diabetes               spread +0.070/-0.007   corr 0.762/0.324   (42s)
+  [ 5] digits                 spread -0.004/-0.009   corr 0.490/0.386   (161s)
+  [ 6] california_housing     spread +0.081/-0.065   corr 0.683/0.294   (104s)
+  [ 7] covtype                spread -0.018/-0.052   corr 0.890/0.494   (162s)
+  [ 8] olivetti_faces         spread +0.040/+0.022   corr 0.745/0.327   (409s)
+  [ 9] 20newsgroups           spread -0.151/-0.035   corr 0.624/0.184   (701s)
+  [10] synthetic_control      spread +0.116/-0.178   corr 0.595/0.232   (335s)
+  [11] adult                  spread +0.027/+0.005   corr 0.575/0.322   (189s)
+  [12] credit-g               spread +0.066/+0.009   corr 0.555/0.206   (147s)
+  [13] spambase               spread -0.022/-0.040   corr 0.574/0.592   (169s)
+  [14] phoneme                spread +0.098/-0.131   corr 0.397/0.335   (179s)
+  [15] vehicle                spread +0.032/+0.024   corr 0.838/0.350   (156s)
+  [16] segment                spread -0.011/-0.047   corr 0.832/0.374   (204s)
+  [17] satimage               spread +0.019/-0.068   corr 0.909/0.727   (229s)
+  [18] optdigits              spread -0.022/-0.017   corr 0.503/0.364   (281s)
+  [19] mfeat-fourier          spread +0.115/-0.028   corr 0.574/0.271   (301s)
+  [20] wine-quality-white     spread +0.078/-0.090   corr 0.645/0.420   (265s)
+  [21] electricity            spread +0.034/-0.068   corr 0.651/0.462   (115s)
+  [22] banknote               spread +0.023/-0.014   corr 0.740/0.736   (106s)
+  [23] kc1                    spread -0.012/-0.006   corr 0.932/0.380   (104s)
+  [24] pc3                    spread +0.047/-0.004   corr 0.480/0.334   (111s)
+  [25] ilpd                   spread +0.101/+0.033   corr 0.534/0.309   (59s)
+  [26] blood-transfusion      spread +0.011/+0.024   corr 0.864/0.296   (68s)
+  [27] sonar                  spread +0.068/-0.058   corr 0.623/0.486   (22s)
+  [28] ionosphere             spread +0.045/-0.057   corr 0.562/0.466   (37s)
+  [29] waveform               spread +0.141/+0.017   corr 0.429/0.552   (176s)
+  [30] mfeat-karhunen         spread +0.130/-0.015   corr 0.478/0.280   (279s)
+  [31] mfeat-zernike          spread +0.091/+0.044   corr 0.650/0.254   (324s)
+  [32] mfeat-morphological    spread +0.002/+0.028   corr 0.703/0.376   (340s)
+  [33] mfeat-factors          spread +0.032/+0.011   corr 0.815/0.354   (268s)
+  [34] pendigits              spread +0.066/-0.043   corr 0.607/0.280   (273s)
+  [35] letter                 spread +0.079/-0.149   corr 0.503/0.349   (670s)
+  [36] wine-quality-red       spread +0.080/-0.094   corr 0.584/0.479   (235s)
+  [37] kc2                    spread -0.013/+0.000   corr 0.924/0.496   (46s)
+  [38] pc1                    spread +0.004/-0.007   corr 0.890/0.227   (95s)
+  [39] pc4                    spread +0.062/-0.003   corr 0.494/0.476   (111s)
+  [40] jm1                    spread -0.007/+0.005   corr 0.836/0.273   (109s)
+  [41] climate                spread +0.157/-0.013   corr 0.447/0.302   (54s)
+  [42] steel-plates           spread +0.035/-0.001   corr 0.541/0.372   (94s)
+  [43] qsar-biodeg            spread -0.007/-0.007   corr 0.630/0.489   (100s)
+  [44] wdbc                   spread +0.065/+0.007   corr 0.809/0.796   (59s)
+  [45] churn                  spread +0.115/-0.029   corr 0.410/0.185   (117s)
+  [46] cardiotocography       spread +0.038/+0.000   corr 0.553/0.677   (148s)
+  [47] eeg-eye-state          spread +0.057/-0.215   corr 0.759/0.183   (69s)
+  [48] madelon                spread -0.002/-0.249   corr 0.413/0.240   (88s)
+  [49] scene                  spread -0.020/-0.048   corr 0.669/0.311   (81s)
+  [50] musk                   spread +0.014/-0.028   corr 0.702/0.342   (74s)
+  [51] hill-valley            spread -0.106/+0.122   corr 0.943/0.064   (37s)
+  [52] ozone                  spread +0.058/-0.003   corr 0.768/0.268   (69s)
+  [53] mammography            spread +0.022/-0.004   corr 0.800/0.231   (63s)
+  [54] wall-robot             spread -0.002/-0.286   corr 0.382/0.248   (91s)
+  [55] yeast                  spread +0.081/-0.034   corr 0.514/0.230   (189s)
+  cnae-9: anchor not constructible; skipped
+  semeion: anchor not constructible; skipped
+  [56] gina                   spread -0.103/-0.130   corr 0.665/0.487   (80s)
+  [57] sylvine                spread +0.111/-0.029   corr 0.462/0.796   (68s)
+  [58] philippine             spread +0.071/-0.022   corr 0.424/0.468   (88s)
+  [59] nomao                  spread +0.003/-0.015   corr 0.687/0.662   (69s)
+  [60] vowel                  spread +0.055/-0.295   corr 0.634/0.547   (154s)
+  [61] abalone                spread +0.014/+0.046   corr 0.937/0.341   (301s)
+  [62] page-blocks            spread +0.032/-0.018   corr 0.712/0.420   (108s)
+  [63] optdigits-2            spread -0.022/+0.001   corr 0.503/0.373   (68s)
+  [64] texture                spread +0.015/+0.018   corr 0.896/0.556   (155s)
+  [65] robot-nav              spread -0.004/-0.066   corr 0.466/0.291   (34s)
+  [66] first-order            spread +0.007/-0.093   corr 0.777/0.215   (50s)
+  [67] gas-drift              spread +0.008/-0.000   corr 0.848/0.518   (124s)
+  [68] har                    spread -0.008/-0.004   corr 0.754/0.774   (152s)
+  [69] isolet                 spread +0.004/+0.001   corr 0.707/0.367   (362s)
+  [70] micro-mass             spread -0.191/-0.110   corr 0.407/0.495   (180s)
+  [71] libras                 spread +0.106/-0.064   corr 0.690/0.280   (80s)
+
+============================================================================
+method                        sep AUC              95% CI    n
+  max_abs_corr                  0.851   [0.780, 0.914]   71
+  max_mutual_info               0.574   [0.475, 0.675]   71
+  best_single_auc               0.758   [0.675, 0.833]   71
+  best_stump                    0.435   [0.324, 0.544]   71
+  linear_accuracy               0.756   [0.670, 0.837]   71
+  linear_minus_forest           0.873   [0.810, 0.929]   71
+  linear_minus_boosting         0.781   [0.706, 0.855]   71
+  family_spread                 0.807   [0.737, 0.876]   71
+  importance_concentration      0.571   [0.478, 0.666]   71
+
+wrote outputs/phase38/baselines_full.json

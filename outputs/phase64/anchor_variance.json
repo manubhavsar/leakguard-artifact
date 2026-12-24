@@ -1,0 +1,4930 @@
+{
+  "generated_at_utc": "2026-12-20T17:59:54.493973+00:00",
+  "draws": [
+    [
+      7,
+      42
+    ],
+    [
+      101,
+      1101
+    ],
+    [
+      202,
+      2202
+    ],
+    [
+      303,
+      3303
+    ],
+    [
+      404,
+      4404
+    ]
+  ],
+  "summary": {
+    "published": {
+      "entries": 40,
+      "median_sd_of_R": 0.1614,
+      "max_sd_of_R": 1.2587,
+      "entries_whose_verdict_changes": 16,
+      "entries_ever_fail": 2
+    },
+    "constructed": {
+      "entries": 40,
+      "median_sd_of_R": 0.2255,
+      "max_sd_of_R": 2.4599,
+      "entries_whose_verdict_changes": 18,
+      "entries_ever_fail": 34
+    },
+    "runtime_seconds": {
+      "median": 20.6,
+      "p90": 86.9,
+      "max": 6659.5
+    }
+  },
+  "per_entry": [
+    {
+      "dataset": "banknote",
+      "label": "published",
+      "ratio_mean": -0.5067999999999999,
+      "ratio_sd": 0.08426829178285272,
+      "verdicts": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "verdict_changes": false,
+      "ever_fail": false,
+      "draw0_verdict": "pass"
+    },
+    {
+      "dataset": "banknote",
+      "label": "constructed",
+      "ratio_mean": 0.9662199999999999,
+      "ratio_sd": 0.04911366408648413,
+      "verdicts": [
+        "fail",
+        "fail",
+        "fail",
+        "fail",
+        "fail"
+      ],
+      "verdict_changes": false,
+      "ever_fail": true,
+      "draw0_verdict": "fail"
+    },
+    {
+      "dataset": "breast_cancer",
+      "label": "published",
+      "ratio_mean": 0.1896,
+      "ratio_sd": 0.15356258224797692,
+      "verdicts": [
+        "pass",
+        "inconclusive",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "verdict_changes": true,
+      "ever_fail": false,
+      "draw0_verdict": "pass"
+    },
+    {
+      "dataset": "breast_cancer",
+      "label": "constructed",
+      "ratio_mean": 1.676875,
+      "ratio_sd": 0.573522126135223,
+      "verdicts": [
+        "fail",
+        "inconclusive",
+        "fail",
+        "fail",
+        "fail"
+      ],
+      "verdict_changes": true,
+      "ever_fail": true,
+      "draw0_verdict": "fail"
+    },
+    {
+      "dataset": "adult",
+      "label": "published",
+      "ratio_mean": 0.11666000000000001,
+      "ratio_sd": 0.047609956941799474,
+      "verdicts": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "verdict_changes": false,
+      "ever_fail": false,
+      "draw0_verdict": "pass"
+    },
+    {
+      "dataset": "adult",
+      "label": "constructed",
+      "ratio_mean": 0.6678,
+      "ratio_sd": 0.15157070957147356,
+      "verdicts": [
+        "fail",
+        "warn",
+        "warn",
+        "warn",
+        "warn"
+      ],
+      "verdict_changes": true,
+      "ever_fail": true,
+      "draw0_verdict": "fail"
+    },
+    {
+      "dataset": "diabetes",
+      "label": "published",
+      "ratio_mean": -0.00494,
+      "ratio_sd": 0.21418985270082241,
+      "verdicts": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "verdict_changes": false,
+      "ever_fail": false,
+      "draw0_verdict": "pass"
+    },
+    {
+      "dataset": "diabetes",
+      "label": "constructed",
+      "ratio_mean": 1.2200799999999998,
+      "ratio_sd": 0.39549257515154435,
+      "verdicts": [
+        "fail",
+        "fail",
+        "fail",
+        "fail",
+        "fail"
+      ],
+      "verdict_changes": false,
+      "ever_fail": true,
+      "draw0_verdict": "fail"
+    },
+    {
+      "dataset": "credit-g",
+      "label": "published",
+      "ratio_mean": 0.07302,
+      "ratio_sd": 0.0786584197654644,
+      "verdicts": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "verdict_changes": false,
+      "ever_fail": false,
+      "draw0_verdict": "pass"
+    },
+    {
+      "dataset": "credit-g",
+      "label": "constructed",
+      "ratio_mean": 1.1518799999999998,
+      "ratio_sd": 0.19163756677645435,
+      "verdicts": [
+        "fail",
+        "fail",
+        "fail",
+        "fail",
+        "fail"
+      ],
+      "verdict_changes": false,
+      "ever_fail": true,
+      "draw0_verdict": "fail"
+    },
+    {
+      "dataset": "climate",
+      "label": "published",
+      "ratio_mean": -0.038560000000000004,
+      "ratio_sd": 0.03156347572749237,
+      "verdicts": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "verdict_changes": false,
+      "ever_fail": false,
+      "draw0_verdict": "pass"
+    },
+    {
+      "dataset": "climate",
+      "label": "constructed",
+      "ratio_mean": 0.9930999999999999,
+      "ratio_sd": 0.08938478617751455,
+      "verdicts": [
+        "fail",
+        "fail",
+        "fail",
+        "fail",
+        "fail"
+      ],
+      "verdict_changes": false,
+      "ever_fail": true,
+      "draw0_verdict": "fail"
+    },
+    {
+      "dataset": "california_housing",
+      "label": "published",
+      "ratio_mean": -0.94466,
+      "ratio_sd": 0.15877705438759096,
+      "verdicts": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "verdict_changes": false,
+      "ever_fail": false,
+      "draw0_verdict": "pass"
+    },
+    {
+      "dataset": "california_housing",
+      "label": "constructed",
+      "ratio_mean": 1.20282,
+      "ratio_sd": 0.12751459524305442,
+      "verdicts": [
+        "fail",
+        "fail",
+        "fail",
+        "fail",
+        "fail"
+      ],
+      "verdict_changes": false,
+      "ever_fail": true,
+      "draw0_verdict": "fail"
+    },
+    {
+      "dataset": "churn",
+      "label": "published",
+      "ratio_mean": -0.37088,
+      "ratio_sd": 0.06301779113869352,
+      "verdicts": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "verdict_changes": false,
+      "ever_fail": false,
+      "draw0_verdict": "pass"
+    },
+    {
+      "dataset": "churn",
+      "label": "constructed",
+      "ratio_mean": 1.4345599999999998,
+      "ratio_sd": 0.2529938694909424,
+      "verdicts": [
+        "fail",
+        "fail",
+        "fail",
+        "fail",
+        "fail"
+      ],
+      "verdict_changes": false,
+      "ever_fail": true,
+      "draw0_verdict": "fail"
+    },
+    {
+      "dataset": "ilpd",
+      "label": "published",
+      "ratio_mean": 0.39372,
+      "ratio_sd": 0.2707009918711049,
+      "verdicts": [
+        "warn",
+        "warn",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "verdict_changes": true,
+      "ever_fail": false,
+      "draw0_verdict": "warn"
+    },
+    {
+      "dataset": "ilpd",
+      "label": "constructed",
+      "ratio_mean": 2.3499799999999995,
+      "ratio_sd": 1.4736842528167284,
+      "verdicts": [
+        "fail",
+        "fail",
+        "fail",
+        "fail",
+        "fail"
+      ],
+      "verdict_changes": false,
+      "ever_fail": true,
+      "draw0_verdict": "fail"
+    },
+    {
+      "dataset": "ionosphere",
+      "label": "published",
+      "ratio_mean": -2.1236,
+      "ratio_sd": 0.8210923943138191,
+      "verdicts": [
+        "pass",
+        "pass",
+        "inconclusive",
+        "inconclusive",
+        "inconclusive"
+      ],
+      "verdict_changes": true,
+      "ever_fail": false,
+      "draw0_verdict": "pass"
+    },
+    {
+      "dataset": "ionosphere",
+      "label": "constructed",
+      "ratio_mean": 2.9668,
+      "ratio_sd": 2.4598830703917614,
+      "verdicts": [
+        "fail",
+        "fail",
+        "inconclusive",
+        "inconclusive",
+        "inconclusive"
+      ],
+      "verdict_changes": true,
+      "ever_fail": true,
+      "draw0_verdict": "fail"
+    },
+    {
+      "dataset": "iris",
+      "label": "published",
+      "ratio_mean": -0.04582499999999999,
+      "ratio_sd": 0.3292360690548146,
+      "verdicts": [
+        "pass",
+        "pass",
+        "inconclusive",
+        "pass",
+        "pass"
+      ],
+      "verdict_changes": true,
+      "ever_fail": false,
+      "draw0_verdict": "pass"
+    },
+    {
+      "dataset": "iris",
+      "label": "constructed",
+      "ratio_mean": 0.5125,
+      "ratio_sd": 0.5921359641163506,
+      "verdicts": [
+        "fail",
+        "pass",
+        "inconclusive",
+        "pass",
+        "fail"
+      ],
+      "verdict_changes": true,
+      "ever_fail": true,
+      "draw0_verdict": "fail"
+    },
+    {
+      "dataset": "electricity",
+      "label": "published",
+      "ratio_mean": -1.8747399999999999,
+      "ratio_sd": 0.21091634123509725,
+      "verdicts": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "verdict_changes": false,
+      "ever_fail": false,
+      "draw0_verdict": "pass"
+    },
+    {
+      "dataset": "electricity",
+      "label": "constructed",
+      "ratio_mean": 0.97438,
+      "ratio_sd": 0.07488542581837938,
+      "verdicts": [
+        "fail",
+        "fail",
+        "fail",
+        "fail",
+        "fail"
+      ],
+      "verdict_changes": false,
+      "ever_fail": true,
+      "draw0_verdict": "fail"
+    },
+    {
+      "dataset": "eeg-eye-state",
+      "label": "published",
+      "ratio_mean": -5.719125,
+      "ratio_sd": 1.213829330054271,
+      "verdicts": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "inconclusive"
+      ],
+      "verdict_changes": true,
+      "ever_fail": false,
+      "draw0_verdict": "pass"
+    },
+    {
+      "dataset": "eeg-eye-state",
+      "label": "constructed",
+      "ratio_mean": 1.44415,
+      "ratio_sd": 0.3391282205892042,
+      "verdicts": [
+        "fail",
+        "fail",
+        "fail",
+        "fail",
+        "inconclusive"
+      ],
+      "verdict_changes": true,
+      "ever_fail": true,
+      "draw0_verdict": "fail"
+    },
+    {
+      "dataset": "digits",
+      "label": "published",
+      "ratio_mean": -0.28907499999999997,
+      "ratio_sd": 0.07952284263027826,
+      "verdicts": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "inconclusive"
+      ],
+      "verdict_changes": true,
+      "ever_fail": false,
+      "draw0_verdict": "pass"
+    },
+    {
+      "dataset": "digits",
+      "label": "constructed",
+      "ratio_mean": -0.046049999999999994,
+      "ratio_sd": 0.0897364474447256,
+      "verdicts": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "inconclusive"
+      ],
+      "verdict_changes": true,
+      "ever_fail": false,
+      "draw0_verdict": "pass"
+    },
+    {
+      "dataset": "libras",
+      "label": "published",
+      "ratio_mean": -0.7225400000000001,
+      "ratio_sd": 0.34392833265085915,
+      "verdicts": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "verdict_changes": false,
+      "ever_fail": false,
+      "draw0_verdict": "pass"
+    },
+    {
+      "dataset": "libras",
+      "label": "constructed",
+      "ratio_mean": 1.74576,
+      "ratio_sd": 0.6852242939359345,
+      "verdicts": [
+        "fail",
+        "fail",
+        "fail",
+        "fail",
+        "fail"
+      ],
+      "verdict_changes": false,
+      "ever_fail": true,
+      "draw0_verdict": "fail"
+    },
+    {
+      "dataset": "letter",
+      "label": "published",
+      "ratio_mean": -2.61528,
+      "ratio_sd": 0.3335578690422398,
+      "verdicts": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "verdict_changes": false,
+      "ever_fail": false,
+      "draw0_verdict": "pass"
+    },
+    {
+      "dataset": "letter",
+      "label": "constructed",
+      "ratio_mean": 1.41628,
+      "ratio_sd": 0.15376412780619544,
+      "verdicts": [
+        "fail",
+        "fail",
+        "fail",
+        "fail",
+        "fail"
+      ],
+      "verdict_changes": false,
+      "ever_fail": true,
+      "draw0_verdict": "fail"
+    },
+    {
+      "dataset": "mfeat-zernike",
+      "label": "published",
+      "ratio_mean": 0.8477600000000001,
+      "ratio_sd": 0.3247836710796896,
+      "verdicts": [
+        "warn",
+        "fail",
+        "warn",
+        "fail",
+        "warn"
+      ],
+      "verdict_changes": true,
+      "ever_fail": true,
+      "draw0_verdict": "warn"
+    },
+    {
+      "dataset": "mfeat-zernike",
+      "label": "constructed",
+      "ratio_mean": 1.8320999999999998,
+      "ratio_sd": 0.6708962624728207,
+      "verdicts": [
+        "fail",
+        "fail",
+        "fail",
+        "fail",
+        "fail"
+      ],
+      "verdict_changes": false,
+      "ever_fail": true,
+      "draw0_verdict": "fail"
+    },
+    {
+      "dataset": "mfeat-karhunen",
+      "label": "published",
+      "ratio_mean": -0.14240000000000003,
+      "ratio_sd": 0.022843270343801472,
+      "verdicts": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "verdict_changes": false,
+      "ever_fail": false,
+      "draw0_verdict": "pass"
+    },
+    {
+      "dataset": "mfeat-karhunen",
+      "label": "constructed",
+      "ratio_mean": 1.3175400000000002,
+      "ratio_sd": 0.0770448440844681,
+      "verdicts": [
+        "fail",
+        "fail",
+        "fail",
+        "fail",
+        "fail"
+      ],
+      "verdict_changes": false,
+      "ever_fail": true,
+      "draw0_verdict": "fail"
+    },
+    {
+      "dataset": "mfeat-fourier",
+      "label": "published",
+      "ratio_mean": -0.42806,
+      "ratio_sd": 0.12050397503817044,
+      "verdicts": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "verdict_changes": false,
+      "ever_fail": false,
+      "draw0_verdict": "pass"
+    },
+    {
+      "dataset": "mfeat-fourier",
+      "label": "constructed",
+      "ratio_mean": 1.89946,
+      "ratio_sd": 0.3479489373456973,
+      "verdicts": [
+        "fail",
+        "fail",
+        "fail",
+        "fail",
+        "fail"
+      ],
+      "verdict_changes": false,
+      "ever_fail": true,
+      "draw0_verdict": "fail"
+    },
+    {
+      "dataset": "page-blocks",
+      "label": "published",
+      "ratio_mean": -0.5878333333333333,
+      "ratio_sd": 0.16973044315423597,
+      "verdicts": [
+        "pass",
+        "inconclusive",
+        "inconclusive",
+        "pass",
+        "pass"
+      ],
+      "verdict_changes": true,
+      "ever_fail": false,
+      "draw0_verdict": "pass"
+    },
+    {
+      "dataset": "page-blocks",
+      "label": "constructed",
+      "ratio_mean": 1.0773333333333335,
+      "ratio_sd": 0.26204465904370833,
+      "verdicts": [
+        "fail",
+        "inconclusive",
+        "inconclusive",
+        "fail",
+        "fail"
+      ],
+      "verdict_changes": true,
+      "ever_fail": true,
+      "draw0_verdict": "fail"
+    },
+    {
+      "dataset": "pendigits",
+      "label": "published",
+      "ratio_mean": -0.90626,
+      "ratio_sd": 0.10257099005079359,
+      "verdicts": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "verdict_changes": false,
+      "ever_fail": false,
+      "draw0_verdict": "pass"
+    },
+    {
+      "dataset": "pendigits",
+      "label": "constructed",
+      "ratio_mean": 1.4585000000000001,
+      "ratio_sd": 0.11553244133142863,
+      "verdicts": [
+        "fail",
+        "fail",
+        "fail",
+        "fail",
+        "fail"
+      ],
+      "verdict_changes": false,
+      "ever_fail": true,
+      "draw0_verdict": "fail"
+    },
+    {
+      "dataset": "mfeat-factors",
+      "label": "published",
+      "ratio_mean": 0.1663,
+      "ratio_sd": 0.1052134734717945,
+      "verdicts": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "verdict_changes": false,
+      "ever_fail": false,
+      "draw0_verdict": "pass"
+    },
+    {
+      "dataset": "mfeat-factors",
+      "label": "constructed",
+      "ratio_mean": 0.8914799999999999,
+      "ratio_sd": 0.3833236582837016,
+      "verdicts": [
+        "fail",
+        "fail",
+        "pass",
+        "warn",
+        "fail"
+      ],
+      "verdict_changes": true,
+      "ever_fail": true,
+      "draw0_verdict": "fail"
+    },
+    {
+      "dataset": "ozone",
+      "label": "published",
+      "ratio_mean": -0.1276,
+      "ratio_sd": 0.08877223665088091,
+      "verdicts": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "verdict_changes": false,
+      "ever_fail": false,
+      "draw0_verdict": "pass"
+    },
+    {
+      "dataset": "ozone",
+      "label": "constructed",
+      "ratio_mean": 1.3454799999999998,
+      "ratio_sd": 0.3458450838164394,
+      "verdicts": [
+        "fail",
+        "fail",
+        "fail",
+        "fail",
+        "fail"
+      ],
+      "verdict_changes": false,
+      "ever_fail": true,
+      "draw0_verdict": "fail"
+    },
+    {
+      "dataset": "phoneme",
+      "label": "published",
+      "ratio_mean": -1.9535,
+      "ratio_sd": 0.22235579596673433,
+      "verdicts": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "verdict_changes": false,
+      "ever_fail": false,
+      "draw0_verdict": "pass"
+    },
+    {
+      "dataset": "phoneme",
+      "label": "constructed",
+      "ratio_mean": 1.48326,
+      "ratio_sd": 0.11838176802193821,
+      "verdicts": [
+        "fail",
+        "fail",
+        "fail",
+        "fail",
+        "fail"
+      ],
+      "verdict_changes": false,
+      "ever_fail": true,
+      "draw0_verdict": "fail"
+    },
+    {
+      "dataset": "steel-plates",
+      "label": "published",
+      "ratio_mean": -0.020133333333333333,
+      "ratio_sd": 0.007584413842435902,
+      "verdicts": [
+        "pass",
+        "inconclusive",
+        "pass",
+        "pass",
+        "inconclusive"
+      ],
+      "verdict_changes": true,
+      "ever_fail": false,
+      "draw0_verdict": "pass"
+    },
+    {
+      "dataset": "steel-plates",
+      "label": "constructed",
+      "ratio_mean": 1.0278,
+      "ratio_sd": 0.21272519831933406,
+      "verdicts": [
+        "fail",
+        "inconclusive",
+        "fail",
+        "fail",
+        "inconclusive"
+      ],
+      "verdict_changes": true,
+      "ever_fail": true,
+      "draw0_verdict": "fail"
+    },
+    {
+      "dataset": "vehicle",
+      "label": "published",
+      "ratio_mean": 0.4431999999999999,
+      "ratio_sd": 0.3160717086358727,
+      "verdicts": [
+        "warn",
+        "warn",
+        "pass",
+        "pass",
+        "fail"
+      ],
+      "verdict_changes": true,
+      "ever_fail": true,
+      "draw0_verdict": "warn"
+    },
+    {
+      "dataset": "vehicle",
+      "label": "constructed",
+      "ratio_mean": 0.5515599999999999,
+      "ratio_sd": 0.1406633854277651,
+      "verdicts": [
+        "warn",
+        "warn",
+        "warn",
+        "pass",
+        "pass"
+      ],
+      "verdict_changes": true,
+      "ever_fail": false,
+      "draw0_verdict": "warn"
+    },
+    {
+      "dataset": "sylvine",
+      "label": "published",
+      "ratio_mean": -0.36764,
+      "ratio_sd": 0.04426186846485358,
+      "verdicts": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "verdict_changes": false,
+      "ever_fail": false,
+      "draw0_verdict": "pass"
+    },
+    {
+      "dataset": "sylvine",
+      "label": "constructed",
+      "ratio_mean": 1.31006,
+      "ratio_sd": 0.2345286400421066,
+      "verdicts": [
+        "fail",
+        "fail",
+        "fail",
+        "fail",
+        "fail"
+      ],
+      "verdict_changes": false,
+      "ever_fail": true,
+      "draw0_verdict": "fail"
+    },
+    {
+      "dataset": "synthetic_control",
+      "label": "published",
+      "ratio_mean": -1.5388199999999999,
+      "ratio_sd": 0.1977247253127438,
+      "verdicts": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "verdict_changes": false,
+      "ever_fail": false,
+      "draw0_verdict": "pass"
+    },
+    {
+      "dataset": "synthetic_control",
+      "label": "constructed",
+      "ratio_mean": 0.98834,
+      "ratio_sd": 0.12959783177198608,
+      "verdicts": [
+        "fail",
+        "fail",
+        "fail",
+        "fail",
+        "fail"
+      ],
+      "verdict_changes": false,
+      "ever_fail": true,
+      "draw0_verdict": "fail"
+    },
+    {
+      "dataset": "vowel",
+      "label": "published",
+      "ratio_mean": -4.73972,
+      "ratio_sd": 1.2587283471821868,
+      "verdicts": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "verdict_changes": false,
+      "ever_fail": false,
+      "draw0_verdict": "pass"
+    },
+    {
+      "dataset": "vowel",
+      "label": "constructed",
+      "ratio_mean": 0.8697800000000001,
+      "ratio_sd": 0.17551187139336186,
+      "verdicts": [
+        "warn",
+        "warn",
+        "fail",
+        "fail",
+        "fail"
+      ],
+      "verdict_changes": true,
+      "ever_fail": true,
+      "draw0_verdict": "warn"
+    },
+    {
+      "dataset": "wine",
+      "label": "published",
+      "ratio_mean": -0.05374000000000001,
+      "ratio_sd": 0.10344734409350488,
+      "verdicts": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "verdict_changes": false,
+      "ever_fail": false,
+      "draw0_verdict": "pass"
+    },
+    {
+      "dataset": "wine",
+      "label": "constructed",
+      "ratio_mean": 1.1098199999999998,
+      "ratio_sd": 0.37840427719569975,
+      "verdicts": [
+        "fail",
+        "fail",
+        "fail",
+        "fail",
+        "warn"
+      ],
+      "verdict_changes": true,
+      "ever_fail": true,
+      "draw0_verdict": "fail"
+    },
+    {
+      "dataset": "wdbc",
+      "label": "published",
+      "ratio_mean": 0.1896,
+      "ratio_sd": 0.15356258224797692,
+      "verdicts": [
+        "pass",
+        "inconclusive",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "verdict_changes": true,
+      "ever_fail": false,
+      "draw0_verdict": "pass"
+    },
+    {
+      "dataset": "wdbc",
+      "label": "constructed",
+      "ratio_mean": 1.676875,
+      "ratio_sd": 0.573522126135223,
+      "verdicts": [
+        "fail",
+        "inconclusive",
+        "fail",
+        "fail",
+        "fail"
+      ],
+      "verdict_changes": true,
+      "ever_fail": true,
+      "draw0_verdict": "fail"
+    },
+    {
+      "dataset": "wine-quality-red",
+      "label": "published",
+      "ratio_mean": -1.6898,
+      "ratio_sd": 0.19037706006764574,
+      "verdicts": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "verdict_changes": false,
+      "ever_fail": false,
+      "draw0_verdict": "pass"
+    },
+    {
+      "dataset": "wine-quality-red",
+      "label": "constructed",
+      "ratio_mean": 1.3335399999999997,
+      "ratio_sd": 0.21650039953773753,
+      "verdicts": [
+        "fail",
+        "fail",
+        "fail",
+        "fail",
+        "fail"
+      ],
+      "verdict_changes": false,
+      "ever_fail": true,
+      "draw0_verdict": "fail"
+    },
+    {
+      "dataset": "wine-quality-white",
+      "label": "published",
+      "ratio_mean": -1.7436,
+      "ratio_sd": 0.3545938239732891,
+      "verdicts": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "verdict_changes": false,
+      "ever_fail": false,
+      "draw0_verdict": "pass"
+    },
+    {
+      "dataset": "wine-quality-white",
+      "label": "constructed",
+      "ratio_mean": 1.41486,
+      "ratio_sd": 0.29426864936652697,
+      "verdicts": [
+        "fail",
+        "fail",
+        "fail",
+        "fail",
+        "fail"
+      ],
+      "verdict_changes": false,
+      "ever_fail": true,
+      "draw0_verdict": "fail"
+    },
+    {
+      "dataset": "yeast",
+      "label": "published",
+      "ratio_mean": -0.47126,
+      "ratio_sd": 0.1529846822397589,
+      "verdicts": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "verdict_changes": false,
+      "ever_fail": false,
+      "draw0_verdict": "pass"
+    },
+    {
+      "dataset": "yeast",
+      "label": "constructed",
+      "ratio_mean": 1.2627000000000002,
+      "ratio_sd": 0.3669111813504734,
+      "verdicts": [
+        "fail",
+        "fail",
+        "fail",
+        "fail",
+        "fail"
+      ],
+      "verdict_changes": false,
+      "ever_fail": true,
+      "draw0_verdict": "fail"
+    },
+    {
+      "dataset": "waveform",
+      "label": "published",
+      "ratio_mean": 0.0985,
+      "ratio_sd": 0.04914504044153387,
+      "verdicts": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "verdict_changes": false,
+      "ever_fail": false,
+      "draw0_verdict": "pass"
+    },
+    {
+      "dataset": "waveform",
+      "label": "constructed",
+      "ratio_mean": 1.4460000000000002,
+      "ratio_sd": 0.1333911541294999,
+      "verdicts": [
+        "fail",
+        "fail",
+        "fail",
+        "fail",
+        "fail"
+      ],
+      "verdict_changes": false,
+      "ever_fail": true,
+      "draw0_verdict": "fail"
+    },
+    {
+      "dataset": "philippine",
+      "label": "published",
+      "ratio_mean": -0.8397666666666668,
+      "ratio_sd": 0.1779964138215524,
+      "verdicts": [
+        "pass",
+        "inconclusive",
+        "pass",
+        "inconclusive",
+        "pass"
+      ],
+      "verdict_changes": true,
+      "ever_fail": false,
+      "draw0_verdict": "pass"
+    },
+    {
+      "dataset": "philippine",
+      "label": "constructed",
+      "ratio_mean": 2.326366666666667,
+      "ratio_sd": 0.6940243895810386,
+      "verdicts": [
+        "fail",
+        "inconclusive",
+        "fail",
+        "inconclusive",
+        "fail"
+      ],
+      "verdict_changes": true,
+      "ever_fail": true,
+      "draw0_verdict": "fail"
+    },
+    {
+      "dataset": "isolet",
+      "label": "published",
+      "ratio_mean": 0.0247,
+      "ratio_sd": null,
+      "verdicts": [
+        "pass",
+        "inconclusive",
+        "inconclusive",
+        "inconclusive",
+        "inconclusive"
+      ],
+      "verdict_changes": true,
+      "ever_fail": false,
+      "draw0_verdict": "pass"
+    },
+    {
+      "dataset": "isolet",
+      "label": "constructed",
+      "ratio_mean": 0.1235,
+      "ratio_sd": null,
+      "verdicts": [
+        "pass",
+        "inconclusive",
+        "inconclusive",
+        "inconclusive",
+        "inconclusive"
+      ],
+      "verdict_changes": true,
+      "ever_fail": false,
+      "draw0_verdict": "pass"
+    },
+    {
+      "dataset": "qsar-biodeg",
+      "label": "published",
+      "ratio_mean": -0.08926666666666666,
+      "ratio_sd": 0.16402470342400663,
+      "verdicts": [
+        "pass",
+        "inconclusive",
+        "inconclusive",
+        "pass",
+        "pass"
+      ],
+      "verdict_changes": true,
+      "ever_fail": false,
+      "draw0_verdict": "pass"
+    },
+    {
+      "dataset": "qsar-biodeg",
+      "label": "constructed",
+      "ratio_mean": -0.16766666666666666,
+      "ratio_sd": 0.1667856808402128,
+      "verdicts": [
+        "pass",
+        "inconclusive",
+        "inconclusive",
+        "pass",
+        "pass"
+      ],
+      "verdict_changes": true,
+      "ever_fail": false,
+      "draw0_verdict": "pass"
+    },
+    {
+      "dataset": "segment",
+      "label": "published",
+      "ratio_mean": -1.8611,
+      "ratio_sd": 0.49101494885593855,
+      "verdicts": [
+        "pass",
+        "inconclusive",
+        "inconclusive",
+        "pass",
+        "inconclusive"
+      ],
+      "verdict_changes": true,
+      "ever_fail": false,
+      "draw0_verdict": "pass"
+    },
+    {
+      "dataset": "segment",
+      "label": "constructed",
+      "ratio_mean": -0.44445,
+      "ratio_sd": 0.13753226894078346,
+      "verdicts": [
+        "pass",
+        "inconclusive",
+        "inconclusive",
+        "pass",
+        "inconclusive"
+      ],
+      "verdict_changes": true,
+      "ever_fail": false,
+      "draw0_verdict": "pass"
+    },
+    {
+      "dataset": "gas-drift",
+      "label": "published",
+      "ratio_mean": -0.0169,
+      "ratio_sd": null,
+      "verdicts": [
+        "pass",
+        "inconclusive",
+        "inconclusive",
+        "inconclusive",
+        "inconclusive"
+      ],
+      "verdict_changes": true,
+      "ever_fail": false,
+      "draw0_verdict": "pass"
+    },
+    {
+      "dataset": "gas-drift",
+      "label": "constructed",
+      "ratio_mean": 0.322,
+      "ratio_sd": null,
+      "verdicts": [
+        "pass",
+        "inconclusive",
+        "inconclusive",
+        "inconclusive",
+        "inconclusive"
+      ],
+      "verdict_changes": true,
+      "ever_fail": false,
+      "draw0_verdict": "pass"
+    }
+  ],
+  "rows": [
+    {
+      "dataset": "banknote",
+      "status": "ok",
+      "n": 1372,
+      "p": 4,
+      "published": [
+        {
+          "anchor_seed": 7,
+          "cv_seed": 42,
+          "verdict": "pass",
+          "ratio": -0.6128,
+          "anchor_spread": 0.0226,
+          "seconds": 9.5
+        },
+        {
+          "anchor_seed": 101,
+          "cv_seed": 1101,
+          "verdict": "pass",
+          "ratio": -0.4863,
+          "anchor_spread": 0.027,
+          "seconds": 9.9
+        },
+        {
+          "anchor_seed": 202,
+          "cv_seed": 2202,
+          "verdict": "pass",
+          "ratio": -0.4078,
+          "anchor_spread": 0.0357,
+          "seconds": 10.1
+        },
+        {
+          "anchor_seed": 303,
+          "cv_seed": 3303,
+          "verdict": "pass",
+          "ratio": -0.455,
+          "anchor_spread": 0.0321,
+          "seconds": 10.1
+        },
+        {
+          "anchor_seed": 404,
+          "cv_seed": 4404,
+          "verdict": "pass",
+          "ratio": -0.5721,
+          "anchor_spread": 0.0255,
+          "seconds": 10.1
+        }
+      ],
+      "constructed": [
+        {
+          "anchor_seed": 7,
+          "cv_seed": 42,
+          "verdict": "fail",
+          "ratio": 1.0,
+          "anchor_spread": 0.0226,
+          "seconds": 11.1
+        },
+        {
+          "anchor_seed": 101,
+          "cv_seed": 1101,
+          "verdict": "fail",
+          "ratio": 0.8922,
+          "anchor_spread": 0.027,
+          "seconds": 11.2
+        },
+        {
+          "anchor_seed": 202,
+          "cv_seed": 2202,
+          "verdict": "fail",
+          "ratio": 0.9389,
+          "anchor_spread": 0.0357,
+          "seconds": 11.2
+        },
+        {
+          "anchor_seed": 303,
+          "cv_seed": 3303,
+          "verdict": "fail",
+          "ratio": 1.0,
+          "anchor_spread": 0.0321,
+          "seconds": 11.2
+        },
+        {
+          "anchor_seed": 404,
+          "cv_seed": 4404,
+          "verdict": "fail",
+          "ratio": 1.0,
+          "anchor_spread": 0.0255,
+          "seconds": 9.8
+        }
+      ]
+    },
+    {
+      "dataset": "breast_cancer",
+      "status": "ok",
+      "n": 569,
+      "p": 30,
+      "published": [
+        {
+          "anchor_seed": 7,
+          "cv_seed": 42,
+          "verdict": "pass",
+          "ratio": 0.1742,
+          "anchor_spread": 0.0405,
+          "seconds": 9.8
+        },
+        {
+          "anchor_seed": 101,
+          "cv_seed": 1101,
+          "verdict": "inconclusive",
+          "ratio": null,
+          "anchor_spread": 0.0193,
+          "seconds": 10.1
+        },
+        {
+          "anchor_seed": 202,
+          "cv_seed": 2202,
+          "verdict": "pass",
+          "ratio": 0.0,
+          "anchor_spread": 0.0563,
+          "seconds": 10.5
+        },
+        {
+          "anchor_seed": 303,
+          "cv_seed": 3303,
+          "verdict": "pass",
+          "ratio": 0.2098,
+          "anchor_spread": 0.0333,
+          "seconds": 10.5
+        },
+        {
+          "anchor_seed": 404,
+          "cv_seed": 4404,
+          "verdict": "pass",
+          "ratio": 0.3744,
+          "anchor_spread": 0.0422,
+          "seconds": 10.6
+        }
+      ],
+      "constructed": [
+        {
+          "anchor_seed": 7,
+          "cv_seed": 42,
+          "verdict": "fail",
+          "ratio": 1.6059,
+          "anchor_spread": 0.0405,
+          "seconds": 11.4
+        },
+        {
+          "anchor_seed": 101,
+          "cv_seed": 1101,
+          "verdict": "inconclusive",
+          "ratio": null,
+          "anchor_spread": 0.0193,
+          "seconds": 11.9
+        },
+        {
+          "anchor_seed": 202,
+          "cv_seed": 2202,
+          "verdict": "fail",
+          "ratio": 1.1236,
+          "anchor_spread": 0.0563,
+          "seconds": 11.8
+        },
+        {
+          "anchor_seed": 303,
+          "cv_seed": 3303,
+          "verdict": "fail",
+          "ratio": 2.4793,
+          "anchor_spread": 0.0333,
+          "seconds": 11.3
+        },
+        {
+          "anchor_seed": 404,
+          "cv_seed": 4404,
+          "verdict": "fail",
+          "ratio": 1.4987,
+          "anchor_spread": 0.0422,
+          "seconds": 9.7
+        }
+      ]
+    },
+    {
+      "dataset": "adult",
+      "status": "ok",
+      "n": 2500,
+      "p": 6,
+      "published": [
+        {
+          "anchor_seed": 7,
+          "cv_seed": 42,
+          "verdict": "pass",
+          "ratio": 0.16,
+          "anchor_spread": 0.03,
+          "seconds": 11.8
+        },
+        {
+          "anchor_seed": 101,
+          "cv_seed": 1101,
+          "verdict": "pass",
+          "ratio": 0.1743,
+          "anchor_spread": 0.0436,
+          "seconds": 12.4
+        },
+        {
+          "anchor_seed": 202,
+          "cv_seed": 2202,
+          "verdict": "pass",
+          "ratio": 0.1,
+          "anchor_spread": 0.048,
+          "seconds": 12.6
+        },
+        {
+          "anchor_seed": 303,
+          "cv_seed": 3303,
+          "verdict": "pass",
+          "ratio": 0.0704,
+          "anchor_spread": 0.0568,
+          "seconds": 12.7
+        },
+        {
+          "anchor_seed": 404,
+          "cv_seed": 4404,
+          "verdict": "pass",
+          "ratio": 0.0786,
+          "anchor_spread": 0.056,
+          "seconds": 12.7
+        }
+      ],
+      "constructed": [
+        {
+          "anchor_seed": 7,
+          "cv_seed": 42,
+          "verdict": "fail",
+          "ratio": 0.9067,
+          "anchor_spread": 0.03,
+          "seconds": 13.2
+        },
+        {
+          "anchor_seed": 101,
+          "cv_seed": 1101,
+          "verdict": "warn",
+          "ratio": 0.7248,
+          "anchor_spread": 0.0436,
+          "seconds": 13.3
+        },
+        {
+          "anchor_seed": 202,
+          "cv_seed": 2202,
+          "verdict": "warn",
+          "ratio": 0.6083,
+          "anchor_spread": 0.048,
+          "seconds": 12.7
+        },
+        {
+          "anchor_seed": 303,
+          "cv_seed": 3303,
+          "verdict": "warn",
+          "ratio": 0.5563,
+          "anchor_spread": 0.0568,
+          "seconds": 11.4
+        },
+        {
+          "anchor_seed": 404,
+          "cv_seed": 4404,
+          "verdict": "warn",
+          "ratio": 0.5429,
+          "anchor_spread": 0.056,
+          "seconds": 11.4
+        }
+      ]
+    },
+    {
+      "dataset": "diabetes",
+      "status": "ok",
+      "n": 442,
+      "p": 10,
+      "published": [
+        {
+          "anchor_seed": 7,
+          "cv_seed": 42,
+          "verdict": "pass",
+          "ratio": -0.1793,
+          "anchor_spread": 0.0385,
+          "seconds": 5.7
+        },
+        {
+          "anchor_seed": 101,
+          "cv_seed": 1101,
+          "verdict": "pass",
+          "ratio": 0.0532,
+          "anchor_spread": 0.0859,
+          "seconds": 5.9
+        },
+        {
+          "anchor_seed": 202,
+          "cv_seed": 2202,
+          "verdict": "pass",
+          "ratio": -0.1014,
+          "anchor_spread": 0.0904,
+          "seconds": 5.8
+        },
+        {
+          "anchor_seed": 303,
+          "cv_seed": 3303,
+          "verdict": "pass",
+          "ratio": -0.1413,
+          "anchor_spread": 0.0792,
+          "seconds": 5.8
+        },
+        {
+          "anchor_seed": 404,
+          "cv_seed": 4404,
+          "verdict": "pass",
+          "ratio": 0.3441,
+          "anchor_spread": 0.052,
+          "seconds": 5.7
+        }
+      ],
+      "constructed": [
+        {
+          "anchor_seed": 7,
+          "cv_seed": 42,
+          "verdict": "fail",
+          "ratio": 1.8214,
+          "anchor_spread": 0.0385,
+          "seconds": 5.6
+        },
+        {
+          "anchor_seed": 101,
+          "cv_seed": 1101,
+          "verdict": "fail",
+          "ratio": 0.898,
+          "anchor_spread": 0.0859,
+          "seconds": 5.7
+        },
+        {
+          "anchor_seed": 202,
+          "cv_seed": 2202,
+          "verdict": "fail",
+          "ratio": 0.8743,
+          "anchor_spread": 0.0904,
+          "seconds": 5.8
+        },
+        {
+          "anchor_seed": 303,
+          "cv_seed": 3303,
+          "verdict": "fail",
+          "ratio": 1.1145,
+          "anchor_spread": 0.0792,
+          "seconds": 5.7
+        },
+        {
+          "anchor_seed": 404,
+          "cv_seed": 4404,
+          "verdict": "fail",
+          "ratio": 1.3922,
+          "anchor_spread": 0.052,
+          "seconds": 5.7
+        }
+      ]
+    },
+    {
+      "dataset": "credit-g",
+      "status": "ok",
+      "n": 1000,
+      "p": 7,
+      "published": [
+        {
+          "anchor_seed": 7,
+          "cv_seed": 42,
+          "verdict": "pass",
+          "ratio": 0.1525,
+          "anchor_spread": 0.059,
+          "seconds": 7.0
+        },
+        {
+          "anchor_seed": 101,
+          "cv_seed": 1101,
+          "verdict": "pass",
+          "ratio": 0.0169,
+          "anchor_spread": 0.059,
+          "seconds": 7.0
+        },
+        {
+          "anchor_seed": 202,
+          "cv_seed": 2202,
+          "verdict": "pass",
+          "ratio": 0.1154,
+          "anchor_spread": 0.052,
+          "seconds": 7.1
+        },
+        {
+          "anchor_seed": 303,
+          "cv_seed": 3303,
+          "verdict": "pass",
+          "ratio": 0.1154,
+          "anchor_spread": 0.078,
+          "seconds": 7.3
+        },
+        {
+          "anchor_seed": 404,
+          "cv_seed": 4404,
+          "verdict": "pass",
+          "ratio": -0.0351,
+          "anchor_spread": 0.057,
+          "seconds": 7.3
+        }
+      ],
+      "constructed": [
+        {
+          "anchor_seed": 7,
+          "cv_seed": 42,
+          "verdict": "fail",
+          "ratio": 1.1186,
+          "anchor_spread": 0.059,
+          "seconds": 7.7
+        },
+        {
+          "anchor_seed": 101,
+          "cv_seed": 1101,
+          "verdict": "fail",
+          "ratio": 1.1695,
+          "anchor_spread": 0.059,
+          "seconds": 7.7
+        },
+        {
+          "anchor_seed": 202,
+          "cv_seed": 2202,
+          "verdict": "fail",
+          "ratio": 1.3269,
+          "anchor_spread": 0.052,
+          "seconds": 7.7
+        },
+        {
+          "anchor_seed": 303,
+          "cv_seed": 3303,
+          "verdict": "fail",
+          "ratio": 0.8462,
+          "anchor_spread": 0.078,
+          "seconds": 7.8
+        },
+        {
+          "anchor_seed": 404,
+          "cv_seed": 4404,
+          "verdict": "fail",
+          "ratio": 1.2982,
+          "anchor_spread": 0.057,
+          "seconds": 7.7
+        }
+      ]
+    },
+    {
+      "dataset": "climate",
+      "status": "ok",
+      "n": 540,
+      "p": 20,
+      "published": [
+        {
+          "anchor_seed": 7,
+          "cv_seed": 42,
+          "verdict": "pass",
+          "ratio": -0.0753,
+          "anchor_spread": 0.1722,
+          "seconds": 7.5
+        },
+        {
+          "anchor_seed": 101,
+          "cv_seed": 1101,
+          "verdict": "pass",
+          "ratio": -0.0488,
+          "anchor_spread": 0.1519,
+          "seconds": 7.4
+        },
+        {
+          "anchor_seed": 202,
+          "cv_seed": 2202,
+          "verdict": "pass",
+          "ratio": -0.0119,
+          "anchor_spread": 0.1556,
+          "seconds": 7.4
+        },
+        {
+          "anchor_seed": 303,
+          "cv_seed": 3303,
+          "verdict": "pass",
+          "ratio": 0.0,
+          "anchor_spread": 0.1407,
+          "seconds": 7.7
+        },
+        {
+          "anchor_seed": 404,
+          "cv_seed": 4404,
+          "verdict": "pass",
+          "ratio": -0.0568,
+          "anchor_spread": 0.163,
+          "seconds": 7.5
+        }
+      ],
+      "constructed": [
+        {
+          "anchor_seed": 7,
+          "cv_seed": 42,
+          "verdict": "fail",
+          "ratio": 0.914,
+          "anchor_spread": 0.1722,
+          "seconds": 8.3
+        },
+        {
+          "anchor_seed": 101,
+          "cv_seed": 1101,
+          "verdict": "fail",
+          "ratio": 0.9756,
+          "anchor_spread": 0.1519,
+          "seconds": 8.2
+        },
+        {
+          "anchor_seed": 202,
+          "cv_seed": 2202,
+          "verdict": "fail",
+          "ratio": 1.0238,
+          "anchor_spread": 0.1556,
+          "seconds": 8.3
+        },
+        {
+          "anchor_seed": 303,
+          "cv_seed": 3303,
+          "verdict": "fail",
+          "ratio": 1.1316,
+          "anchor_spread": 0.1407,
+          "seconds": 8.3
+        },
+        {
+          "anchor_seed": 404,
+          "cv_seed": 4404,
+          "verdict": "fail",
+          "ratio": 0.9205,
+          "anchor_spread": 0.163,
+          "seconds": 8.2
+        }
+      ]
+    },
+    {
+      "dataset": "california_housing",
+      "status": "ok",
+      "n": 3000,
+      "p": 8,
+      "published": [
+        {
+          "anchor_seed": 7,
+          "cv_seed": 42,
+          "verdict": "pass",
+          "ratio": -0.8634,
+          "anchor_spread": 0.0757,
+          "seconds": 21.3
+        },
+        {
+          "anchor_seed": 101,
+          "cv_seed": 1101,
+          "verdict": "pass",
+          "ratio": -0.7544,
+          "anchor_spread": 0.076,
+          "seconds": 21.5
+        },
+        {
+          "anchor_seed": 202,
+          "cv_seed": 2202,
+          "verdict": "pass",
+          "ratio": -0.9631,
+          "anchor_spread": 0.0723,
+          "seconds": 22.0
+        },
+        {
+          "anchor_seed": 303,
+          "cv_seed": 3303,
+          "verdict": "pass",
+          "ratio": -0.9579,
+          "anchor_spread": 0.0633,
+          "seconds": 22.4
+        },
+        {
+          "anchor_seed": 404,
+          "cv_seed": 4404,
+          "verdict": "pass",
+          "ratio": -1.1845,
+          "anchor_spread": 0.056,
+          "seconds": 19.6
+        }
+      ],
+      "constructed": [
+        {
+          "anchor_seed": 7,
+          "cv_seed": 42,
+          "verdict": "fail",
+          "ratio": 1.0749,
+          "anchor_spread": 0.0757,
+          "seconds": 18.8
+        },
+        {
+          "anchor_seed": 101,
+          "cv_seed": 1101,
+          "verdict": "fail",
+          "ratio": 1.0833,
+          "anchor_spread": 0.076,
+          "seconds": 19.2
+        },
+        {
+          "anchor_seed": 202,
+          "cv_seed": 2202,
+          "verdict": "fail",
+          "ratio": 1.1935,
+          "anchor_spread": 0.0723,
+          "seconds": 18.9
+        },
+        {
+          "anchor_seed": 303,
+          "cv_seed": 3303,
+          "verdict": "fail",
+          "ratio": 1.3053,
+          "anchor_spread": 0.0633,
+          "seconds": 19.3
+        },
+        {
+          "anchor_seed": 404,
+          "cv_seed": 4404,
+          "verdict": "fail",
+          "ratio": 1.3571,
+          "anchor_spread": 0.056,
+          "seconds": 18.6
+        }
+      ]
+    },
+    {
+      "dataset": "churn",
+      "status": "ok",
+      "n": 2500,
+      "p": 16,
+      "published": [
+        {
+          "anchor_seed": 7,
+          "cv_seed": 42,
+          "verdict": "pass",
+          "ratio": -0.3288,
+          "anchor_spread": 0.0888,
+          "seconds": 23.6
+        },
+        {
+          "anchor_seed": 101,
+          "cv_seed": 1101,
+          "verdict": "pass",
+          "ratio": -0.3219,
+          "anchor_spread": 0.0932,
+          "seconds": 24.0
+        },
+        {
+          "anchor_seed": 202,
+          "cv_seed": 2202,
+          "verdict": "pass",
+          "ratio": -0.3673,
+          "anchor_spread": 0.0784,
+          "seconds": 24.3
+        },
+        {
+          "anchor_seed": 303,
+          "cv_seed": 3303,
+          "verdict": "pass",
+          "ratio": -0.3581,
+          "anchor_spread": 0.086,
+          "seconds": 24.4
+        },
+        {
+          "anchor_seed": 404,
+          "cv_seed": 4404,
+          "verdict": "pass",
+          "ratio": -0.4783,
+          "anchor_spread": 0.0644,
+          "seconds": 21.2
+        }
+      ],
+      "constructed": [
+        {
+          "anchor_seed": 7,
+          "cv_seed": 42,
+          "verdict": "fail",
+          "ratio": 1.2928,
+          "anchor_spread": 0.0888,
+          "seconds": 22.0
+        },
+        {
+          "anchor_seed": 101,
+          "cv_seed": 1101,
+          "verdict": "fail",
+          "ratio": 1.2275,
+          "anchor_spread": 0.0932,
+          "seconds": 21.9
+        },
+        {
+          "anchor_seed": 202,
+          "cv_seed": 2202,
+          "verdict": "fail",
+          "ratio": 1.4745,
+          "anchor_spread": 0.0784,
+          "seconds": 21.7
+        },
+        {
+          "anchor_seed": 303,
+          "cv_seed": 3303,
+          "verdict": "fail",
+          "ratio": 1.3209,
+          "anchor_spread": 0.086,
+          "seconds": 22.1
+        },
+        {
+          "anchor_seed": 404,
+          "cv_seed": 4404,
+          "verdict": "fail",
+          "ratio": 1.8571,
+          "anchor_spread": 0.0644,
+          "seconds": 22.5
+        }
+      ]
+    },
+    {
+      "dataset": "ilpd",
+      "status": "ok",
+      "n": 583,
+      "p": 9,
+      "published": [
+        {
+          "anchor_seed": 7,
+          "cv_seed": 42,
+          "verdict": "warn",
+          "ratio": 0.5926,
+          "anchor_spread": 0.0549,
+          "seconds": 6.2
+        },
+        {
+          "anchor_seed": 101,
+          "cv_seed": 1101,
+          "verdict": "warn",
+          "ratio": 0.7328,
+          "anchor_spread": 0.0258,
+          "seconds": 6.4
+        },
+        {
+          "anchor_seed": 202,
+          "cv_seed": 2202,
+          "verdict": "pass",
+          "ratio": 0.3523,
+          "anchor_spread": 0.0533,
+          "seconds": 6.7
+        },
+        {
+          "anchor_seed": 303,
+          "cv_seed": 3303,
+          "verdict": "pass",
+          "ratio": 0.2279,
+          "anchor_spread": 0.0601,
+          "seconds": 6.7
+        },
+        {
+          "anchor_seed": 404,
+          "cv_seed": 4404,
+          "verdict": "pass",
+          "ratio": 0.063,
+          "anchor_spread": 0.0823,
+          "seconds": 6.8
+        }
+      ],
+      "constructed": [
+        {
+          "anchor_seed": 7,
+          "cv_seed": 42,
+          "verdict": "fail",
+          "ratio": 1.8429,
+          "anchor_spread": 0.0549,
+          "seconds": 7.0
+        },
+        {
+          "anchor_seed": 101,
+          "cv_seed": 1101,
+          "verdict": "fail",
+          "ratio": 4.9262,
+          "anchor_spread": 0.0258,
+          "seconds": 6.6
+        },
+        {
+          "anchor_seed": 202,
+          "cv_seed": 2202,
+          "verdict": "fail",
+          "ratio": 1.9293,
+          "anchor_spread": 0.0533,
+          "seconds": 7.5
+        },
+        {
+          "anchor_seed": 303,
+          "cv_seed": 3303,
+          "verdict": "fail",
+          "ratio": 1.8844,
+          "anchor_spread": 0.0601,
+          "seconds": 7.5
+        },
+        {
+          "anchor_seed": 404,
+          "cv_seed": 4404,
+          "verdict": "fail",
+          "ratio": 1.1671,
+          "anchor_spread": 0.0823,
+          "seconds": 7.5
+        }
+      ]
+    },
+    {
+      "dataset": "ionosphere",
+      "status": "ok",
+      "n": 351,
+      "p": 33,
+      "published": [
+        {
+          "anchor_seed": 7,
+          "cv_seed": 42,
+          "verdict": "pass",
+          "ratio": -1.543,
+          "anchor_spread": 0.037,
+          "seconds": 6.8
+        },
+        {
+          "anchor_seed": 101,
+          "cv_seed": 1101,
+          "verdict": "pass",
+          "ratio": -2.7042,
+          "anchor_spread": 0.02,
+          "seconds": 6.8
+        },
+        {
+          "anchor_seed": 202,
+          "cv_seed": 2202,
+          "verdict": "inconclusive",
+          "ratio": null,
+          "anchor_spread": 0.0086,
+          "seconds": 6.5
+        },
+        {
+          "anchor_seed": 303,
+          "cv_seed": 3303,
+          "verdict": "inconclusive",
+          "ratio": null,
+          "anchor_spread": 0.017,
+          "seconds": 7.2
+        },
+        {
+          "anchor_seed": 404,
+          "cv_seed": 4404,
+          "verdict": "inconclusive",
+          "ratio": null,
+          "anchor_spread": 0.0112,
+          "seconds": 7.2
+        }
+      ],
+      "constructed": [
+        {
+          "anchor_seed": 7,
+          "cv_seed": 42,
+          "verdict": "fail",
+          "ratio": 1.2274,
+          "anchor_spread": 0.037,
+          "seconds": 7.8
+        },
+        {
+          "anchor_seed": 101,
+          "cv_seed": 1101,
+          "verdict": "fail",
+          "ratio": 4.7062,
+          "anchor_spread": 0.02,
+          "seconds": 7.9
+        },
+        {
+          "anchor_seed": 202,
+          "cv_seed": 2202,
+          "verdict": "inconclusive",
+          "ratio": null,
+          "anchor_spread": 0.0086,
+          "seconds": 7.9
+        },
+        {
+          "anchor_seed": 303,
+          "cv_seed": 3303,
+          "verdict": "inconclusive",
+          "ratio": null,
+          "anchor_spread": 0.017,
+          "seconds": 7.9
+        },
+        {
+          "anchor_seed": 404,
+          "cv_seed": 4404,
+          "verdict": "inconclusive",
+          "ratio": null,
+          "anchor_spread": 0.0112,
+          "seconds": 8.0
+        }
+      ]
+    },
+    {
+      "dataset": "iris",
+      "status": "ok",
+      "n": 150,
+      "p": 4,
+      "published": [
+        {
+          "anchor_seed": 7,
+          "cv_seed": 42,
+          "verdict": "pass",
+          "ratio": -0.3333,
+          "anchor_spread": 0.02,
+          "seconds": 4.2
+        },
+        {
+          "anchor_seed": 101,
+          "cv_seed": 1101,
+          "verdict": "pass",
+          "ratio": 0.0,
+          "anchor_spread": 0.0267,
+          "seconds": 4.2
+        },
+        {
+          "anchor_seed": 202,
+          "cv_seed": 2202,
+          "verdict": "inconclusive",
+          "ratio": null,
+          "anchor_spread": 0.0133,
+          "seconds": 4.0
+        },
+        {
+          "anchor_seed": 303,
+          "cv_seed": 3303,
+          "verdict": "pass",
+          "ratio": 0.4,
+          "anchor_spread": 0.0333,
+          "seconds": 4.0
+        },
+        {
+          "anchor_seed": 404,
+          "cv_seed": 4404,
+          "verdict": "pass",
+          "ratio": -0.25,
+          "anchor_spread": 0.0267,
+          "seconds": 4.0
+        }
+      ],
+      "constructed": [
+        {
+          "anchor_seed": 7,
+          "cv_seed": 42,
+          "verdict": "fail",
+          "ratio": 1.0,
+          "anchor_spread": 0.02,
+          "seconds": 4.1
+        },
+        {
+          "anchor_seed": 101,
+          "cv_seed": 1101,
+          "verdict": "pass",
+          "ratio": 0.25,
+          "anchor_spread": 0.0267,
+          "seconds": 4.2
+        },
+        {
+          "anchor_seed": 202,
+          "cv_seed": 2202,
+          "verdict": "inconclusive",
+          "ratio": null,
+          "anchor_spread": 0.0133,
+          "seconds": 4.1
+        },
+        {
+          "anchor_seed": 303,
+          "cv_seed": 3303,
+          "verdict": "pass",
+          "ratio": -0.2,
+          "anchor_spread": 0.0333,
+          "seconds": 4.1
+        },
+        {
+          "anchor_seed": 404,
+          "cv_seed": 4404,
+          "verdict": "fail",
+          "ratio": 1.0,
+          "anchor_spread": 0.0267,
+          "seconds": 4.1
+        }
+      ]
+    },
+    {
+      "dataset": "electricity",
+      "status": "ok",
+      "n": 2500,
+      "p": 7,
+      "published": [
+        {
+          "anchor_seed": 7,
+          "cv_seed": 42,
+          "verdict": "pass",
+          "ratio": -1.7245,
+          "anchor_spread": 0.0392,
+          "seconds": 13.3
+        },
+        {
+          "anchor_seed": 101,
+          "cv_seed": 1101,
+          "verdict": "pass",
+          "ratio": -2.1075,
+          "anchor_spread": 0.0372,
+          "seconds": 13.2
+        },
+        {
+          "anchor_seed": 202,
+          "cv_seed": 2202,
+          "verdict": "pass",
+          "ratio": -1.625,
+          "anchor_spread": 0.0384,
+          "seconds": 14.0
+        },
+        {
+          "anchor_seed": 303,
+          "cv_seed": 3303,
+          "verdict": "pass",
+          "ratio": -1.8469,
+          "anchor_spread": 0.0392,
+          "seconds": 14.2
+        },
+        {
+          "anchor_seed": 404,
+          "cv_seed": 4404,
+          "verdict": "pass",
+          "ratio": -2.0698,
+          "anchor_spread": 0.0344,
+          "seconds": 13.8
+        }
+      ],
+      "constructed": [
+        {
+          "anchor_seed": 7,
+          "cv_seed": 42,
+          "verdict": "fail",
+          "ratio": 0.8571,
+          "anchor_spread": 0.0392,
+          "seconds": 15.7
+        },
+        {
+          "anchor_seed": 101,
+          "cv_seed": 1101,
+          "verdict": "fail",
+          "ratio": 1.0,
+          "anchor_spread": 0.0372,
+          "seconds": 15.9
+        },
+        {
+          "anchor_seed": 202,
+          "cv_seed": 2202,
+          "verdict": "fail",
+          "ratio": 0.9479,
+          "anchor_spread": 0.0384,
+          "seconds": 16.0
+        },
+        {
+          "anchor_seed": 303,
+          "cv_seed": 3303,
+          "verdict": "fail",
+          "ratio": 1.0204,
+          "anchor_spread": 0.0392,
+          "seconds": 15.8
+        },
+        {
+          "anchor_seed": 404,
+          "cv_seed": 4404,
+          "verdict": "fail",
+          "ratio": 1.0465,
+          "anchor_spread": 0.0344,
+          "seconds": 16.0
+        }
+      ]
+    },
+    {
+      "dataset": "eeg-eye-state",
+      "status": "ok",
+      "n": 2500,
+      "p": 14,
+      "published": [
+        {
+          "anchor_seed": 7,
+          "cv_seed": 42,
+          "verdict": "pass",
+          "ratio": -7.1733,
+          "anchor_spread": 0.03,
+          "seconds": 17.0
+        },
+        {
+          "anchor_seed": 101,
+          "cv_seed": 1101,
+          "verdict": "pass",
+          "ratio": -6.2674,
+          "anchor_spread": 0.0344,
+          "seconds": 17.5
+        },
+        {
+          "anchor_seed": 202,
+          "cv_seed": 2202,
+          "verdict": "pass",
+          "ratio": -4.7203,
+          "anchor_spread": 0.0472,
+          "seconds": 18.3
+        },
+        {
+          "anchor_seed": 303,
+          "cv_seed": 3303,
+          "verdict": "pass",
+          "ratio": -4.7155,
+          "anchor_spread": 0.0464,
+          "seconds": 18.0
+        },
+        {
+          "anchor_seed": 404,
+          "cv_seed": 4404,
+          "verdict": "inconclusive",
+          "ratio": null,
+          "anchor_spread": 0.0164,
+          "seconds": 19.0
+        }
+      ],
+      "constructed": [
+        {
+          "anchor_seed": 7,
+          "cv_seed": 42,
+          "verdict": "fail",
+          "ratio": 1.8933,
+          "anchor_spread": 0.03,
+          "seconds": 19.8
+        },
+        {
+          "anchor_seed": 101,
+          "cv_seed": 1101,
+          "verdict": "fail",
+          "ratio": 1.5,
+          "anchor_spread": 0.0344,
+          "seconds": 19.9
+        },
+        {
+          "anchor_seed": 202,
+          "cv_seed": 2202,
+          "verdict": "fail",
+          "ratio": 1.2712,
+          "anchor_spread": 0.0472,
+          "seconds": 20.3
+        },
+        {
+          "anchor_seed": 303,
+          "cv_seed": 3303,
+          "verdict": "fail",
+          "ratio": 1.1121,
+          "anchor_spread": 0.0464,
+          "seconds": 18.8
+        },
+        {
+          "anchor_seed": 404,
+          "cv_seed": 4404,
+          "verdict": "inconclusive",
+          "ratio": null,
+          "anchor_spread": 0.0164,
+          "seconds": 18.1
+        }
+      ]
+    },
+    {
+      "dataset": "digits",
+      "status": "ok",
+      "n": 1797,
+      "p": 61,
+      "published": [
+        {
+          "anchor_seed": 7,
+          "cv_seed": 42,
+          "verdict": "pass",
+          "ratio": -0.3267,
+          "anchor_spread": 0.0273,
+          "seconds": 23.7
+        },
+        {
+          "anchor_seed": 101,
+          "cv_seed": 1101,
+          "verdict": "pass",
+          "ratio": -0.3261,
+          "anchor_spread": 0.0256,
+          "seconds": 24.8
+        },
+        {
+          "anchor_seed": 202,
+          "cv_seed": 2202,
+          "verdict": "pass",
+          "ratio": -0.1699,
+          "anchor_spread": 0.059,
+          "seconds": 25.8
+        },
+        {
+          "anchor_seed": 303,
+          "cv_seed": 3303,
+          "verdict": "pass",
+          "ratio": -0.3336,
+          "anchor_spread": 0.0267,
+          "seconds": 27.3
+        },
+        {
+          "anchor_seed": 404,
+          "cv_seed": 4404,
+          "verdict": "inconclusive",
+          "ratio": null,
+          "anchor_spread": 0.01,
+          "seconds": 27.2
+        }
+      ],
+      "constructed": [
+        {
+          "anchor_seed": 7,
+          "cv_seed": 42,
+          "verdict": "pass",
+          "ratio": -0.1426,
+          "anchor_spread": 0.0273,
+          "seconds": 23.3
+        },
+        {
+          "anchor_seed": 101,
+          "cv_seed": 1101,
+          "verdict": "pass",
+          "ratio": -0.0868,
+          "anchor_spread": 0.0256,
+          "seconds": 21.3
+        },
+        {
+          "anchor_seed": 202,
+          "cv_seed": 2202,
+          "verdict": "pass",
+          "ratio": 0.0659,
+          "anchor_spread": 0.059,
+          "seconds": 21.8
+        },
+        {
+          "anchor_seed": 303,
+          "cv_seed": 3303,
+          "verdict": "pass",
+          "ratio": -0.0207,
+          "anchor_spread": 0.0267,
+          "seconds": 22.6
+        },
+        {
+          "anchor_seed": 404,
+          "cv_seed": 4404,
+          "verdict": "inconclusive",
+          "ratio": null,
+          "anchor_spread": 0.01,
+          "seconds": 22.3
+        }
+      ]
+    },
+    {
+      "dataset": "libras",
+      "status": "ok",
+      "n": 360,
+      "p": 90,
+      "published": [
+        {
+          "anchor_seed": 7,
+          "cv_seed": 42,
+          "verdict": "pass",
+          "ratio": -1.0,
+          "anchor_spread": 0.0639,
+          "seconds": 15.9
+        },
+        {
+          "anchor_seed": 101,
+          "cv_seed": 1101,
+          "verdict": "pass",
+          "ratio": -0.7143,
+          "anchor_spread": 0.0778,
+          "seconds": 14.6
+        },
+        {
+          "anchor_seed": 202,
+          "cv_seed": 2202,
+          "verdict": "pass",
+          "ratio": -1.1,
+          "anchor_spread": 0.0556,
+          "seconds": 15.3
+        },
+        {
+          "anchor_seed": 303,
+          "cv_seed": 3303,
+          "verdict": "pass",
+          "ratio": -0.5484,
+          "anchor_spread": 0.0861,
+          "seconds": 15.7
+        },
+        {
+          "anchor_seed": 404,
+          "cv_seed": 4404,
+          "verdict": "pass",
+          "ratio": -0.25,
+          "anchor_spread": 0.0333,
+          "seconds": 15.5
+        }
+      ],
+      "constructed": [
+        {
+          "anchor_seed": 7,
+          "cv_seed": 42,
+          "verdict": "fail",
+          "ratio": 1.6522,
+          "anchor_spread": 0.0639,
+          "seconds": 11.3
+        },
+        {
+          "anchor_seed": 101,
+          "cv_seed": 1101,
+          "verdict": "fail",
+          "ratio": 1.2143,
+          "anchor_spread": 0.0778,
+          "seconds": 11.6
+        },
+        {
+          "anchor_seed": 202,
+          "cv_seed": 2202,
+          "verdict": "fail",
+          "ratio": 1.9,
+          "anchor_spread": 0.0556,
+          "seconds": 11.3
+        },
+        {
+          "anchor_seed": 303,
+          "cv_seed": 3303,
+          "verdict": "fail",
+          "ratio": 1.129,
+          "anchor_spread": 0.0861,
+          "seconds": 11.4
+        },
+        {
+          "anchor_seed": 404,
+          "cv_seed": 4404,
+          "verdict": "fail",
+          "ratio": 2.8333,
+          "anchor_spread": 0.0333,
+          "seconds": 11.4
+        }
+      ]
+    },
+    {
+      "dataset": "letter",
+      "status": "ok",
+      "n": 2500,
+      "p": 16,
+      "published": [
+        {
+          "anchor_seed": 7,
+          "cv_seed": 42,
+          "verdict": "pass",
+          "ratio": -2.9063,
+          "anchor_spread": 0.0512,
+          "seconds": 26.4
+        },
+        {
+          "anchor_seed": 101,
+          "cv_seed": 1101,
+          "verdict": "pass",
+          "ratio": -2.8889,
+          "anchor_spread": 0.0504,
+          "seconds": 24.2
+        },
+        {
+          "anchor_seed": 202,
+          "cv_seed": 2202,
+          "verdict": "pass",
+          "ratio": -2.2169,
+          "anchor_spread": 0.0664,
+          "seconds": 25.3
+        },
+        {
+          "anchor_seed": 303,
+          "cv_seed": 3303,
+          "verdict": "pass",
+          "ratio": -2.7698,
+          "anchor_spread": 0.0556,
+          "seconds": 25.2
+        },
+        {
+          "anchor_seed": 404,
+          "cv_seed": 4404,
+          "verdict": "pass",
+          "ratio": -2.2945,
+          "anchor_spread": 0.0652,
+          "seconds": 26.0
+        }
+      ],
+      "constructed": [
+        {
+          "anchor_seed": 7,
+          "cv_seed": 42,
+          "verdict": "fail",
+          "ratio": 1.5469,
+          "anchor_spread": 0.0512,
+          "seconds": 16.8
+        },
+        {
+          "anchor_seed": 101,
+          "cv_seed": 1101,
+          "verdict": "fail",
+          "ratio": 1.5397,
+          "anchor_spread": 0.0504,
+          "seconds": 16.4
+        },
+        {
+          "anchor_seed": 202,
+          "cv_seed": 2202,
+          "verdict": "fail",
+          "ratio": 1.253,
+          "anchor_spread": 0.0664,
+          "seconds": 19.6
+        },
+        {
+          "anchor_seed": 303,
+          "cv_seed": 3303,
+          "verdict": "fail",
+          "ratio": 1.4964,
+          "anchor_spread": 0.0556,
+          "seconds": 19.9
+        },
+        {
+          "anchor_seed": 404,
+          "cv_seed": 4404,
+          "verdict": "fail",
+          "ratio": 1.2454,
+          "anchor_spread": 0.0652,
+          "seconds": 19.0
+        }
+      ]
+    },
+    {
+      "dataset": "mfeat-zernike",
+      "status": "ok",
+      "n": 2000,
+      "p": 47,
+      "published": [
+        {
+          "anchor_seed": 7,
+          "cv_seed": 42,
+          "verdict": "warn",
+          "ratio": 0.6027,
+          "anchor_spread": 0.073,
+          "seconds": 43.9
+        },
+        {
+          "anchor_seed": 101,
+          "cv_seed": 1101,
+          "verdict": "fail",
+          "ratio": 1.3333,
+          "anchor_spread": 0.0285,
+          "seconds": 43.6
+        },
+        {
+          "anchor_seed": 202,
+          "cv_seed": 2202,
+          "verdict": "warn",
+          "ratio": 0.7358,
+          "anchor_spread": 0.053,
+          "seconds": 43.6
+        },
+        {
+          "anchor_seed": 303,
+          "cv_seed": 3303,
+          "verdict": "fail",
+          "ratio": 1.013,
+          "anchor_spread": 0.0385,
+          "seconds": 44.4
+        },
+        {
+          "anchor_seed": 404,
+          "cv_seed": 4404,
+          "verdict": "warn",
+          "ratio": 0.554,
+          "anchor_spread": 0.0695,
+          "seconds": 44.2
+        }
+      ],
+      "constructed": [
+        {
+          "anchor_seed": 7,
+          "cv_seed": 42,
+          "verdict": "fail",
+          "ratio": 1.2466,
+          "anchor_spread": 0.073,
+          "seconds": 37.3
+        },
+        {
+          "anchor_seed": 101,
+          "cv_seed": 1101,
+          "verdict": "fail",
+          "ratio": 2.8421,
+          "anchor_spread": 0.0285,
+          "seconds": 36.9
+        },
+        {
+          "anchor_seed": 202,
+          "cv_seed": 2202,
+          "verdict": "fail",
+          "ratio": 1.8113,
+          "anchor_spread": 0.053,
+          "seconds": 36.3
+        },
+        {
+          "anchor_seed": 303,
+          "cv_seed": 3303,
+          "verdict": "fail",
+          "ratio": 2.0519,
+          "anchor_spread": 0.0385,
+          "seconds": 39.2
+        },
+        {
+          "anchor_seed": 404,
+          "cv_seed": 4404,
+          "verdict": "fail",
+          "ratio": 1.2086,
+          "anchor_spread": 0.0695,
+          "seconds": 39.9
+        }
+      ]
+    },
+    {
+      "dataset": "mfeat-karhunen",
+      "status": "ok",
+      "n": 2000,
+      "p": 64,
+      "published": [
+        {
+          "anchor_seed": 7,
+          "cv_seed": 42,
+          "verdict": "pass",
+          "ratio": -0.1587,
+          "anchor_spread": 0.0945,
+          "seconds": 60.1
+        },
+        {
+          "anchor_seed": 101,
+          "cv_seed": 1101,
+          "verdict": "pass",
+          "ratio": -0.1714,
+          "anchor_spread": 0.0875,
+          "seconds": 56.1
+        },
+        {
+          "anchor_seed": 202,
+          "cv_seed": 2202,
+          "verdict": "pass",
+          "ratio": -0.13,
+          "anchor_spread": 0.1115,
+          "seconds": 55.1
+        },
+        {
+          "anchor_seed": 303,
+          "cv_seed": 3303,
+          "verdict": "pass",
+          "ratio": -0.114,
+          "anchor_spread": 0.0965,
+          "seconds": 55.4
+        },
+        {
+          "anchor_seed": 404,
+          "cv_seed": 4404,
+          "verdict": "pass",
+          "ratio": -0.1379,
+          "anchor_spread": 0.087,
+          "seconds": 55.3
+        }
+      ],
+      "constructed": [
+        {
+          "anchor_seed": 7,
+          "cv_seed": 42,
+          "verdict": "fail",
+          "ratio": 1.381,
+          "anchor_spread": 0.0945,
+          "seconds": 50.1
+        },
+        {
+          "anchor_seed": 101,
+          "cv_seed": 1101,
+          "verdict": "fail",
+          "ratio": 1.3086,
+          "anchor_spread": 0.0875,
+          "seconds": 50.5
+        },
+        {
+          "anchor_seed": 202,
+          "cv_seed": 2202,
+          "verdict": "fail",
+          "ratio": 1.2108,
+          "anchor_spread": 0.1115,
+          "seconds": 52.6
+        },
+        {
+          "anchor_seed": 303,
+          "cv_seed": 3303,
+          "verdict": "fail",
+          "ratio": 1.285,
+          "anchor_spread": 0.0965,
+          "seconds": 53.5
+        },
+        {
+          "anchor_seed": 404,
+          "cv_seed": 4404,
+          "verdict": "fail",
+          "ratio": 1.4023,
+          "anchor_spread": 0.087,
+          "seconds": 55.2
+        }
+      ]
+    },
+    {
+      "dataset": "mfeat-fourier",
+      "status": "ok",
+      "n": 2000,
+      "p": 76,
+      "published": [
+        {
+          "anchor_seed": 7,
+          "cv_seed": 42,
+          "verdict": "pass",
+          "ratio": -0.35,
+          "anchor_spread": 0.08,
+          "seconds": 59.4
+        },
+        {
+          "anchor_seed": 101,
+          "cv_seed": 1101,
+          "verdict": "pass",
+          "ratio": -0.4796,
+          "anchor_spread": 0.049,
+          "seconds": 67.1
+        },
+        {
+          "anchor_seed": 202,
+          "cv_seed": 2202,
+          "verdict": "pass",
+          "ratio": -0.5556,
+          "anchor_spread": 0.063,
+          "seconds": 60.5
+        },
+        {
+          "anchor_seed": 303,
+          "cv_seed": 3303,
+          "verdict": "pass",
+          "ratio": -0.4958,
+          "anchor_spread": 0.0595,
+          "seconds": 61.0
+        },
+        {
+          "anchor_seed": 404,
+          "cv_seed": 4404,
+          "verdict": "pass",
+          "ratio": -0.2593,
+          "anchor_spread": 0.0675,
+          "seconds": 61.7
+        }
+      ],
+      "constructed": [
+        {
+          "anchor_seed": 7,
+          "cv_seed": 42,
+          "verdict": "fail",
+          "ratio": 1.4375,
+          "anchor_spread": 0.08,
+          "seconds": 53.1
+        },
+        {
+          "anchor_seed": 101,
+          "cv_seed": 1101,
+          "verdict": "fail",
+          "ratio": 2.3163,
+          "anchor_spread": 0.049,
+          "seconds": 52.6
+        },
+        {
+          "anchor_seed": 202,
+          "cv_seed": 2202,
+          "verdict": "fail",
+          "ratio": 1.9444,
+          "anchor_spread": 0.063,
+          "seconds": 55.5
+        },
+        {
+          "anchor_seed": 303,
+          "cv_seed": 3303,
+          "verdict": "fail",
+          "ratio": 2.1176,
+          "anchor_spread": 0.0595,
+          "seconds": 57.3
+        },
+        {
+          "anchor_seed": 404,
+          "cv_seed": 4404,
+          "verdict": "fail",
+          "ratio": 1.6815,
+          "anchor_spread": 0.0675,
+          "seconds": 58.8
+        }
+      ]
+    },
+    {
+      "dataset": "page-blocks",
+      "status": "ok",
+      "n": 2500,
+      "p": 10,
+      "published": [
+        {
+          "anchor_seed": 7,
+          "cv_seed": 42,
+          "verdict": "pass",
+          "ratio": -0.7302,
+          "anchor_spread": 0.0252,
+          "seconds": 21.5
+        },
+        {
+          "anchor_seed": 101,
+          "cv_seed": 1101,
+          "verdict": "inconclusive",
+          "ratio": null,
+          "anchor_spread": 0.0184,
+          "seconds": 22.0
+        },
+        {
+          "anchor_seed": 202,
+          "cv_seed": 2202,
+          "verdict": "inconclusive",
+          "ratio": null,
+          "anchor_spread": 0.0,
+          "seconds": 21.3
+        },
+        {
+          "anchor_seed": 303,
+          "cv_seed": 3303,
+          "verdict": "pass",
+          "ratio": -0.4,
+          "anchor_spread": 0.038,
+          "seconds": 22.1
+        },
+        {
+          "anchor_seed": 404,
+          "cv_seed": 4404,
+          "verdict": "pass",
+          "ratio": -0.6333,
+          "anchor_spread": 0.024,
+          "seconds": 22.0
+        }
+      ],
+      "constructed": [
+        {
+          "anchor_seed": 7,
+          "cv_seed": 42,
+          "verdict": "fail",
+          "ratio": 1.2698,
+          "anchor_spread": 0.0252,
+          "seconds": 20.8
+        },
+        {
+          "anchor_seed": 101,
+          "cv_seed": 1101,
+          "verdict": "inconclusive",
+          "ratio": null,
+          "anchor_spread": 0.0184,
+          "seconds": 20.8
+        },
+        {
+          "anchor_seed": 202,
+          "cv_seed": 2202,
+          "verdict": "inconclusive",
+          "ratio": null,
+          "anchor_spread": 0.0,
+          "seconds": 20.4
+        },
+        {
+          "anchor_seed": 303,
+          "cv_seed": 3303,
+          "verdict": "fail",
+          "ratio": 0.7789,
+          "anchor_spread": 0.038,
+          "seconds": 21.4
+        },
+        {
+          "anchor_seed": 404,
+          "cv_seed": 4404,
+          "verdict": "fail",
+          "ratio": 1.1833,
+          "anchor_spread": 0.024,
+          "seconds": 21.1
+        }
+      ]
+    },
+    {
+      "dataset": "pendigits",
+      "status": "ok",
+      "n": 2500,
+      "p": 16,
+      "published": [
+        {
+          "anchor_seed": 7,
+          "cv_seed": 42,
+          "verdict": "pass",
+          "ratio": -0.9068,
+          "anchor_spread": 0.0472,
+          "seconds": 24.4
+        },
+        {
+          "anchor_seed": 101,
+          "cv_seed": 1101,
+          "verdict": "pass",
+          "ratio": -1.0,
+          "anchor_spread": 0.0396,
+          "seconds": 24.6
+        },
+        {
+          "anchor_seed": 202,
+          "cv_seed": 2202,
+          "verdict": "pass",
+          "ratio": -1.0,
+          "anchor_spread": 0.0412,
+          "seconds": 24.0
+        },
+        {
+          "anchor_seed": 303,
+          "cv_seed": 3303,
+          "verdict": "pass",
+          "ratio": -0.7538,
+          "anchor_spread": 0.052,
+          "seconds": 24.3
+        },
+        {
+          "anchor_seed": 404,
+          "cv_seed": 4404,
+          "verdict": "pass",
+          "ratio": -0.8707,
+          "anchor_spread": 0.0464,
+          "seconds": 24.7
+        }
+      ],
+      "constructed": [
+        {
+          "anchor_seed": 7,
+          "cv_seed": 42,
+          "verdict": "fail",
+          "ratio": 1.4068,
+          "anchor_spread": 0.0472,
+          "seconds": 22.0
+        },
+        {
+          "anchor_seed": 101,
+          "cv_seed": 1101,
+          "verdict": "fail",
+          "ratio": 1.6263,
+          "anchor_spread": 0.0396,
+          "seconds": 22.4
+        },
+        {
+          "anchor_seed": 202,
+          "cv_seed": 2202,
+          "verdict": "fail",
+          "ratio": 1.5243,
+          "anchor_spread": 0.0412,
+          "seconds": 22.1
+        },
+        {
+          "anchor_seed": 303,
+          "cv_seed": 3303,
+          "verdict": "fail",
+          "ratio": 1.3385,
+          "anchor_spread": 0.052,
+          "seconds": 22.3
+        },
+        {
+          "anchor_seed": 404,
+          "cv_seed": 4404,
+          "verdict": "fail",
+          "ratio": 1.3966,
+          "anchor_spread": 0.0464,
+          "seconds": 22.4
+        }
+      ]
+    },
+    {
+      "dataset": "mfeat-factors",
+      "status": "ok",
+      "n": 2000,
+      "p": 216,
+      "published": [
+        {
+          "anchor_seed": 7,
+          "cv_seed": 42,
+          "verdict": "pass",
+          "ratio": 0.3143,
+          "anchor_spread": 0.035,
+          "seconds": 86.9
+        },
+        {
+          "anchor_seed": 101,
+          "cv_seed": 1101,
+          "verdict": "pass",
+          "ratio": 0.225,
+          "anchor_spread": 0.04,
+          "seconds": 94.2
+        },
+        {
+          "anchor_seed": 202,
+          "cv_seed": 2202,
+          "verdict": "pass",
+          "ratio": 0.0847,
+          "anchor_spread": 0.059,
+          "seconds": 91.5
+        },
+        {
+          "anchor_seed": 303,
+          "cv_seed": 3303,
+          "verdict": "pass",
+          "ratio": 0.0566,
+          "anchor_spread": 0.053,
+          "seconds": 93.1
+        },
+        {
+          "anchor_seed": 404,
+          "cv_seed": 4404,
+          "verdict": "pass",
+          "ratio": 0.1509,
+          "anchor_spread": 0.0265,
+          "seconds": 89.7
+        }
+      ],
+      "constructed": [
+        {
+          "anchor_seed": 7,
+          "cv_seed": 42,
+          "verdict": "fail",
+          "ratio": 0.9286,
+          "anchor_spread": 0.035,
+          "seconds": 84.5
+        },
+        {
+          "anchor_seed": 101,
+          "cv_seed": 1101,
+          "verdict": "fail",
+          "ratio": 1.075,
+          "anchor_spread": 0.04,
+          "seconds": 85.5
+        },
+        {
+          "anchor_seed": 202,
+          "cv_seed": 2202,
+          "verdict": "pass",
+          "ratio": 0.4915,
+          "anchor_spread": 0.059,
+          "seconds": 90.8
+        },
+        {
+          "anchor_seed": 303,
+          "cv_seed": 3303,
+          "verdict": "warn",
+          "ratio": 0.5472,
+          "anchor_spread": 0.053,
+          "seconds": 91.0
+        },
+        {
+          "anchor_seed": 404,
+          "cv_seed": 4404,
+          "verdict": "fail",
+          "ratio": 1.4151,
+          "anchor_spread": 0.0265,
+          "seconds": 87.3
+        }
+      ]
+    },
+    {
+      "dataset": "ozone",
+      "status": "ok",
+      "n": 2500,
+      "p": 72,
+      "published": [
+        {
+          "anchor_seed": 7,
+          "cv_seed": 42,
+          "verdict": "pass",
+          "ratio": -0.0603,
+          "anchor_spread": 0.0464,
+          "seconds": 45.3
+        },
+        {
+          "anchor_seed": 101,
+          "cv_seed": 1101,
+          "verdict": "pass",
+          "ratio": -0.08,
+          "anchor_spread": 0.06,
+          "seconds": 45.8
+        },
+        {
+          "anchor_seed": 202,
+          "cv_seed": 2202,
+          "verdict": "pass",
+          "ratio": -0.1263,
+          "anchor_spread": 0.038,
+          "seconds": 44.7
+        },
+        {
+          "anchor_seed": 303,
+          "cv_seed": 3303,
+          "verdict": "pass",
+          "ratio": -0.0909,
+          "anchor_spread": 0.0352,
+          "seconds": 43.8
+        },
+        {
+          "anchor_seed": 404,
+          "cv_seed": 4404,
+          "verdict": "pass",
+          "ratio": -0.2805,
+          "anchor_spread": 0.0328,
+          "seconds": 44.1
+        }
+      ],
+      "constructed": [
+        {
+          "anchor_seed": 7,
+          "cv_seed": 42,
+          "verdict": "fail",
+          "ratio": 1.2414,
+          "anchor_spread": 0.0464,
+          "seconds": 49.6
+        },
+        {
+          "anchor_seed": 101,
+          "cv_seed": 1101,
+          "verdict": "fail",
+          "ratio": 0.8067,
+          "anchor_spread": 0.06,
+          "seconds": 50.1
+        },
+        {
+          "anchor_seed": 202,
+          "cv_seed": 2202,
+          "verdict": "fail",
+          "ratio": 1.5053,
+          "anchor_spread": 0.038,
+          "seconds": 47.9
+        },
+        {
+          "anchor_seed": 303,
+          "cv_seed": 3303,
+          "verdict": "fail",
+          "ratio": 1.4545,
+          "anchor_spread": 0.0352,
+          "seconds": 47.5
+        },
+        {
+          "anchor_seed": 404,
+          "cv_seed": 4404,
+          "verdict": "fail",
+          "ratio": 1.7195,
+          "anchor_spread": 0.0328,
+          "seconds": 47.6
+        }
+      ]
+    },
+    {
+      "dataset": "phoneme",
+      "status": "ok",
+      "n": 2500,
+      "p": 5,
+      "published": [
+        {
+          "anchor_seed": 7,
+          "cv_seed": 42,
+          "verdict": "pass",
+          "ratio": -2.0892,
+          "anchor_spread": 0.0628,
+          "seconds": 16.8
+        },
+        {
+          "anchor_seed": 101,
+          "cv_seed": 1101,
+          "verdict": "pass",
+          "ratio": -1.8621,
+          "anchor_spread": 0.0696,
+          "seconds": 16.7
+        },
+        {
+          "anchor_seed": 202,
+          "cv_seed": 2202,
+          "verdict": "pass",
+          "ratio": -2.0064,
+          "anchor_spread": 0.0624,
+          "seconds": 16.4
+        },
+        {
+          "anchor_seed": 303,
+          "cv_seed": 3303,
+          "verdict": "pass",
+          "ratio": -1.619,
+          "anchor_spread": 0.0756,
+          "seconds": 16.5
+        },
+        {
+          "anchor_seed": 404,
+          "cv_seed": 4404,
+          "verdict": "pass",
+          "ratio": -2.1908,
+          "anchor_spread": 0.0608,
+          "seconds": 16.5
+        }
+      ],
+      "constructed": [
+        {
+          "anchor_seed": 7,
+          "cv_seed": 42,
+          "verdict": "fail",
+          "ratio": 1.5605,
+          "anchor_spread": 0.0628,
+          "seconds": 17.7
+        },
+        {
+          "anchor_seed": 101,
+          "cv_seed": 1101,
+          "verdict": "fail",
+          "ratio": 1.4425,
+          "anchor_spread": 0.0696,
+          "seconds": 18.0
+        },
+        {
+          "anchor_seed": 202,
+          "cv_seed": 2202,
+          "verdict": "fail",
+          "ratio": 1.5064,
+          "anchor_spread": 0.0624,
+          "seconds": 18.1
+        },
+        {
+          "anchor_seed": 303,
+          "cv_seed": 3303,
+          "verdict": "fail",
+          "ratio": 1.3016,
+          "anchor_spread": 0.0756,
+          "seconds": 17.7
+        },
+        {
+          "anchor_seed": 404,
+          "cv_seed": 4404,
+          "verdict": "fail",
+          "ratio": 1.6053,
+          "anchor_spread": 0.0608,
+          "seconds": 17.3
+        }
+      ]
+    },
+    {
+      "dataset": "steel-plates",
+      "status": "ok",
+      "n": 1941,
+      "p": 33,
+      "published": [
+        {
+          "anchor_seed": 7,
+          "cv_seed": 42,
+          "verdict": "pass",
+          "ratio": -0.0281,
+          "anchor_spread": 0.0366,
+          "seconds": 22.7
+        },
+        {
+          "anchor_seed": 101,
+          "cv_seed": 1101,
+          "verdict": "inconclusive",
+          "ratio": null,
+          "anchor_spread": -0.0026,
+          "seconds": 21.9
+        },
+        {
+          "anchor_seed": 202,
+          "cv_seed": 2202,
+          "verdict": "pass",
+          "ratio": -0.013,
+          "anchor_spread": 0.0397,
+          "seconds": 22.5
+        },
+        {
+          "anchor_seed": 303,
+          "cv_seed": 3303,
+          "verdict": "pass",
+          "ratio": -0.0193,
+          "anchor_spread": 0.0268,
+          "seconds": 22.2
+        },
+        {
+          "anchor_seed": 404,
+          "cv_seed": 4404,
+          "verdict": "inconclusive",
+          "ratio": null,
+          "anchor_spread": 0.0196,
+          "seconds": 22.4
+        }
+      ],
+      "constructed": [
+        {
+          "anchor_seed": 7,
+          "cv_seed": 42,
+          "verdict": "fail",
+          "ratio": 0.9438,
+          "anchor_spread": 0.0366,
+          "seconds": 25.5
+        },
+        {
+          "anchor_seed": 101,
+          "cv_seed": 1101,
+          "verdict": "inconclusive",
+          "ratio": null,
+          "anchor_spread": -0.0026,
+          "seconds": 23.9
+        },
+        {
+          "anchor_seed": 202,
+          "cv_seed": 2202,
+          "verdict": "fail",
+          "ratio": 0.8699,
+          "anchor_spread": 0.0397,
+          "seconds": 24.3
+        },
+        {
+          "anchor_seed": 303,
+          "cv_seed": 3303,
+          "verdict": "fail",
+          "ratio": 1.2697,
+          "anchor_spread": 0.0268,
+          "seconds": 24.6
+        },
+        {
+          "anchor_seed": 404,
+          "cv_seed": 4404,
+          "verdict": "inconclusive",
+          "ratio": null,
+          "anchor_spread": 0.0196,
+          "seconds": 24.7
+        }
+      ]
+    },
+    {
+      "dataset": "vehicle",
+      "status": "ok",
+      "n": 846,
+      "p": 18,
+      "published": [
+        {
+          "anchor_seed": 7,
+          "cv_seed": 42,
+          "verdict": "warn",
+          "ratio": 0.5007,
+          "anchor_spread": 0.0473,
+          "seconds": 11.5
+        },
+        {
+          "anchor_seed": 101,
+          "cv_seed": 1101,
+          "verdict": "warn",
+          "ratio": 0.514,
+          "anchor_spread": 0.0414,
+          "seconds": 11.8
+        },
+        {
+          "anchor_seed": 202,
+          "cv_seed": 2202,
+          "verdict": "pass",
+          "ratio": 0.3334,
+          "anchor_spread": 0.0284,
+          "seconds": 12.1
+        },
+        {
+          "anchor_seed": 303,
+          "cv_seed": 3303,
+          "verdict": "pass",
+          "ratio": -0.0014,
+          "anchor_spread": 0.0438,
+          "seconds": 12.1
+        },
+        {
+          "anchor_seed": 404,
+          "cv_seed": 4404,
+          "verdict": "fail",
+          "ratio": 0.8693,
+          "anchor_spread": 0.0449,
+          "seconds": 11.9
+        }
+      ],
+      "constructed": [
+        {
+          "anchor_seed": 7,
+          "cv_seed": 42,
+          "verdict": "warn",
+          "ratio": 0.6745,
+          "anchor_spread": 0.0473,
+          "seconds": 12.8
+        },
+        {
+          "anchor_seed": 101,
+          "cv_seed": 1101,
+          "verdict": "warn",
+          "ratio": 0.6569,
+          "anchor_spread": 0.0414,
+          "seconds": 16.0
+        },
+        {
+          "anchor_seed": 202,
+          "cv_seed": 2202,
+          "verdict": "warn",
+          "ratio": 0.6251,
+          "anchor_spread": 0.0284,
+          "seconds": 11.0
+        },
+        {
+          "anchor_seed": 303,
+          "cv_seed": 3303,
+          "verdict": "pass",
+          "ratio": 0.4321,
+          "anchor_spread": 0.0438,
+          "seconds": 11.0
+        },
+        {
+          "anchor_seed": 404,
+          "cv_seed": 4404,
+          "verdict": "pass",
+          "ratio": 0.3692,
+          "anchor_spread": 0.0449,
+          "seconds": 10.6
+        }
+      ]
+    },
+    {
+      "dataset": "sylvine",
+      "status": "ok",
+      "n": 2500,
+      "p": 20,
+      "published": [
+        {
+          "anchor_seed": 7,
+          "cv_seed": 42,
+          "verdict": "pass",
+          "ratio": -0.3133,
+          "anchor_spread": 0.0932,
+          "seconds": 26.4
+        },
+        {
+          "anchor_seed": 101,
+          "cv_seed": 1101,
+          "verdict": "pass",
+          "ratio": -0.4066,
+          "anchor_spread": 0.0728,
+          "seconds": 26.2
+        },
+        {
+          "anchor_seed": 202,
+          "cv_seed": 2202,
+          "verdict": "pass",
+          "ratio": -0.3267,
+          "anchor_spread": 0.1004,
+          "seconds": 27.1
+        },
+        {
+          "anchor_seed": 303,
+          "cv_seed": 3303,
+          "verdict": "pass",
+          "ratio": -0.3886,
+          "anchor_spread": 0.07,
+          "seconds": 26.5
+        },
+        {
+          "anchor_seed": 404,
+          "cv_seed": 4404,
+          "verdict": "pass",
+          "ratio": -0.403,
+          "anchor_spread": 0.0804,
+          "seconds": 28.0
+        }
+      ],
+      "constructed": [
+        {
+          "anchor_seed": 7,
+          "cv_seed": 42,
+          "verdict": "fail",
+          "ratio": 1.1888,
+          "anchor_spread": 0.0932,
+          "seconds": 31.3
+        },
+        {
+          "anchor_seed": 101,
+          "cv_seed": 1101,
+          "verdict": "fail",
+          "ratio": 1.4451,
+          "anchor_spread": 0.0728,
+          "seconds": 33.2
+        },
+        {
+          "anchor_seed": 202,
+          "cv_seed": 2202,
+          "verdict": "fail",
+          "ratio": 0.9641,
+          "anchor_spread": 0.1004,
+          "seconds": 28.9
+        },
+        {
+          "anchor_seed": 303,
+          "cv_seed": 3303,
+          "verdict": "fail",
+          "ratio": 1.5543,
+          "anchor_spread": 0.07,
+          "seconds": 28.4
+        },
+        {
+          "anchor_seed": 404,
+          "cv_seed": 4404,
+          "verdict": "fail",
+          "ratio": 1.398,
+          "anchor_spread": 0.0804,
+          "seconds": 26.1
+        }
+      ]
+    },
+    {
+      "dataset": "synthetic_control",
+      "status": "ok",
+      "n": 2000,
+      "p": 30,
+      "published": [
+        {
+          "anchor_seed": 7,
+          "cv_seed": 42,
+          "verdict": "pass",
+          "ratio": -1.3284,
+          "anchor_spread": 0.134,
+          "seconds": 33.0
+        },
+        {
+          "anchor_seed": 101,
+          "cv_seed": 1101,
+          "verdict": "pass",
+          "ratio": -1.7101,
+          "anchor_spread": 0.1035,
+          "seconds": 33.7
+        },
+        {
+          "anchor_seed": 202,
+          "cv_seed": 2202,
+          "verdict": "pass",
+          "ratio": -1.3633,
+          "anchor_spread": 0.1335,
+          "seconds": 33.5
+        },
+        {
+          "anchor_seed": 303,
+          "cv_seed": 3303,
+          "verdict": "pass",
+          "ratio": -1.5259,
+          "anchor_spread": 0.116,
+          "seconds": 34.8
+        },
+        {
+          "anchor_seed": 404,
+          "cv_seed": 4404,
+          "verdict": "pass",
+          "ratio": -1.7664,
+          "anchor_spread": 0.107,
+          "seconds": 40.3
+        }
+      ],
+      "constructed": [
+        {
+          "anchor_seed": 7,
+          "cv_seed": 42,
+          "verdict": "fail",
+          "ratio": 0.8694,
+          "anchor_spread": 0.134,
+          "seconds": 33.3
+        },
+        {
+          "anchor_seed": 101,
+          "cv_seed": 1101,
+          "verdict": "fail",
+          "ratio": 1.1594,
+          "anchor_spread": 0.1035,
+          "seconds": 32.9
+        },
+        {
+          "anchor_seed": 202,
+          "cv_seed": 2202,
+          "verdict": "fail",
+          "ratio": 0.8801,
+          "anchor_spread": 0.1335,
+          "seconds": 30.4
+        },
+        {
+          "anchor_seed": 303,
+          "cv_seed": 3303,
+          "verdict": "fail",
+          "ratio": 0.944,
+          "anchor_spread": 0.116,
+          "seconds": 29.4
+        },
+        {
+          "anchor_seed": 404,
+          "cv_seed": 4404,
+          "verdict": "fail",
+          "ratio": 1.0888,
+          "anchor_spread": 0.107,
+          "seconds": 29.6
+        }
+      ]
+    },
+    {
+      "dataset": "vowel",
+      "status": "ok",
+      "n": 990,
+      "p": 10,
+      "published": [
+        {
+          "anchor_seed": 7,
+          "cv_seed": 42,
+          "verdict": "pass",
+          "ratio": -4.0,
+          "anchor_spread": 0.0737,
+          "seconds": 15.4
+        },
+        {
+          "anchor_seed": 101,
+          "cv_seed": 1101,
+          "verdict": "pass",
+          "ratio": -3.4941,
+          "anchor_spread": 0.0859,
+          "seconds": 15.2
+        },
+        {
+          "anchor_seed": 202,
+          "cv_seed": 2202,
+          "verdict": "pass",
+          "ratio": -5.2807,
+          "anchor_spread": 0.0576,
+          "seconds": 15.3
+        },
+        {
+          "anchor_seed": 303,
+          "cv_seed": 3303,
+          "verdict": "pass",
+          "ratio": -4.2571,
+          "anchor_spread": 0.0707,
+          "seconds": 13.6
+        },
+        {
+          "anchor_seed": 404,
+          "cv_seed": 4404,
+          "verdict": "pass",
+          "ratio": -6.6667,
+          "anchor_spread": 0.0485,
+          "seconds": 13.4
+        }
+      ],
+      "constructed": [
+        {
+          "anchor_seed": 7,
+          "cv_seed": 42,
+          "verdict": "warn",
+          "ratio": 0.7397,
+          "anchor_spread": 0.0737,
+          "seconds": 11.3
+        },
+        {
+          "anchor_seed": 101,
+          "cv_seed": 1101,
+          "verdict": "warn",
+          "ratio": 0.6941,
+          "anchor_spread": 0.0859,
+          "seconds": 11.4
+        },
+        {
+          "anchor_seed": 202,
+          "cv_seed": 2202,
+          "verdict": "fail",
+          "ratio": 1.0526,
+          "anchor_spread": 0.0576,
+          "seconds": 11.3
+        },
+        {
+          "anchor_seed": 303,
+          "cv_seed": 3303,
+          "verdict": "fail",
+          "ratio": 0.8,
+          "anchor_spread": 0.0707,
+          "seconds": 11.4
+        },
+        {
+          "anchor_seed": 404,
+          "cv_seed": 4404,
+          "verdict": "fail",
+          "ratio": 1.0625,
+          "anchor_spread": 0.0485,
+          "seconds": 11.2
+        }
+      ]
+    },
+    {
+      "dataset": "wine",
+      "status": "ok",
+      "n": 178,
+      "p": 13,
+      "published": [
+        {
+          "anchor_seed": 7,
+          "cv_seed": 42,
+          "verdict": "pass",
+          "ratio": 0.0063,
+          "anchor_spread": 0.0503,
+          "seconds": 4.0
+        },
+        {
+          "anchor_seed": 101,
+          "cv_seed": 1101,
+          "verdict": "pass",
+          "ratio": -0.0536,
+          "anchor_spread": 0.1067,
+          "seconds": 4.0
+        },
+        {
+          "anchor_seed": 202,
+          "cv_seed": 2202,
+          "verdict": "pass",
+          "ratio": -0.1406,
+          "anchor_spread": 0.079,
+          "seconds": 4.0
+        },
+        {
+          "anchor_seed": 303,
+          "cv_seed": 3303,
+          "verdict": "pass",
+          "ratio": 0.0847,
+          "anchor_spread": 0.0675,
+          "seconds": 4.0
+        },
+        {
+          "anchor_seed": 404,
+          "cv_seed": 4404,
+          "verdict": "pass",
+          "ratio": -0.1655,
+          "anchor_spread": 0.0671,
+          "seconds": 4.0
+        }
+      ],
+      "constructed": [
+        {
+          "anchor_seed": 7,
+          "cv_seed": 42,
+          "verdict": "fail",
+          "ratio": 1.571,
+          "anchor_spread": 0.0503,
+          "seconds": 4.0
+        },
+        {
+          "anchor_seed": 101,
+          "cv_seed": 1101,
+          "verdict": "fail",
+          "ratio": 0.7857,
+          "anchor_spread": 0.1067,
+          "seconds": 3.9
+        },
+        {
+          "anchor_seed": 202,
+          "cv_seed": 2202,
+          "verdict": "fail",
+          "ratio": 1.2811,
+          "anchor_spread": 0.079,
+          "seconds": 4.9
+        },
+        {
+          "anchor_seed": 303,
+          "cv_seed": 3303,
+          "verdict": "fail",
+          "ratio": 1.2541,
+          "anchor_spread": 0.0675,
+          "seconds": 4.3
+        },
+        {
+          "anchor_seed": 404,
+          "cv_seed": 4404,
+          "verdict": "warn",
+          "ratio": 0.6572,
+          "anchor_spread": 0.0671,
+          "seconds": 4.2
+        }
+      ]
+    },
+    {
+      "dataset": "wdbc",
+      "status": "ok",
+      "n": 569,
+      "p": 30,
+      "published": [
+        {
+          "anchor_seed": 7,
+          "cv_seed": 42,
+          "verdict": "pass",
+          "ratio": 0.1742,
+          "anchor_spread": 0.0405,
+          "seconds": 9.5
+        },
+        {
+          "anchor_seed": 101,
+          "cv_seed": 1101,
+          "verdict": "inconclusive",
+          "ratio": null,
+          "anchor_spread": 0.0193,
+          "seconds": 9.5
+        },
+        {
+          "anchor_seed": 202,
+          "cv_seed": 2202,
+          "verdict": "pass",
+          "ratio": 0.0,
+          "anchor_spread": 0.0563,
+          "seconds": 9.6
+        },
+        {
+          "anchor_seed": 303,
+          "cv_seed": 3303,
+          "verdict": "pass",
+          "ratio": 0.2098,
+          "anchor_spread": 0.0333,
+          "seconds": 10.0
+        },
+        {
+          "anchor_seed": 404,
+          "cv_seed": 4404,
+          "verdict": "pass",
+          "ratio": 0.3744,
+          "anchor_spread": 0.0422,
+          "seconds": 9.2
+        }
+      ],
+      "constructed": [
+        {
+          "anchor_seed": 7,
+          "cv_seed": 42,
+          "verdict": "fail",
+          "ratio": 1.6059,
+          "anchor_spread": 0.0405,
+          "seconds": 9.9
+        },
+        {
+          "anchor_seed": 101,
+          "cv_seed": 1101,
+          "verdict": "inconclusive",
+          "ratio": null,
+          "anchor_spread": 0.0193,
+          "seconds": 9.9
+        },
+        {
+          "anchor_seed": 202,
+          "cv_seed": 2202,
+          "verdict": "fail",
+          "ratio": 1.1236,
+          "anchor_spread": 0.0563,
+          "seconds": 10.2
+        },
+        {
+          "anchor_seed": 303,
+          "cv_seed": 3303,
+          "verdict": "fail",
+          "ratio": 2.4793,
+          "anchor_spread": 0.0333,
+          "seconds": 10.1
+        },
+        {
+          "anchor_seed": 404,
+          "cv_seed": 4404,
+          "verdict": "fail",
+          "ratio": 1.4987,
+          "anchor_spread": 0.0422,
+          "seconds": 9.9
+        }
+      ]
+    },
+    {
+      "dataset": "wine-quality-red",
+      "status": "ok",
+      "n": 1599,
+      "p": 11,
+      "published": [
+        {
+          "anchor_seed": 7,
+          "cv_seed": 42,
+          "verdict": "pass",
+          "ratio": -1.5462,
+          "anchor_spread": 0.0607,
+          "seconds": 14.3
+        },
+        {
+          "anchor_seed": 101,
+          "cv_seed": 1101,
+          "verdict": "pass",
+          "ratio": -1.4903,
+          "anchor_spread": 0.0663,
+          "seconds": 14.4
+        },
+        {
+          "anchor_seed": 202,
+          "cv_seed": 2202,
+          "verdict": "pass",
+          "ratio": -1.9721,
+          "anchor_spread": 0.045,
+          "seconds": 14.5
+        },
+        {
+          "anchor_seed": 303,
+          "cv_seed": 3303,
+          "verdict": "pass",
+          "ratio": -1.759,
+          "anchor_spread": 0.0544,
+          "seconds": 14.1
+        },
+        {
+          "anchor_seed": 404,
+          "cv_seed": 4404,
+          "verdict": "pass",
+          "ratio": -1.6814,
+          "anchor_spread": 0.0569,
+          "seconds": 18.3
+        }
+      ],
+      "constructed": [
+        {
+          "anchor_seed": 7,
+          "cv_seed": 42,
+          "verdict": "fail",
+          "ratio": 1.3196,
+          "anchor_spread": 0.0607,
+          "seconds": 29.3
+        },
+        {
+          "anchor_seed": 101,
+          "cv_seed": 1101,
+          "verdict": "fail",
+          "ratio": 1.1131,
+          "anchor_spread": 0.0663,
+          "seconds": 29.0
+        },
+        {
+          "anchor_seed": 202,
+          "cv_seed": 2202,
+          "verdict": "fail",
+          "ratio": 1.6943,
+          "anchor_spread": 0.045,
+          "seconds": 28.2
+        },
+        {
+          "anchor_seed": 303,
+          "cv_seed": 3303,
+          "verdict": "fail",
+          "ratio": 1.2872,
+          "anchor_spread": 0.0544,
+          "seconds": 28.1
+        },
+        {
+          "anchor_seed": 404,
+          "cv_seed": 4404,
+          "verdict": "fail",
+          "ratio": 1.2535,
+          "anchor_spread": 0.0569,
+          "seconds": 28.3
+        }
+      ]
+    },
+    {
+      "dataset": "wine-quality-white",
+      "status": "ok",
+      "n": 2500,
+      "p": 11,
+      "published": [
+        {
+          "anchor_seed": 7,
+          "cv_seed": 42,
+          "verdict": "pass",
+          "ratio": -1.2841,
+          "anchor_spread": 0.0704,
+          "seconds": 24.2
+        },
+        {
+          "anchor_seed": 101,
+          "cv_seed": 1101,
+          "verdict": "pass",
+          "ratio": -1.7301,
+          "anchor_spread": 0.0652,
+          "seconds": 41.8
+        },
+        {
+          "anchor_seed": 202,
+          "cv_seed": 2202,
+          "verdict": "pass",
+          "ratio": -1.9402,
+          "anchor_spread": 0.0468,
+          "seconds": 41.2
+        },
+        {
+          "anchor_seed": 303,
+          "cv_seed": 3303,
+          "verdict": "pass",
+          "ratio": -2.2095,
+          "anchor_spread": 0.042,
+          "seconds": 41.0
+        },
+        {
+          "anchor_seed": 404,
+          "cv_seed": 4404,
+          "verdict": "pass",
+          "ratio": -1.5541,
+          "anchor_spread": 0.0628,
+          "seconds": 41.6
+        }
+      ],
+      "constructed": [
+        {
+          "anchor_seed": 7,
+          "cv_seed": 42,
+          "verdict": "fail",
+          "ratio": 1.1023,
+          "anchor_spread": 0.0704,
+          "seconds": 37.2
+        },
+        {
+          "anchor_seed": 101,
+          "cv_seed": 1101,
+          "verdict": "fail",
+          "ratio": 1.2086,
+          "anchor_spread": 0.0652,
+          "seconds": 36.4
+        },
+        {
+          "anchor_seed": 202,
+          "cv_seed": 2202,
+          "verdict": "fail",
+          "ratio": 1.6068,
+          "anchor_spread": 0.0468,
+          "seconds": 37.0
+        },
+        {
+          "anchor_seed": 303,
+          "cv_seed": 3303,
+          "verdict": "fail",
+          "ratio": 1.819,
+          "anchor_spread": 0.042,
+          "seconds": 36.5
+        },
+        {
+          "anchor_seed": 404,
+          "cv_seed": 4404,
+          "verdict": "fail",
+          "ratio": 1.3376,
+          "anchor_spread": 0.0628,
+          "seconds": 153.4
+        }
+      ]
+    },
+    {
+      "dataset": "yeast",
+      "status": "ok",
+      "n": 1484,
+      "p": 8,
+      "published": [
+        {
+          "anchor_seed": 7,
+          "cv_seed": 42,
+          "verdict": "pass",
+          "ratio": -0.5752,
+          "anchor_spread": 0.0586,
+          "seconds": 29.0
+        },
+        {
+          "anchor_seed": 101,
+          "cv_seed": 1101,
+          "verdict": "pass",
+          "ratio": -0.6615,
+          "anchor_spread": 0.0458,
+          "seconds": 29.6
+        },
+        {
+          "anchor_seed": 202,
+          "cv_seed": 2202,
+          "verdict": "pass",
+          "ratio": -0.2829,
+          "anchor_spread": 0.1024,
+          "seconds": 29.4
+        },
+        {
+          "anchor_seed": 303,
+          "cv_seed": 3303,
+          "verdict": "pass",
+          "ratio": -0.3657,
+          "anchor_spread": 0.0701,
+          "seconds": 29.3
+        },
+        {
+          "anchor_seed": 404,
+          "cv_seed": 4404,
+          "verdict": "pass",
+          "ratio": -0.471,
+          "anchor_spread": 0.0815,
+          "seconds": 29.5
+        }
+      ],
+      "constructed": [
+        {
+          "anchor_seed": 7,
+          "cv_seed": 42,
+          "verdict": "fail",
+          "ratio": 1.3796,
+          "anchor_spread": 0.0586,
+          "seconds": 23.4
+        },
+        {
+          "anchor_seed": 101,
+          "cv_seed": 1101,
+          "verdict": "fail",
+          "ratio": 1.7931,
+          "anchor_spread": 0.0458,
+          "seconds": 23.2
+        },
+        {
+          "anchor_seed": 202,
+          "cv_seed": 2202,
+          "verdict": "fail",
+          "ratio": 0.8357,
+          "anchor_spread": 0.1024,
+          "seconds": 141.5
+        },
+        {
+          "anchor_seed": 303,
+          "cv_seed": 3303,
+          "verdict": "fail",
+          "ratio": 1.2884,
+          "anchor_spread": 0.0701,
+          "seconds": 25.2
+        },
+        {
+          "anchor_seed": 404,
+          "cv_seed": 4404,
+          "verdict": "fail",
+          "ratio": 1.0167,
+          "anchor_spread": 0.0815,
+          "seconds": 18.6
+        }
+      ]
+    },
+    {
+      "dataset": "waveform",
+      "status": "ok",
+      "n": 2500,
+      "p": 40,
+      "published": [
+        {
+          "anchor_seed": 7,
+          "cv_seed": 42,
+          "verdict": "pass",
+          "ratio": 0.1575,
+          "anchor_spread": 0.1092,
+          "seconds": 41.0
+        },
+        {
+          "anchor_seed": 101,
+          "cv_seed": 1101,
+          "verdict": "pass",
+          "ratio": 0.0388,
+          "anchor_spread": 0.0928,
+          "seconds": 41.5
+        },
+        {
+          "anchor_seed": 202,
+          "cv_seed": 2202,
+          "verdict": "pass",
+          "ratio": 0.0803,
+          "anchor_spread": 0.0996,
+          "seconds": 40.7
+        },
+        {
+          "anchor_seed": 303,
+          "cv_seed": 3303,
+          "verdict": "pass",
+          "ratio": 0.0755,
+          "anchor_spread": 0.106,
+          "seconds": 39.9
+        },
+        {
+          "anchor_seed": 404,
+          "cv_seed": 4404,
+          "verdict": "pass",
+          "ratio": 0.1404,
+          "anchor_spread": 0.0912,
+          "seconds": 74.9
+        }
+      ],
+      "constructed": [
+        {
+          "anchor_seed": 7,
+          "cv_seed": 42,
+          "verdict": "fail",
+          "ratio": 1.2894,
+          "anchor_spread": 0.1092,
+          "seconds": 82.4
+        },
+        {
+          "anchor_seed": 101,
+          "cv_seed": 1101,
+          "verdict": "fail",
+          "ratio": 1.5517,
+          "anchor_spread": 0.0928,
+          "seconds": 82.6
+        },
+        {
+          "anchor_seed": 202,
+          "cv_seed": 2202,
+          "verdict": "fail",
+          "ratio": 1.5863,
+          "anchor_spread": 0.0996,
+          "seconds": 81.4
+        },
+        {
+          "anchor_seed": 303,
+          "cv_seed": 3303,
+          "verdict": "fail",
+          "ratio": 1.3245,
+          "anchor_spread": 0.106,
+          "seconds": 201.4
+        },
+        {
+          "anchor_seed": 404,
+          "cv_seed": 4404,
+          "verdict": "fail",
+          "ratio": 1.4781,
+          "anchor_spread": 0.0912,
+          "seconds": 62.3
+        }
+      ]
+    },
+    {
+      "dataset": "philippine",
+      "status": "ok",
+      "n": 2500,
+      "p": 308,
+      "published": [
+        {
+          "anchor_seed": 7,
+          "cv_seed": 42,
+          "verdict": "pass",
+          "ratio": -0.7568,
+          "anchor_spread": 0.0296,
+          "seconds": 177.5
+        },
+        {
+          "anchor_seed": 101,
+          "cv_seed": 1101,
+          "verdict": "inconclusive",
+          "ratio": null,
+          "anchor_spread": 0.0168,
+          "seconds": 188.6
+        },
+        {
+          "anchor_seed": 202,
+          "cv_seed": 2202,
+          "verdict": "pass",
+          "ratio": -0.7184,
+          "anchor_spread": 0.0412,
+          "seconds": 169.3
+        },
+        {
+          "anchor_seed": 303,
+          "cv_seed": 3303,
+          "verdict": "inconclusive",
+          "ratio": null,
+          "anchor_spread": 0.0028,
+          "seconds": 227.3
+        },
+        {
+          "anchor_seed": 404,
+          "cv_seed": 4404,
+          "verdict": "pass",
+          "ratio": -1.0441,
+          "anchor_spread": 0.0272,
+          "seconds": 443.4
+        }
+      ],
+      "constructed": [
+        {
+          "anchor_seed": 7,
+          "cv_seed": 42,
+          "verdict": "fail",
+          "ratio": 2.3919,
+          "anchor_spread": 0.0296,
+          "seconds": 150.6
+        },
+        {
+          "anchor_seed": 101,
+          "cv_seed": 1101,
+          "verdict": "inconclusive",
+          "ratio": null,
+          "anchor_spread": 0.0168,
+          "seconds": 157.3
+        },
+        {
+          "anchor_seed": 202,
+          "cv_seed": 2202,
+          "verdict": "fail",
+          "ratio": 1.6019,
+          "anchor_spread": 0.0412,
+          "seconds": 148.2
+        },
+        {
+          "anchor_seed": 303,
+          "cv_seed": 3303,
+          "verdict": "inconclusive",
+          "ratio": null,
+          "anchor_spread": 0.0028,
+          "seconds": 142.8
+        },
+        {
+          "anchor_seed": 404,
+          "cv_seed": 4404,
+          "verdict": "fail",
+          "ratio": 2.9853,
+          "anchor_spread": 0.0272,
+          "seconds": 140.9
+        }
+      ]
+    },
+    {
+      "dataset": "isolet",
+      "status": "ok",
+      "n": 2500,
+      "p": 400,
+      "published": [
+        {
+          "anchor_seed": 7,
+          "cv_seed": 42,
+          "verdict": "pass",
+          "ratio": 0.0247,
+          "anchor_spread": 0.0324,
+          "seconds": 346.6
+        },
+        {
+          "anchor_seed": 101,
+          "cv_seed": 1101,
+          "verdict": "inconclusive",
+          "ratio": null,
+          "anchor_spread": -0.0232,
+          "seconds": 356.5
+        },
+        {
+          "anchor_seed": 202,
+          "cv_seed": 2202,
+          "verdict": "inconclusive",
+          "ratio": null,
+          "anchor_spread": -0.0136,
+          "seconds": 366.1
+        },
+        {
+          "anchor_seed": 303,
+          "cv_seed": 3303,
+          "verdict": "inconclusive",
+          "ratio": null,
+          "anchor_spread": -0.0068,
+          "seconds": 361.2
+        },
+        {
+          "anchor_seed": 404,
+          "cv_seed": 4404,
+          "verdict": "inconclusive",
+          "ratio": null,
+          "anchor_spread": 0.0164,
+          "seconds": 688.5
+        }
+      ],
+      "constructed": [
+        {
+          "anchor_seed": 7,
+          "cv_seed": 42,
+          "verdict": "pass",
+          "ratio": 0.1235,
+          "anchor_spread": 0.0324,
+          "seconds": 175.1
+        },
+        {
+          "anchor_seed": 101,
+          "cv_seed": 1101,
+          "verdict": "inconclusive",
+          "ratio": null,
+          "anchor_spread": -0.0232,
+          "seconds": 175.9
+        },
+        {
+          "anchor_seed": 202,
+          "cv_seed": 2202,
+          "verdict": "inconclusive",
+          "ratio": null,
+          "anchor_spread": -0.0136,
+          "seconds": 162.2
+        },
+        {
+          "anchor_seed": 303,
+          "cv_seed": 3303,
+          "verdict": "inconclusive",
+          "ratio": null,
+          "anchor_spread": -0.0068,
+          "seconds": 165.3
+        },
+        {
+          "anchor_seed": 404,
+          "cv_seed": 4404,
+          "verdict": "inconclusive",
+          "ratio": null,
+          "anchor_spread": 0.0164,
+          "seconds": 158.5
+        }
+      ]
+    },
+    {
+      "dataset": "qsar-biodeg",
+      "status": "ok",
+      "n": 1055,
+      "p": 41,
+      "published": [
+        {
+          "anchor_seed": 7,
+          "cv_seed": 42,
+          "verdict": "pass",
+          "ratio": -0.1207,
+          "anchor_spread": 0.055,
+          "seconds": 11.0
+        },
+        {
+          "anchor_seed": 101,
+          "cv_seed": 1101,
+          "verdict": "inconclusive",
+          "ratio": null,
+          "anchor_spread": 0.0161,
+          "seconds": 11.0
+        },
+        {
+          "anchor_seed": 202,
+          "cv_seed": 2202,
+          "verdict": "inconclusive",
+          "ratio": null,
+          "anchor_spread": 0.0123,
+          "seconds": 11.1
+        },
+        {
+          "anchor_seed": 303,
+          "cv_seed": 3303,
+          "verdict": "pass",
+          "ratio": -0.2353,
+          "anchor_spread": 0.0322,
+          "seconds": 10.7
+        },
+        {
+          "anchor_seed": 404,
+          "cv_seed": 4404,
+          "verdict": "pass",
+          "ratio": 0.0882,
+          "anchor_spread": 0.0322,
+          "seconds": 10.8
+        }
+      ],
+      "constructed": [
+        {
+          "anchor_seed": 7,
+          "cv_seed": 42,
+          "verdict": "pass",
+          "ratio": -0.1207,
+          "anchor_spread": 0.055,
+          "seconds": 12.2
+        },
+        {
+          "anchor_seed": 101,
+          "cv_seed": 1101,
+          "verdict": "inconclusive",
+          "ratio": null,
+          "anchor_spread": 0.0161,
+          "seconds": 12.1
+        },
+        {
+          "anchor_seed": 202,
+          "cv_seed": 2202,
+          "verdict": "inconclusive",
+          "ratio": null,
+          "anchor_spread": 0.0123,
+          "seconds": 1018.7
+        },
+        {
+          "anchor_seed": 303,
+          "cv_seed": 3303,
+          "verdict": "pass",
+          "ratio": -0.3529,
+          "anchor_spread": 0.0322,
+          "seconds": 441.2
+        },
+        {
+          "anchor_seed": 404,
+          "cv_seed": 4404,
+          "verdict": "pass",
+          "ratio": -0.0294,
+          "anchor_spread": 0.0322,
+          "seconds": 2024.4
+        }
+      ]
+    },
+    {
+      "dataset": "segment",
+      "status": "ok",
+      "n": 2310,
+      "p": 17,
+      "published": [
+        {
+          "anchor_seed": 7,
+          "cv_seed": 42,
+          "verdict": "pass",
+          "ratio": -1.5139,
+          "anchor_spread": 0.0312,
+          "seconds": 16.6
+        },
+        {
+          "anchor_seed": 101,
+          "cv_seed": 1101,
+          "verdict": "inconclusive",
+          "ratio": null,
+          "anchor_spread": 0.0074,
+          "seconds": 17.3
+        },
+        {
+          "anchor_seed": 202,
+          "cv_seed": 2202,
+          "verdict": "inconclusive",
+          "ratio": null,
+          "anchor_spread": 0.0134,
+          "seconds": 17.5
+        },
+        {
+          "anchor_seed": 303,
+          "cv_seed": 3303,
+          "verdict": "pass",
+          "ratio": -2.2083,
+          "anchor_spread": 0.0208,
+          "seconds": 17.8
+        },
+        {
+          "anchor_seed": 404,
+          "cv_seed": 4404,
+          "verdict": "inconclusive",
+          "ratio": null,
+          "anchor_spread": 0.0087,
+          "seconds": 16.8
+        }
+      ],
+      "constructed": [
+        {
+          "anchor_seed": 7,
+          "cv_seed": 42,
+          "verdict": "pass",
+          "ratio": -0.3472,
+          "anchor_spread": 0.0312,
+          "seconds": 1448.3
+        },
+        {
+          "anchor_seed": 101,
+          "cv_seed": 1101,
+          "verdict": "inconclusive",
+          "ratio": null,
+          "anchor_spread": 0.0074,
+          "seconds": 2934.8
+        },
+        {
+          "anchor_seed": 202,
+          "cv_seed": 2202,
+          "verdict": "inconclusive",
+          "ratio": null,
+          "anchor_spread": 0.0134,
+          "seconds": 2877.9
+        },
+        {
+          "anchor_seed": 303,
+          "cv_seed": 3303,
+          "verdict": "pass",
+          "ratio": -0.5417,
+          "anchor_spread": 0.0208,
+          "seconds": 2994.4
+        },
+        {
+          "anchor_seed": 404,
+          "cv_seed": 4404,
+          "verdict": "inconclusive",
+          "ratio": null,
+          "anchor_spread": 0.0087,
+          "seconds": 1748.5
+        }
+      ]
+    },
+    {
+      "dataset": "gas-drift",
+      "status": "ok",
+      "n": 2500,
+      "p": 128,
+      "published": [
+        {
+          "anchor_seed": 7,
+          "cv_seed": 42,
+          "verdict": "pass",
+          "ratio": -0.0169,
+          "anchor_spread": 0.0236,
+          "seconds": 64.0
+        },
+        {
+          "anchor_seed": 101,
+          "cv_seed": 1101,
+          "verdict": "inconclusive",
+          "ratio": null,
+          "anchor_spread": 0.0148,
+          "seconds": 6305.6
+        },
+        {
+          "anchor_seed": 202,
+          "cv_seed": 2202,
+          "verdict": "inconclusive",
+          "ratio": null,
+          "anchor_spread": 0.016,
+          "seconds": 6659.5
+        },
+        {
+          "anchor_seed": 303,
+          "cv_seed": 3303,
+          "verdict": "inconclusive",
+          "ratio": null,
+          "anchor_spread": 0.0192,
+          "seconds": 66.1
+        },
+        {
+          "anchor_seed": 404,
+          "cv_seed": 4404,
+          "verdict": "inconclusive",
+          "ratio": null,
+          "anchor_spread": 0.0064,
+          "seconds": 62.4
+        }
+      ],
+      "constructed": [
+        {
+          "anchor_seed": 7,
+          "cv_seed": 42,
+          "verdict": "pass",
+          "ratio": 0.322,
+          "anchor_spread": 0.0236,
+          "seconds": 61.8
+        },
+        {
+          "anchor_seed": 101,
+          "cv_seed": 1101,
+          "verdict": "inconclusive",
+          "ratio": null,
+          "anchor_spread": 0.0148,
+          "seconds": 57.9
+        },
+        {
+          "anchor_seed": 202,
+          "cv_seed": 2202,
+          "verdict": "inconclusive",
+          "ratio": null,
+          "anchor_spread": 0.016,
+          "seconds": 58.8
+        },
+        {
+          "anchor_seed": 303,
+          "cv_seed": 3303,
+          "verdict": "inconclusive",
+          "ratio": null,
+          "anchor_spread": 0.0192,
+          "seconds": 60.1
+        },
+        {
+          "anchor_seed": 404,
+          "cv_seed": 4404,
+          "verdict": "inconclusive",
+          "ratio": null,
+          "anchor_spread": 0.0064,
+          "seconds": 60.7
+        }
+      ]
+    }
+  ]
+}

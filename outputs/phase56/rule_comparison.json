@@ -1,0 +1,83 @@
+{
+  "shared_datasets": 30,
+  "families": {
+    "equal": {
+      "in_anchor_panel": true,
+      "default_detected": 17,
+      "default_decidable": 21,
+      "composite_detected": 14,
+      "composite_decidable": 30,
+      "composite_detected_on_clean": 14,
+      "composite_decidable_on_clean": 16
+    },
+    "weighted": {
+      "in_anchor_panel": true,
+      "default_detected": 15,
+      "default_decidable": 21,
+      "composite_detected": 12,
+      "composite_decidable": 30,
+      "composite_detected_on_clean": 12,
+      "composite_decidable_on_clean": 16
+    },
+    "narrow": {
+      "in_anchor_panel": false,
+      "default_detected": 0,
+      "default_decidable": 21,
+      "composite_detected": 6,
+      "composite_decidable": 29,
+      "composite_detected_on_clean": 6,
+      "composite_decidable_on_clean": 15
+    },
+    "quadratic": {
+      "in_anchor_panel": false,
+      "default_detected": 0,
+      "default_decidable": 21,
+      "composite_detected": 16,
+      "composite_decidable": 30,
+      "composite_detected_on_clean": 16,
+      "composite_decidable_on_clean": 16
+    },
+    "interaction": {
+      "in_anchor_panel": false,
+      "default_detected": 0,
+      "default_decidable": 21,
+      "composite_detected": 16,
+      "composite_decidable": 30,
+      "composite_detected_on_clean": 16,
+      "composite_decidable_on_clean": 16
+    },
+    "rank": {
+      "in_anchor_panel": false,
+      "default_detected": 2,
+      "default_decidable": 21,
+      "composite_detected": 9,
+      "composite_decidable": 30,
+      "composite_detected_on_clean": 9,
+      "composite_decidable_on_clean": 16
+    }
+  },
+  "default_total_detected": 34,
+  "default_total_decidable": 126,
+  "composite_total_detected": 73,
+  "composite_total_decidable": 179,
+  "default_blind_families": [
+    "narrow",
+    "quadratic",
+    "interaction"
+  ],
+  "composite_recovers_in_blind_families": 38,
+  "default_false_fails": 0,
+  "composite_false_fails": 8,
+  "default_false_fail_names": [],
+  "composite_false_fail_names": [
+    "oml_15",
+    "oml_182",
+    "oml_2",
+    "oml_30",
+    "oml_36",
+    "oml_44",
+    "oml_488",
+    "oml_715"
+  ],
+  "manifest_ids_sha256": "9aac5baa0fc7a99672b2d893c26809f9686580cce44c1820fd9f31c03beee25d"
+}

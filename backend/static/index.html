@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Presentation Engagement Analyzer</title>
+<link rel="stylesheet" href="/assets/style.css">
+</head>
+<body>
+
+<div class="app">
+  <header class="topbar">
+    <div class="brand">
+      <span class="brand-mark">◆</span>
+      <span class="brand-name">EngagePredict</span>
+    </div>
+    <nav class="tabs">
+      <button class="tab active" data-view="analyze">New Analysis</button>
+      <button class="tab" data-view="history">History</button>
+    </nav>
+    <button class="topbar-link" id="about-btn">About this model</button>
+  </header>
+
+  <main class="content">
+
+    <!-- ============ ANALYZE VIEW ============ -->
+    <section id="view-analyze" class="view active">
+
+      <div class="hero">
+        <h1>Predict how your audience will engage</h1>
+        <p class="hero-sub">Upload a recorded presentation or paste a transcript.
+        Speech and linguistic features are analyzed against a model trained on
+        thousands of real presentations, and every piece of feedback is traced
+        back to a measured number — never invented.</p>
+      </div>
+
+      <div class="card input-card">
+        <div class="input-tabs">
+          <button class="input-tab active" data-mode="upload">Upload audio / video</button>
+          <button class="input-tab" data-mode="text">Paste transcript</button>
+        </div>
+
+        <div id="mode-upload" class="input-mode active">
+          <label id="dropzone" class="dropzone" for="file-input">
+            <div class="dropzone-icon">⬆</div>
+            <div class="dropzone-text">
+              <strong>Drop a file here</strong> or click to browse
+              <div class="dropzone-hint">MP3, WAV, MP4, MOV — processed locally, nothing leaves this machine</div>
+            </div>
+            <input id="file-input" type="file" accept="audio/*,video/*" hidden>
+          </label>
+          <div id="file-chosen" class="file-chosen" style="display:none">
+            <span id="file-chosen-name"></span>
+            <button id="file-clear" class="link-btn">remove</button>
+          </div>
+        </div>
+
+        <div id="mode-text" class="input-mode">
+          <textarea id="transcript-input" placeholder="Paste your presentation transcript here (at least 50 words)…"></textarea>
+          <div class="field-row">
+            <label class="field-label">Duration (seconds, optional)</label>
+            <input id="duration-input" type="number" min="1" placeholder="auto-estimated if left blank">
+          </div>
+        </div>
+
+        <button id="analyze-btn" class="btn-primary" disabled>Analyze presentation</button>
+        <div id="input-error" class="error-text" style="display:none"></div>
+      </div>
+
+      <!-- progress -->
+      <div id="progress-card" class="card progress-card" style="display:none">
+        <div class="spinner"></div>
+        <div class="progress-text">Analyzing your presentation…</div>
+        <ul class="stage-list">
+          <li data-stage="audio">Extracting audio</li>
+          <li data-stage="asr">Transcribing speech</li>
+          <li data-stage="acoustic_features">Analyzing voice &amp; delivery</li>
+          <li data-stage="text_features">Computing linguistic features</li>
+          <li data-stage="prediction">Predicting engagement</li>
+        </ul>
+      </div>
+
+      <!-- results -->
+      <div id="results" class="results" style="display:none"></div>
+
+    </section>
+
+    <!-- ============ HISTORY VIEW ============ -->
+    <section id="view-history" class="view">
+      <div class="hero hero-compact">
+        <h1>History</h1>
+        <p class="hero-sub">Past analyses, stored locally in this machine's database.</p>
+      </div>
+      <div id="history-stats" class="stats-row"></div>
+      <div id="history-list" class="card history-card"></div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    Cross-validated accuracy is reported honestly alongside every prediction —
+    see <button class="link-btn" id="about-link">About this model</button>.
+  </footer>
+</div>
+
+<!-- generic side/detail overlay, reused for history detail + explanations -->
+<div id="detail-overlay" class="overlay" style="display:none">
+  <div class="overlay-panel">
+    <button id="overlay-close" class="overlay-close">✕</button>
+    <div id="overlay-content"></div>
+  </div>
+</div>
+
+<!-- small popover for "what does this mean" -->
+<div id="explain-popover" class="popover" style="display:none">
+  <div class="popover-title" id="explain-title"></div>
+  <div class="popover-body" id="explain-body"></div>
+</div>
+
+<script src="/assets/app.js"></script>
+</body>
+</html>

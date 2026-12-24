@@ -1,0 +1,22 @@
+{
+  "generated_at_utc": "2026-08-18T09:08:38.179204+00:00",
+  "n_talks": 360,
+  "runs_per_talk": 8,
+  "alpha_8run": 0.7975,
+  "implied_single_run_alpha": 0.33,
+  "rho_one_run": -0.0096,
+  "rho_eight_run_mean": 0.0243,
+  "rho_one_run_disattenuated": -0.0168,
+  "best_readability_feature": "read_smog",
+  "best_readability_rho": -0.2702,
+  "readability_rhos": {
+    "read_flesch_ease": 0.2669,
+    "read_flesch_kincaid": -0.2613,
+    "read_gunning_fog": -0.261,
+    "read_smog": -0.2702,
+    "read_ari": -0.2634,
+    "read_pct_difficult_words": -0.1116
+  },
+  "clarity_beats_readability_at_8_runs": false,
+  "verdict": "null holds under a reliable instrument"
+}

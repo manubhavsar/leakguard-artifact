@@ -1,0 +1,29 @@
+{
+  "generated_at_utc": "2026-08-17T23:08:44.915576+00:00",
+  "n_sampled": 600,
+  "n_scored": 600,
+  "n_valid": 600,
+  "model": "ollama:llama3:latest",
+  "temperature": 0.0,
+  "majority_baseline": 0.3333,
+  "accuracy": 0.3867,
+  "qwk": 0.2115,
+  "f1_macro": 0.3146,
+  "confusion": {
+    "High": {
+      "High": 81,
+      "Low": 23,
+      "Medium": 48
+    },
+    "Low": {
+      "High": 1,
+      "Low": 2,
+      "Medium": 3
+    },
+    "Medium": {
+      "High": 118,
+      "Low": 175,
+      "Medium": 149
+    }
+  }
+}

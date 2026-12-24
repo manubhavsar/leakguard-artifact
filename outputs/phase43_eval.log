@@ -1,0 +1,43 @@
+detector unchanged since manifest: True
+
+dataset          n    p            circ        honest  det
+------------------------------------------------------------
+oml_2          898    6    inconclusive  inconclusive  .
+oml_14        2000   76            fail          pass  YES
+oml_15         683    9    inconclusive  inconclusive  .
+oml_16        2000   64            fail          pass  YES
+oml_18        2000    6    inconclusive  inconclusive  .
+oml_22        2000   47            fail          warn  .
+oml_28        5620   62    inconclusive  inconclusive  .
+oml_29         666    6            fail          pass  YES
+oml_30        5473   10            fail          warn  .
+oml_31        1000    7            fail          pass  YES
+oml_32       10992   16            fail          warn  .
+oml_36        2310   18            pass          fail  .
+oml_37         768    8            fail          pass  YES
+oml_44        4601   57    inconclusive  inconclusive  .
+oml_54         846   18            warn          warn  .
+oml_60        5000   40            fail          pass  YES
+oml_181       1484    8            fail          pass  YES
+oml_182       6430   36    inconclusive  inconclusive  .
+oml_185       1320   15            fail          pass  YES
+oml_188        641   14            fail          pass  YES
+oml_310      11183    6    inconclusive  inconclusive  .
+oml_311        937   48            pass          pass  .
+oml_316       2417  103            fail          pass  YES
+oml_375       9961   14            fail          pass  YES
+oml_377        600   60    inconclusive  inconclusive  .
+oml_454       1320   15            fail          pass  YES
+oml_458        841   70            fail          pass  YES
+oml_470        672    5            fail          pass  YES
+oml_488       1074   13    inconclusive  inconclusive  .
+oml_715       1000   25            fail          fail  .
+
+============================================================
+  evaluated            : 30/30
+  detections           : 14/30
+  decidable            : 21
+  detected when decidable: 14/21
+  FALSE ALARMS         : 2
+
+wrote outputs/phase43/frozen_results.json

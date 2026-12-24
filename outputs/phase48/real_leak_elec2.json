@@ -1,0 +1,83 @@
+{
+ "dataset": "electricity (ELEC2)",
+ "openml_data_id": 151,
+ "documented_label_rule": "class = change of NSW price relative to a moving average of the last 24 hours (OpenML 151 description); nswprice is feature column 3",
+ "independent_critique": "Zliobaite, 'How good is the Electricity benchmark for evaluating concept drift adaptation', arXiv:1301.3524, 2013",
+ "provenance_verification": [
+  {
+   "window_half_hours": 24,
+   "window_hours": 12.0,
+   "n_scored": 45289,
+   "accuracy": 0.8566
+  },
+  {
+   "window_half_hours": 48,
+   "window_hours": 24.0,
+   "n_scored": 45265,
+   "accuracy": 0.9944
+  },
+  {
+   "window_half_hours": 96,
+   "window_hours": 48.0,
+   "n_scored": 45217,
+   "accuracy": 0.9064
+  }
+ ],
+ "provenance_best": {
+  "window_half_hours": 48,
+  "window_hours": 24.0,
+  "n_scored": 45265,
+  "accuracy": 0.9944
+ },
+ "screen_on_published_label": {
+  "raw_verdict": "pass",
+  "raw_spread": null,
+  "calibrated_verdict": "pass",
+  "ratio": -1.7245,
+  "anchor_spread": 0.0392
+ },
+ "composite_screen": {
+  "available": true,
+  "verdict": "fail",
+  "components": {
+   "narrow": 0.4904,
+   "distributed": -1.7957,
+   "nonlinear": 1.7245
+  },
+  "strongest": "nonlinear",
+  "score": 1.7245,
+  "detail": "strongest calibrated component: nonlinear at +1.72 (narrow +0.49, distributed -1.80, nonlinear +1.72); each component is divided by what it yields on a known-circular label built on this same X, so 1 means the label behaves like one we know to be leaky by that measure"
+ },
+ "diagnosis": {
+  "base_rate": 0.5892,
+  "best_linear_all_features": 0.6884,
+  "best_flexible_all_features": 0.8112,
+  "spread_linear_minus_flexible": -0.1228,
+  "single_feature_stumps": {
+   "date": 0.5892,
+   "period": 0.5892,
+   "nswprice": 0.754,
+   "nswdemand": 0.5892,
+   "vicprice": 0.656,
+   "vicdemand": 0.598,
+   "transfer": 0.5892
+  },
+  "best_single_feature": "nswprice",
+  "best_single_feature_accuracy": 0.754,
+  "stump_beats_linear_on_all_features": true
+ },
+ "localiser": {
+  "available": true,
+  "verdict": "info",
+  "suspects": [
+   "nswprice"
+  ],
+  "k_chosen": null,
+  "nswprice_rank": 1
+ },
+ "screen_missed_the_real_leak": true,
+ "outcome": "The primary screen passes. The auxiliary composite screen fails, and the component that fires is the sign-flipped spread -- the one the paper introduces for irregular targets. The localiser names the responsible column first of seven. The prediction Section 7 makes about narrow and irregular leaks is therefore confirmed on a real leak that nobody planted.",
+ "why": "The screen looks for labels that are unusually accessible to linear models, which is what an approximately linear composite of several columns looks like. ELEC2's leak is a threshold on a single column. Flexible models exploit a threshold better than linear ones, so the spread moves away from the detection region rather than towards it. This is the k=1, non-composite corner the operating envelope already reports as undetectable, so the miss is predicted by the envelope rather than discovered in spite of it.",
+ "n_used": 2500,
+ "seed": 42
+}

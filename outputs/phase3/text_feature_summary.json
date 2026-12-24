@@ -1,0 +1,22 @@
+{
+  "generated_at_utc": "2026-08-15T12:01:44.668039+00:00",
+  "talks_in": 2047,
+  "talks_featurised": 2045,
+  "dropped_too_short": [
+    "jamila_lyiscott_3_ways_to_speak_english",
+    "lee_mokobe_a_powerful_poem_about_what_it_feels_like_to_be_transgender"
+  ],
+  "n_linguistic_features": 70,
+  "n_leakage_features": 9,
+  "markers_stripped_before_featurisation": true,
+  "feature_families": {
+    "readability": 6,
+    "lexical": 7,
+    "syntactic": 6,
+    "discourse": 13,
+    "sentiment": 31,
+    "rhetoric_pacing": 5,
+    "meta": 2
+  },
+  "nan_columns": {}
+}

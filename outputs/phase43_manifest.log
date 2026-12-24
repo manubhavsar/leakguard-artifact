@@ -1,0 +1,39 @@
+excluding 82 datasets already used
+780 ids satisfy the published size bounds
+  [ 1] id=2      n=898    p=6    c=5
+  [ 2] id=14     n=2000   p=76   c=10
+  [ 3] id=15     n=683    p=9    c=2
+  [ 4] id=16     n=2000   p=64   c=10
+  [ 5] id=18     n=2000   p=6    c=10
+  [ 6] id=22     n=2000   p=47   c=10
+  [ 7] id=28     n=5620   p=62   c=10
+  [ 8] id=29     n=666    p=6    c=2
+  [ 9] id=30     n=5473   p=10   c=5
+  [10] id=31     n=1000   p=7    c=2
+  [11] id=32     n=10992  p=16   c=10
+  [12] id=36     n=2310   p=18   c=7
+  [13] id=37     n=768    p=8    c=2
+  [14] id=44     n=4601   p=57   c=2
+  [15] id=54     n=846    p=18   c=4
+  [16] id=60     n=5000   p=40   c=3
+  [17] id=181    n=1484   p=8    c=10
+  [18] id=182    n=6430   p=36   c=6
+  [19] id=185    n=1320   p=15   c=3
+  [20] id=188    n=641    p=14   c=5
+  [21] id=310    n=11183  p=6    c=2
+  [22] id=311    n=937    p=48   c=2
+  [23] id=316    n=2417   p=103  c=2
+  [24] id=375    n=9961   p=14   c=9
+  [25] id=377    n=600    p=60   c=6
+  [26] id=454    n=1320   p=15   c=3
+  [27] id=458    n=841    p=70   c=4
+  [28] id=470    n=672    p=5    c=2
+  [29] id=488    n=1074   p=13   c=4
+  [30] id=715    n=1000   p=25   c=2
+
+  tried 33 ids, selected 30
+  ids sha256      : 9aac5baa0fc7a996...
+  leakguard sha256: 700715390d535cd5...
+
+wrote outputs/phase43/frozen_manifest.json
+COMMIT THIS MANIFEST BEFORE RUNNING --evaluate

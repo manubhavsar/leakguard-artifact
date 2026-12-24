@@ -1,0 +1,338 @@
+{
+  "n_decidable": 37,
+  "decidable_datasets": [
+    "adult",
+    "banknote",
+    "breast_cancer",
+    "california_housing",
+    "churn",
+    "climate",
+    "credit-g",
+    "diabetes",
+    "digits",
+    "eeg-eye-state",
+    "electricity",
+    "ilpd",
+    "ionosphere",
+    "iris",
+    "isolet",
+    "letter",
+    "libras",
+    "mfeat-factors",
+    "mfeat-fourier",
+    "mfeat-karhunen",
+    "mfeat-zernike",
+    "ozone",
+    "page-blocks",
+    "pendigits",
+    "philippine",
+    "phoneme",
+    "steel-plates",
+    "sylvine",
+    "synthetic_control",
+    "vehicle",
+    "vowel",
+    "waveform",
+    "wdbc",
+    "wine",
+    "wine-quality-red",
+    "wine-quality-white",
+    "yeast"
+  ],
+  "recomputed_entries": [
+    {
+      "dataset": "iris",
+      "status": "ok",
+      "ratio_circ": 1.0,
+      "ratio_honest": -0.3333,
+      "anchor_spread": 0.02,
+      "cal_circ": "fail",
+      "cal_honest": "pass",
+      "inconclusive": false,
+      "seconds": 12.6
+    },
+    {
+      "dataset": "wine",
+      "status": "ok",
+      "ratio_circ": 1.571,
+      "ratio_honest": 0.0063,
+      "anchor_spread": 0.0503,
+      "cal_circ": "fail",
+      "cal_honest": "pass",
+      "inconclusive": false,
+      "seconds": 13.4
+    },
+    {
+      "dataset": "diabetes",
+      "status": "ok",
+      "ratio_circ": 1.8214,
+      "ratio_honest": -0.1793,
+      "anchor_spread": 0.0385,
+      "cal_circ": "fail",
+      "cal_honest": "pass",
+      "inconclusive": false,
+      "seconds": 16.5
+    },
+    {
+      "dataset": "breast_cancer",
+      "status": "ok",
+      "ratio_circ": 1.6059,
+      "ratio_honest": 0.1742,
+      "anchor_spread": 0.0405,
+      "cal_circ": "fail",
+      "cal_honest": "pass",
+      "inconclusive": false,
+      "seconds": 21.5
+    },
+    {
+      "dataset": "adult",
+      "status": "ok",
+      "ratio_circ": 0.9067,
+      "ratio_honest": 0.16,
+      "anchor_spread": 0.03,
+      "cal_circ": "fail",
+      "cal_honest": "pass",
+      "inconclusive": false,
+      "seconds": 23.5
+    },
+    {
+      "dataset": "california_housing",
+      "status": "ok",
+      "ratio_circ": 1.0749,
+      "ratio_honest": -0.8634,
+      "anchor_spread": 0.0757,
+      "cal_circ": "fail",
+      "cal_honest": "pass",
+      "inconclusive": false,
+      "seconds": 31.1
+    },
+    {
+      "dataset": "credit-g",
+      "status": "ok",
+      "ratio_circ": 1.1186,
+      "ratio_honest": 0.1525,
+      "anchor_spread": 0.059,
+      "cal_circ": "fail",
+      "cal_honest": "pass",
+      "inconclusive": false,
+      "seconds": 21.6
+    },
+    {
+      "dataset": "phoneme",
+      "status": "ok",
+      "ratio_circ": 1.5605,
+      "ratio_honest": -2.0892,
+      "anchor_spread": 0.0628,
+      "cal_circ": "fail",
+      "cal_honest": "pass",
+      "inconclusive": false,
+      "seconds": 26.2
+    },
+    {
+      "dataset": "vehicle",
+      "status": "ok",
+      "ratio_circ": 0.6745,
+      "ratio_honest": 0.5007,
+      "anchor_spread": 0.0473,
+      "cal_circ": "warn",
+      "cal_honest": "warn",
+      "inconclusive": false,
+      "seconds": 23.6
+    },
+    {
+      "dataset": "synthetic_control",
+      "status": "ok",
+      "ratio_circ": 0.8694,
+      "ratio_honest": -1.3284,
+      "anchor_spread": 0.134,
+      "cal_circ": "fail",
+      "cal_honest": "pass",
+      "inconclusive": false,
+      "seconds": 41.9
+    },
+    {
+      "dataset": "digits",
+      "status": "ok",
+      "ratio_circ": -0.1426,
+      "ratio_honest": -0.3267,
+      "anchor_spread": 0.0273,
+      "cal_circ": "pass",
+      "cal_honest": "pass",
+      "inconclusive": false,
+      "seconds": 43.8
+    },
+    {
+      "dataset": "wine-quality-white",
+      "status": "ok",
+      "ratio_circ": 1.1023,
+      "ratio_honest": -1.2841,
+      "anchor_spread": 0.0704,
+      "cal_circ": "fail",
+      "cal_honest": "pass",
+      "inconclusive": false,
+      "seconds": 27.3
+    },
+    {
+      "dataset": "ilpd",
+      "status": "ok",
+      "ratio_circ": 1.8429,
+      "ratio_honest": 0.5926,
+      "anchor_spread": 0.0549,
+      "cal_circ": "fail",
+      "cal_honest": "warn",
+      "inconclusive": false,
+      "seconds": 12.0
+    },
+    {
+      "dataset": "banknote",
+      "status": "ok",
+      "ratio_circ": 1.0,
+      "ratio_honest": -0.6128,
+      "anchor_spread": 0.0226,
+      "cal_circ": "fail",
+      "cal_honest": "pass",
+      "inconclusive": false,
+      "seconds": 18.1
+    },
+    {
+      "dataset": "electricity",
+      "status": "ok",
+      "ratio_circ": 0.8571,
+      "ratio_honest": -1.7245,
+      "anchor_spread": 0.0392,
+      "cal_circ": "fail",
+      "cal_honest": "pass",
+      "inconclusive": false,
+      "seconds": 22.0
+    },
+    {
+      "dataset": "mfeat-fourier",
+      "status": "ok",
+      "ratio_circ": 1.4375,
+      "ratio_honest": -0.35,
+      "anchor_spread": 0.08,
+      "cal_circ": "fail",
+      "cal_honest": "pass",
+      "inconclusive": false,
+      "seconds": 59.7
+    }
+  ],
+  "note": "Every decidable entry in the 71-benchmark suite. The 16 entries phase 49 could not use were missing a stored per-entry calibrated ratio, not missing data: phase 30 recorded verdicts and raw spreads only. They are recomputed here with the same frozen detector.",
+  "on_decidable": [
+    {
+      "statistic": "linear_minus_forest",
+      "label": "linear minus random forest",
+      "ours": true,
+      "separation_auc": 0.9912,
+      "ci95": [
+        0.9766,
+        1.0
+      ]
+    },
+    {
+      "statistic": "calibrated_ratio",
+      "label": "calibrated ratio R (shipped)",
+      "ours": true,
+      "separation_auc": 0.9803,
+      "ci95": [
+        0.9518,
+        1.0
+      ]
+    },
+    {
+      "statistic": "family_spread",
+      "label": "model-family spread S",
+      "ours": true,
+      "separation_auc": 0.9722,
+      "ci95": [
+        0.9401,
+        0.9956
+      ]
+    },
+    {
+      "statistic": "linear_minus_boosting",
+      "label": "linear minus gradient boosting",
+      "ours": true,
+      "separation_auc": 0.9591,
+      "ci95": [
+        0.9211,
+        0.9898
+      ]
+    },
+    {
+      "statistic": "max_abs_corr",
+      "label": "strongest single-feature Spearman",
+      "ours": false,
+      "separation_auc": 0.8174,
+      "ci95": [
+        0.7173,
+        0.9145
+      ]
+    },
+    {
+      "statistic": "linear_accuracy",
+      "label": "linear accuracy (`too good to be true')",
+      "ours": false,
+      "separation_auc": 0.8112,
+      "ci95": [
+        0.6822,
+        0.916
+      ]
+    },
+    {
+      "statistic": "best_single_auc",
+      "label": "best single-feature AUC",
+      "ours": false,
+      "separation_auc": 0.7772,
+      "ci95": [
+        0.6611,
+        0.8773
+      ]
+    },
+    {
+      "statistic": "importance_concentration",
+      "label": "random-forest importance concentration",
+      "ours": false,
+      "separation_auc": 0.5394,
+      "ci95": [
+        0.4993,
+        0.591
+      ]
+    },
+    {
+      "statistic": "max_mutual_info",
+      "label": "strongest single-feature mutual information",
+      "ours": false,
+      "separation_auc": 0.4668,
+      "ci95": [
+        0.3469,
+        0.591
+      ]
+    },
+    {
+      "statistic": "best_stump",
+      "label": "best single-feature decision stump",
+      "ours": false,
+      "separation_auc": 0.4405,
+      "ci95": [
+        0.2878,
+        0.5946
+      ]
+    }
+  ],
+  "ranking_matches_21_entry_comparison": false,
+  "previous_ranking": [
+    "linear_minus_forest",
+    "calibrated_ratio",
+    "linear_minus_boosting",
+    "family_spread",
+    "max_abs_corr",
+    "linear_accuracy",
+    "best_single_auc",
+    "importance_concentration",
+    "best_stump",
+    "max_mutual_info"
+  ],
+  "bootstrap_draws": 2000,
+  "seed": 0
+}

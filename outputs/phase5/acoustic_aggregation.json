@@ -1,0 +1,23 @@
+{
+  "generated_at_utc": "2026-08-16T05:13:48.520273+00:00",
+  "segments": 270322,
+  "talks_aggregated": 2396,
+  "talks_joined_to_labels": 1854,
+  "egemaps_parameters": 88,
+  "candidate_features": 183,
+  "leak_threshold_rho": 0.25,
+  "kept": 174,
+  "rejected": 9,
+  "rejected_features": [
+    "F0semitoneFrom27.5Hz_sma3nz_amean_std",
+    "F0semitoneFrom27.5Hz_sma3nz_percentile50.0_std",
+    "F0semitoneFrom27.5Hz_sma3nz_percentile80.0_std",
+    "loudness_sma3_amean_std",
+    "loudness_sma3_percentile20.0_std",
+    "mfcc2_sma3_amean_std",
+    "slopeUV0-500_sma3nz_amean_std",
+    "spectralFluxUV_sma3nz_amean_std",
+    "ac_wps_sd"
+  ],
+  "note": "Between-segment gap features were never constructed: docs/AUDIT.md shows total gap time correlates +0.496 with (Laughter). This screen catches the subtler cases, such as speaking-rate variance inflated by laugh-truncated segments."
+}

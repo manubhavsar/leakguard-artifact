@@ -1,0 +1,176 @@
+{
+  "generated_at_utc": "2026-08-18T06:40:26.098967+00:00",
+  "n_tests": 18,
+  "family_alpha": 0.05,
+  "method": "Benjamini-Hochberg FDR, cross-checked with Bonferroni",
+  "results": [
+    {
+      "test": "leakage.A2_speaker_leakage",
+      "raw_p": 0.7151,
+      "raw_significant": false,
+      "bh_fdr_p": 0.804488,
+      "bh_significant": false,
+      "bonferroni_p": 1.0,
+      "bonferroni_significant": false
+    },
+    {
+      "test": "leakage.B_reaction_markers",
+      "raw_p": 2.634e-06,
+      "raw_significant": true,
+      "bh_fdr_p": 9e-06,
+      "bh_significant": true,
+      "bonferroni_p": 4.7e-05,
+      "bonferroni_significant": true
+    },
+    {
+      "test": "leakage.C_circular_label",
+      "raw_p": 1.057e-23,
+      "raw_significant": true,
+      "bh_fdr_p": 0.0,
+      "bh_significant": true,
+      "bonferroni_p": 0.0,
+      "bonferroni_significant": true
+    },
+    {
+      "test": "modality.fused_vs_text",
+      "raw_p": 0.63212,
+      "raw_significant": false,
+      "bh_fdr_p": 0.79836,
+      "bh_significant": false,
+      "bonferroni_p": 1.0,
+      "bonferroni_significant": false
+    },
+    {
+      "test": "modality.fused_vs_audio",
+      "raw_p": 1e-300,
+      "raw_significant": true,
+      "bh_fdr_p": 0.0,
+      "bh_significant": true,
+      "bonferroni_p": 0.0,
+      "bonferroni_significant": true
+    },
+    {
+      "test": "modality.text_vs_audio",
+      "raw_p": 1e-300,
+      "raw_significant": true,
+      "bh_fdr_p": 0.0,
+      "bh_significant": true,
+      "bonferroni_p": 0.0,
+      "bonferroni_significant": true
+    },
+    {
+      "test": "modality.unscreened_vs_screened_audio",
+      "raw_p": 0.6653,
+      "raw_significant": false,
+      "bh_fdr_p": 0.79836,
+      "bh_significant": false,
+      "bonferroni_p": 1.0,
+      "bonferroni_significant": false
+    },
+    {
+      "test": "audio_scaling.best_audio_vs_v1",
+      "raw_p": 0.13092,
+      "raw_significant": false,
+      "bh_fdr_p": 0.235656,
+      "bh_significant": false,
+      "bonferroni_p": 1.0,
+      "bonferroni_significant": false
+    },
+    {
+      "test": "audio_scaling.best_fused_vs_text",
+      "raw_p": 0.01025,
+      "raw_significant": true,
+      "bh_fdr_p": 0.026357,
+      "bh_significant": true,
+      "bonferroni_p": 0.1845,
+      "bonferroni_significant": false
+    },
+    {
+      "test": "tfidf.best_config_vs_handcrafted",
+      "raw_p": 0.00017,
+      "raw_significant": true,
+      "bh_fdr_p": 0.00051,
+      "bh_significant": true,
+      "bonferroni_p": 0.00306,
+      "bonferroni_significant": true
+    },
+    {
+      "test": "readability_collapse.cost",
+      "raw_p": 0.91184,
+      "raw_significant": false,
+      "bh_fdr_p": 0.965478,
+      "bh_significant": false,
+      "bonferroni_p": 1.0,
+      "bonferroni_significant": false
+    },
+    {
+      "test": "llm_in_model.llm_adds_to_text",
+      "raw_p": 0.98973,
+      "raw_significant": false,
+      "bh_fdr_p": 0.98973,
+      "bh_significant": false,
+      "bonferroni_p": 1.0,
+      "bonferroni_significant": false
+    },
+    {
+      "test": "llm_in_model.llm_substitutes_for_readability",
+      "raw_p": 0.21424,
+      "raw_significant": false,
+      "bh_fdr_p": 0.323865,
+      "bh_significant": false,
+      "bonferroni_p": 1.0,
+      "bonferroni_significant": false
+    },
+    {
+      "test": "llm_in_model.llm_vs_readability_alone",
+      "raw_p": 1e-300,
+      "raw_significant": true,
+      "bh_fdr_p": 0.0,
+      "bh_significant": true,
+      "bonferroni_p": 0.0,
+      "bonferroni_significant": true
+    },
+    {
+      "test": "gap_leakage.accuracy",
+      "raw_p": 0.21591,
+      "raw_significant": false,
+      "bh_fdr_p": 0.323865,
+      "bh_significant": false,
+      "bonferroni_p": 1.0,
+      "bonferroni_significant": false
+    },
+    {
+      "test": "gap_leakage.qwk",
+      "raw_p": 0.04326,
+      "raw_significant": true,
+      "bh_fdr_p": 0.08652,
+      "bh_significant": false,
+      "bonferroni_p": 0.77868,
+      "bonferroni_significant": false
+    },
+    {
+      "test": "collinearity_fix.accuracy",
+      "raw_p": 0.023,
+      "raw_significant": true,
+      "bh_fdr_p": 0.05175,
+      "bh_significant": false,
+      "bonferroni_p": 0.414,
+      "bonferroni_significant": false
+    },
+    {
+      "test": "collinearity_fix.qwk",
+      "raw_p": 0.3717,
+      "raw_significant": false,
+      "bh_fdr_p": 0.514662,
+      "bh_significant": false,
+      "bonferroni_p": 1.0,
+      "bonferroni_significant": false
+    }
+  ],
+  "n_flipped_by_bh": 2,
+  "flipped_tests": [
+    "gap_leakage.qwk",
+    "collinearity_fix.accuracy"
+  ],
+  "note": "Tests are pooled across independently designed experiments, each a single planned comparison within its own analysis; pooling them into one family is a conservative additional check beyond what each experiment's own design required."
+}

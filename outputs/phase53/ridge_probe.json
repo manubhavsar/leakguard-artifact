@@ -1,0 +1,52 @@
+{
+ "rows": [
+  {
+   "n_classes": 2,
+   "model": "logistic regression",
+   "accuracy": 0.976
+  },
+  {
+   "n_classes": 2,
+   "model": "linear SVM",
+   "accuracy": 0.9825
+  },
+  {
+   "n_classes": 2,
+   "model": "ridge (one-vs-rest)",
+   "accuracy": 0.9575
+  },
+  {
+   "n_classes": 3,
+   "model": "logistic regression",
+   "accuracy": 0.9675
+  },
+  {
+   "n_classes": 3,
+   "model": "linear SVM",
+   "accuracy": 0.957
+  },
+  {
+   "n_classes": 3,
+   "model": "ridge (one-vs-rest)",
+   "accuracy": 0.7435
+  }
+ ],
+ "ridge_per_class_recall_3class": {
+  "C0": 0.9865,
+  "C1": 0.2568,
+  "C2": 0.9865
+ },
+ "two_class": {
+  "logistic regression": 0.976,
+  "linear SVM": 0.9825,
+  "ridge (one-vs-rest)": 0.9575
+ },
+ "three_class": {
+  "logistic regression": 0.9675,
+  "linear SVM": 0.957,
+  "ridge (one-vs-rest)": 0.7435
+ },
+ "hypothesis_confirmed": true,
+ "explanation": "RidgeClassifier fits one-versus-rest on +/-1 targets. The middle tertile lies between the outer two on the composite axis, so no hyperplane separates it from their union and ridge loses that class. The failure is a property of the one-versus-rest reduction on an ordinal cut, not of ridge regularisation, and it disappears when the same composite is cut into two classes.",
+ "seed": 42
+}

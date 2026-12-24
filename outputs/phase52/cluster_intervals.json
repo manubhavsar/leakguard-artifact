@@ -1,0 +1,33 @@
+{
+ "decidable_entries": 37,
+ "detections": 30,
+ "rate": 0.8108,
+ "distinct_collections_among_decidable": 33,
+ "wilson_by_entry": [
+  0.6579,
+  0.9052
+ ],
+ "wilson_by_collection": [
+  0.6561,
+  0.9139
+ ],
+ "cluster_bootstrap_95": [
+  0.6842,
+  0.9189
+ ],
+ "clustered_entries": {
+  "g0": [
+   "breast_cancer",
+   "wdbc"
+  ],
+  "g2": [
+   "mfeat-fourier",
+   "mfeat-karhunen",
+   "mfeat-zernike",
+   "mfeat-factors"
+  ]
+ },
+ "note": "Resampling by underlying collection rather than by entry. The cluster bootstrap is the interval to quote, since entries that share data cannot contribute independent evidence.",
+ "bootstrap_draws": 20000,
+ "seed": 7
+}

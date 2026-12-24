@@ -1,0 +1,18 @@
+{
+  "generated_at_utc": "2026-08-18T16:13:06.836587+00:00",
+  "model": "gemini-3.5-flash-lite",
+  "n_scored": 445,
+  "rho_llm_clarity": 0.0414,
+  "readability_rhos": {
+    "read_flesch_ease": 0.2624,
+    "read_flesch_kincaid": -0.2446,
+    "read_gunning_fog": -0.2448,
+    "read_smog": -0.2539,
+    "read_ari": -0.2526,
+    "read_pct_difficult_words": -0.1172
+  },
+  "best_readability": "read_flesch_ease",
+  "best_readability_rho": 0.2624,
+  "clarity_beats_readability": false,
+  "verdict": "null holds under a different model family and vendor"
+}

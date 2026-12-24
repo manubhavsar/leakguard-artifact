@@ -1,0 +1,803 @@
+{
+ "n_benchmarks": 71,
+ "counts_by_class": {
+  "E": 49,
+  "D": 1,
+  "T": 2,
+  "R": 6,
+  "S": 3,
+  "U": 10
+ },
+ "class_meanings": {
+  "E": "externally recorded",
+  "D": "derived from a feature column",
+  "T": "deterministic task label",
+  "R": "relabelled downstream",
+  "S": "synthetic",
+  "U": "undocumented"
+ },
+ "externally_recorded": 49,
+ "not_externally_recorded": [
+  [
+   "diabetes",
+   "R"
+  ],
+  [
+   "california_housing",
+   "R"
+  ],
+  [
+   "synthetic_control",
+   "S"
+  ],
+  [
+   "electricity",
+   "D"
+  ],
+  [
+   "waveform",
+   "S"
+  ],
+  [
+   "climate",
+   "T"
+  ],
+  [
+   "steel-plates",
+   "R"
+  ],
+  [
+   "churn",
+   "U"
+  ],
+  [
+   "madelon",
+   "S"
+  ],
+  [
+   "scene",
+   "R"
+  ],
+  [
+   "musk",
+   "U"
+  ],
+  [
+   "hill-valley",
+   "T"
+  ],
+  [
+   "mammography",
+   "U"
+  ],
+  [
+   "yeast",
+   "U"
+  ],
+  [
+   "gina",
+   "U"
+  ],
+  [
+   "sylvine",
+   "U"
+  ],
+  [
+   "philippine",
+   "U"
+  ],
+  [
+   "vowel",
+   "U"
+  ],
+  [
+   "abalone",
+   "R"
+  ],
+  [
+   "page-blocks",
+   "U"
+  ],
+  [
+   "optdigits-2",
+   "R"
+  ],
+  [
+   "first-order",
+   "U"
+  ]
+ ],
+ "redundancy_groups": [
+  {
+   "members": [
+    "breast_cancer",
+    "wdbc"
+   ],
+   "evidence": "Verified numerically: both are 569x30, the column multisets are identical and the matrices agree to 3e-07. The same dataset is counted twice, once from scikit-learn and once from OpenML 1510."
+  },
+  {
+   "members": [
+    "optdigits",
+    "optdigits-2"
+   ],
+   "evidence": "Both 2500x62 after cleaning; OpenML 980 is OpenML 28 with the ten-class label collapsed to two. Same features, relabelled."
+  },
+  {
+   "members": [
+    "mfeat-fourier",
+    "mfeat-karhunen",
+    "mfeat-zernike",
+    "mfeat-morphological",
+    "mfeat-factors"
+   ],
+   "evidence": "Five feature extractions of one set of 2000 handwritten numerals ('200 instances per class (for a total of 2,000 instances)'). Different columns, one shared label vector."
+  },
+  {
+   "members": [
+    "wall-robot",
+    "robot-nav"
+   ],
+   "evidence": "Both 2500 rows, four classes, same SCADA wall-following recordings; OpenML 1497 keeps 24 ultrasound sensors and 1526 keeps 4. Different columns, one shared label vector."
+  },
+  {
+   "members": [
+    "digits",
+    "optdigits"
+   ],
+   "evidence": "scikit-learn's digits is a reduced copy of the same UCI optical digits collection (1797 of the 5620 scans)."
+  }
+ ],
+ "redundant_entries_dropped": [
+  "mfeat-factors",
+  "mfeat-karhunen",
+  "mfeat-morphological",
+  "mfeat-zernike",
+  "optdigits",
+  "optdigits-2",
+  "robot-nav",
+  "wdbc"
+ ],
+ "distinct_benchmarks": 63,
+ "rows": [
+  {
+   "dataset": "iris",
+   "source": "sklearn",
+   "data_id": null,
+   "openml_target": null,
+   "provenance_class": "E",
+   "provenance_label": "externally recorded",
+   "evidence": "Species recorded by the botanist who measured the plants; Fisher (1936) collected label and measurements separately."
+  },
+  {
+   "dataset": "wine",
+   "source": "sklearn",
+   "data_id": null,
+   "openml_target": null,
+   "provenance_class": "E",
+   "provenance_label": "externally recorded",
+   "evidence": "Cultivar of origin, known before the chemical assay was run."
+  },
+  {
+   "dataset": "breast_cancer",
+   "source": "sklearn",
+   "data_id": null,
+   "openml_target": null,
+   "provenance_class": "E",
+   "provenance_label": "externally recorded",
+   "evidence": "Diagnosis (malignant/benign) established by biopsy, not computed from the nuclear measurements."
+  },
+  {
+   "dataset": "diabetes",
+   "source": "sklearn",
+   "data_id": null,
+   "openml_target": null,
+   "provenance_class": "R",
+   "provenance_label": "relabelled downstream",
+   "evidence": "scripts/phase19_leakguard_external.py:78 -- y = pd.qcut(d.target, 3, labels=['lo','mid','hi']). The continuous target is published; these three classes are ours."
+  },
+  {
+   "dataset": "digits",
+   "source": "sklearn",
+   "data_id": null,
+   "openml_target": null,
+   "provenance_class": "E",
+   "provenance_label": "externally recorded",
+   "evidence": "Digit written by the subject; identity known before scanning."
+  },
+  {
+   "dataset": "california_housing",
+   "source": "sklearn",
+   "data_id": null,
+   "openml_target": null,
+   "provenance_class": "R",
+   "provenance_label": "relabelled downstream",
+   "evidence": "scripts/phase19_leakguard_external.py:88 -- y = pd.qcut(d.target.loc[X.index], 3, ...). The median house value is published; the tertiles are ours."
+  },
+  {
+   "dataset": "covtype",
+   "source": "sklearn",
+   "data_id": null,
+   "openml_target": null,
+   "provenance_class": "E",
+   "provenance_label": "externally recorded",
+   "evidence": "Forest cover type from US Forest Service inventory records."
+  },
+  {
+   "dataset": "olivetti_faces",
+   "source": "sklearn",
+   "data_id": null,
+   "openml_target": null,
+   "provenance_class": "E",
+   "provenance_label": "externally recorded",
+   "evidence": "Identity of the photographed subject."
+  },
+  {
+   "dataset": "20newsgroups",
+   "source": "sklearn",
+   "data_id": null,
+   "openml_target": null,
+   "provenance_class": "E",
+   "provenance_label": "externally recorded",
+   "evidence": "Newsgroup the message was posted to; an administrative fact about the message, not a function of its word counts."
+  },
+  {
+   "dataset": "synthetic_control",
+   "source": "sklearn",
+   "data_id": null,
+   "openml_target": null,
+   "provenance_class": "S",
+   "provenance_label": "synthetic",
+   "evidence": "scripts/phase19_leakguard_external.py:125 -- make_classification(...). Features and label are both generated; the code itself calls it 'synthetic, honest by construction'."
+  },
+  {
+   "dataset": "adult",
+   "source": "openml",
+   "data_id": 1590,
+   "openml_target": "class",
+   "provenance_class": "E",
+   "provenance_label": "externally recorded",
+   "evidence": "Income bracket from the 1994 US Census record."
+  },
+  {
+   "dataset": "credit-g",
+   "source": "openml",
+   "data_id": 31,
+   "openml_target": "class",
+   "provenance_class": "E",
+   "provenance_label": "externally recorded",
+   "evidence": "Credit risk judgement attached to the account record."
+  },
+  {
+   "dataset": "spambase",
+   "source": "openml",
+   "data_id": 44,
+   "openml_target": "class",
+   "provenance_class": "E",
+   "provenance_label": "externally recorded",
+   "evidence": "'1 nominal {0,1} class attribute of type spam' -- whether the recipient marked the message as spam."
+  },
+  {
+   "dataset": "phoneme",
+   "source": "openml",
+   "data_id": 1489,
+   "openml_target": "Class",
+   "provenance_class": "E",
+   "provenance_label": "externally recorded",
+   "evidence": "'distinguish between nasal (class 0) and oral sounds (class 1)' -- phonetic transcription of the recorded utterance."
+  },
+  {
+   "dataset": "vehicle",
+   "source": "openml",
+   "data_id": 54,
+   "openml_target": "Class",
+   "provenance_class": "E",
+   "provenance_label": "externally recorded",
+   "evidence": "Vehicle type photographed, known before the silhouette features were extracted."
+  },
+  {
+   "dataset": "segment",
+   "source": "openml",
+   "data_id": 40984,
+   "openml_target": "class",
+   "provenance_class": "E",
+   "provenance_label": "externally recorded",
+   "evidence": "Region type hand-labelled in the outdoor images."
+  },
+  {
+   "dataset": "satimage",
+   "source": "openml",
+   "data_id": 182,
+   "openml_target": "class",
+   "provenance_class": "E",
+   "provenance_label": "externally recorded",
+   "evidence": "'a number indicating the classification label' -- ground cover determined from survey, not from the spectral bands."
+  },
+  {
+   "dataset": "optdigits",
+   "source": "openml",
+   "data_id": 28,
+   "openml_target": "class",
+   "provenance_class": "E",
+   "provenance_label": "externally recorded",
+   "evidence": "'The last attribute is the class code 0..9' -- the digit the writer was asked to write."
+  },
+  {
+   "dataset": "mfeat-fourier",
+   "source": "openml",
+   "data_id": 14,
+   "openml_target": "class",
+   "provenance_class": "E",
+   "provenance_label": "externally recorded",
+   "evidence": "Digit identity of the scanned numeral."
+  },
+  {
+   "dataset": "wine-quality-white",
+   "source": "openml",
+   "data_id": 40498,
+   "openml_target": "Class",
+   "provenance_class": "E",
+   "provenance_label": "externally recorded",
+   "evidence": "'the output is based on sensory data (median of at least 3 evaluations made by wine experts)'."
+  },
+  {
+   "dataset": "electricity",
+   "source": "openml",
+   "data_id": 151,
+   "openml_target": "class",
+   "provenance_class": "D",
+   "provenance_label": "derived from a feature column",
+   "evidence": "'The class label identifies the change of the price (UP or DOWN) in New South Wales relative to a moving average of the last 24 hours' -- and NSWprice is itself one of the feature columns. The label is a function of a feature."
+  },
+  {
+   "dataset": "banknote",
+   "source": "openml",
+   "data_id": 1462,
+   "openml_target": "Class",
+   "provenance_class": "E",
+   "provenance_label": "externally recorded",
+   "evidence": "Genuine or forged, known from the provenance of the note."
+  },
+  {
+   "dataset": "kc1",
+   "source": "openml",
+   "data_id": 1067,
+   "openml_target": "defects",
+   "provenance_class": "E",
+   "provenance_label": "externally recorded",
+   "evidence": "'module has/has not one or more reported defects' -- an external bug record. The OpenML page itself cites Shepperd et al., 'Data Quality: Some Comments on the NASA Software Defect Datasets', IEEE TSE 39(9), which documents substantial quality problems in exactly these files."
+  },
+  {
+   "dataset": "pc3",
+   "source": "openml",
+   "data_id": 1050,
+   "openml_target": "c",
+   "provenance_class": "E",
+   "provenance_label": "externally recorded",
+   "evidence": "'module has/has not one or more reported defects' -- an external bug record. The OpenML page itself cites Shepperd et al., 'Data Quality: Some Comments on the NASA Software Defect Datasets', IEEE TSE 39(9), which documents substantial quality problems in exactly these files."
+  },
+  {
+   "dataset": "ilpd",
+   "source": "openml",
+   "data_id": 1480,
+   "openml_target": "Class",
+   "provenance_class": "E",
+   "provenance_label": "externally recorded",
+   "evidence": "'The class label divides the patients into 2 groups (liver patient or not)' -- clinical diagnosis."
+  },
+  {
+   "dataset": "blood-transfusion",
+   "source": "openml",
+   "data_id": 1464,
+   "openml_target": "Class",
+   "provenance_class": "E",
+   "provenance_label": "externally recorded",
+   "evidence": "'whether he/she donated blood in March 2007' -- an administrative record of a later event."
+  },
+  {
+   "dataset": "sonar",
+   "source": "openml",
+   "data_id": 40,
+   "openml_target": "Class",
+   "provenance_class": "E",
+   "provenance_label": "externally recorded",
+   "evidence": "'The label associated with each record contains the letter R if the object' is a rock -- known physical identity of the target."
+  },
+  {
+   "dataset": "ionosphere",
+   "source": "openml",
+   "data_id": 59,
+   "openml_target": "class",
+   "provenance_class": "E",
+   "provenance_label": "externally recorded",
+   "evidence": "Radar return judged good or bad against the physics of free electrons in the ionosphere."
+  },
+  {
+   "dataset": "waveform",
+   "source": "openml",
+   "data_id": 60,
+   "openml_target": "class",
+   "provenance_class": "S",
+   "provenance_label": "synthetic",
+   "evidence": "'Each class is generated from a combination of 2 of 3 base waves' -- Breiman's generated benchmark."
+  },
+  {
+   "dataset": "mfeat-karhunen",
+   "source": "openml",
+   "data_id": 16,
+   "openml_target": "class",
+   "provenance_class": "E",
+   "provenance_label": "externally recorded",
+   "evidence": "Digit identity of the scanned numeral."
+  },
+  {
+   "dataset": "mfeat-zernike",
+   "source": "openml",
+   "data_id": 22,
+   "openml_target": "class",
+   "provenance_class": "E",
+   "provenance_label": "externally recorded",
+   "evidence": "Digit identity of the scanned numeral."
+  },
+  {
+   "dataset": "mfeat-morphological",
+   "source": "openml",
+   "data_id": 18,
+   "openml_target": "class",
+   "provenance_class": "E",
+   "provenance_label": "externally recorded",
+   "evidence": "Digit identity of the scanned numeral."
+  },
+  {
+   "dataset": "mfeat-factors",
+   "source": "openml",
+   "data_id": 12,
+   "openml_target": "class",
+   "provenance_class": "E",
+   "provenance_label": "externally recorded",
+   "evidence": "Digit identity of the scanned numeral."
+  },
+  {
+   "dataset": "pendigits",
+   "source": "openml",
+   "data_id": 32,
+   "openml_target": "class",
+   "provenance_class": "E",
+   "provenance_label": "externally recorded",
+   "evidence": "Digit the writer was asked to write."
+  },
+  {
+   "dataset": "letter",
+   "source": "openml",
+   "data_id": 6,
+   "openml_target": "class",
+   "provenance_class": "E",
+   "provenance_label": "externally recorded",
+   "evidence": "Letter rendered in the font before distortion."
+  },
+  {
+   "dataset": "wine-quality-red",
+   "source": "openml",
+   "data_id": 40691,
+   "openml_target": "class",
+   "provenance_class": "E",
+   "provenance_label": "externally recorded",
+   "evidence": "Companion set to wine-quality-white, same protocol: 'the output is based on sensory data (median of at least 3 evaluations made by wine experts)'."
+  },
+  {
+   "dataset": "kc2",
+   "source": "openml",
+   "data_id": 1063,
+   "openml_target": "problems",
+   "provenance_class": "E",
+   "provenance_label": "externally recorded",
+   "evidence": "'module has/has not one or more reported defects' -- an external bug record. The OpenML page itself cites Shepperd et al., 'Data Quality: Some Comments on the NASA Software Defect Datasets', IEEE TSE 39(9), which documents substantial quality problems in exactly these files."
+  },
+  {
+   "dataset": "pc1",
+   "source": "openml",
+   "data_id": 1068,
+   "openml_target": "defects",
+   "provenance_class": "E",
+   "provenance_label": "externally recorded",
+   "evidence": "'module has/has not one or more reported defects' -- an external bug record. The OpenML page itself cites Shepperd et al., 'Data Quality: Some Comments on the NASA Software Defect Datasets', IEEE TSE 39(9), which documents substantial quality problems in exactly these files."
+  },
+  {
+   "dataset": "pc4",
+   "source": "openml",
+   "data_id": 1049,
+   "openml_target": "c",
+   "provenance_class": "E",
+   "provenance_label": "externally recorded",
+   "evidence": "'module has/has not one or more reported defects' -- an external bug record. The OpenML page itself cites Shepperd et al., 'Data Quality: Some Comments on the NASA Software Defect Datasets', IEEE TSE 39(9), which documents substantial quality problems in exactly these files."
+  },
+  {
+   "dataset": "jm1",
+   "source": "openml",
+   "data_id": 1053,
+   "openml_target": "defects",
+   "provenance_class": "E",
+   "provenance_label": "externally recorded",
+   "evidence": "'module has/has not one or more reported defects' -- an external bug record. The OpenML page itself cites Shepperd et al., 'Data Quality: Some Comments on the NASA Software Defect Datasets', IEEE TSE 39(9), which documents substantial quality problems in exactly these files."
+  },
+  {
+   "dataset": "climate",
+   "source": "openml",
+   "data_id": 1467,
+   "openml_target": "Class",
+   "provenance_class": "T",
+   "provenance_label": "deterministic task label",
+   "evidence": "'records of simulation crashes encountered during climate model uncertainty quantification ensembles' -- the features are the simulator's input parameters and the label is the outcome of running the deterministic simulator on exactly those inputs."
+  },
+  {
+   "dataset": "steel-plates",
+   "source": "openml",
+   "data_id": 1504,
+   "openml_target": "Class",
+   "provenance_class": "R",
+   "provenance_label": "relabelled downstream",
+   "evidence": "'A dataset of steel plates' faults, classified into 7 different types... The latter is commonly used as a binary classification target (common or other fault).'"
+  },
+  {
+   "dataset": "qsar-biodeg",
+   "source": "openml",
+   "data_id": 1494,
+   "openml_target": "Class",
+   "provenance_class": "E",
+   "provenance_label": "externally recorded",
+   "evidence": "'experimental class: ready biodegradable (RB) and not ready biodegradable (NRB)' -- a laboratory assay."
+  },
+  {
+   "dataset": "wdbc",
+   "source": "openml",
+   "data_id": 1510,
+   "openml_target": "Class",
+   "provenance_class": "E",
+   "provenance_label": "externally recorded",
+   "evidence": "'The target feature records the prognosis (benign or malignant)' -- biopsy diagnosis."
+  },
+  {
+   "dataset": "churn",
+   "source": "openml",
+   "data_id": 40701,
+   "openml_target": "class",
+   "provenance_class": "U",
+   "provenance_label": "undocumented",
+   "evidence": "Description carries no statement of how the churn label was recorded."
+  },
+  {
+   "dataset": "cardiotocography",
+   "source": "openml",
+   "data_id": 1466,
+   "openml_target": "Class",
+   "provenance_class": "E",
+   "provenance_label": "externally recorded",
+   "evidence": "'The CTGs were also classified by three expert obstetricians and a consensus classification label assigned'."
+  },
+  {
+   "dataset": "eeg-eye-state",
+   "source": "openml",
+   "data_id": 1471,
+   "openml_target": "Class",
+   "provenance_class": "E",
+   "provenance_label": "externally recorded",
+   "evidence": "Eye open/closed, recorded on video alongside the EEG trace."
+  },
+  {
+   "dataset": "madelon",
+   "source": "openml",
+   "data_id": 1485,
+   "openml_target": "Class",
+   "provenance_class": "S",
+   "provenance_label": "synthetic",
+   "evidence": "'MADELON is an artificial dataset containing data points grouped in 32 clusters placed on the vertices of a five-dimensional hypercube and randomly labeled +1 or -1.'"
+  },
+  {
+   "dataset": "scene",
+   "source": "openml",
+   "data_id": 312,
+   "openml_target": "Urban",
+   "provenance_class": "R",
+   "provenance_label": "relabelled downstream",
+   "evidence": "'The original dataset is a multi-label classification problem with 6 different labels... The current dataset is a binary classification problem considering just the Urban label.'"
+  },
+  {
+   "dataset": "musk",
+   "source": "openml",
+   "data_id": 1116,
+   "openml_target": "class",
+   "provenance_class": "U",
+   "provenance_label": "undocumented",
+   "evidence": "Description carries no statement of how the musk/non-musk judgement was made."
+  },
+  {
+   "dataset": "hill-valley",
+   "source": "openml",
+   "data_id": 1479,
+   "openml_target": "Class",
+   "provenance_class": "T",
+   "provenance_label": "deterministic task label",
+   "evidence": "'Each record represents 100 points on a two-dimensional graph... the points will create either a Hill or a Valley.' The label is a shape property of the 100 feature columns."
+  },
+  {
+   "dataset": "ozone",
+   "source": "openml",
+   "data_id": 1487,
+   "openml_target": "Class",
+   "provenance_class": "E",
+   "provenance_label": "externally recorded",
+   "evidence": "Ozone exceedance measured by the monitoring station."
+  },
+  {
+   "dataset": "mammography",
+   "source": "openml",
+   "data_id": 310,
+   "openml_target": "class",
+   "provenance_class": "U",
+   "provenance_label": "undocumented",
+   "evidence": "Description carries no statement of label origin."
+  },
+  {
+   "dataset": "wall-robot",
+   "source": "openml",
+   "data_id": 1497,
+   "openml_target": "Class",
+   "provenance_class": "E",
+   "provenance_label": "externally recorded",
+   "evidence": "Navigation action recorded alongside the ultrasound readings."
+  },
+  {
+   "dataset": "yeast",
+   "source": "openml",
+   "data_id": 181,
+   "openml_target": "class_protein_localization",
+   "provenance_class": "U",
+   "provenance_label": "undocumented",
+   "evidence": "Target is class_protein_localization; the description does not state how localisation was determined."
+  },
+  {
+   "dataset": "gina",
+   "source": "openml",
+   "data_id": 1038,
+   "openml_target": "label",
+   "provenance_class": "U",
+   "provenance_label": "undocumented",
+   "evidence": "Agnostic Learning challenge set; the distributed version is the 'agnostic' one, anonymised and preprocessed. The underlying task (MNIST odd vs even) is stated but the distributed label column's construction is not."
+  },
+  {
+   "dataset": "sylvine",
+   "source": "openml",
+   "data_id": 41146,
+   "openml_target": "class",
+   "provenance_class": "U",
+   "provenance_label": "undocumented",
+   "evidence": "ChaLearn AutoML challenge set: 'the data was anonymised and preprocessed in a way that makes them uninterpretable.' The description does not say what the label is."
+  },
+  {
+   "dataset": "philippine",
+   "source": "openml",
+   "data_id": 41145,
+   "openml_target": "class",
+   "provenance_class": "U",
+   "provenance_label": "undocumented",
+   "evidence": "'The identity of the datasets and the type of data is concealed, though its structure is revealed.'"
+  },
+  {
+   "dataset": "nomao",
+   "source": "openml",
+   "data_id": 1486,
+   "openml_target": "Class",
+   "provenance_class": "E",
+   "provenance_label": "externally recorded",
+   "evidence": "'labeled by human expert'."
+  },
+  {
+   "dataset": "vowel",
+   "source": "openml",
+   "data_id": 307,
+   "openml_target": "Class",
+   "provenance_class": "U",
+   "provenance_label": "undocumented",
+   "evidence": "Description discusses training protocol, not label collection."
+  },
+  {
+   "dataset": "abalone",
+   "source": "openml",
+   "data_id": 183,
+   "openml_target": "Class_number_of_rings",
+   "provenance_class": "R",
+   "provenance_label": "relabelled downstream",
+   "evidence": "Target is Class_number_of_rings: a count published as a regression target and redistributed as a class label."
+  },
+  {
+   "dataset": "page-blocks",
+   "source": "openml",
+   "data_id": 30,
+   "openml_target": "class",
+   "provenance_class": "U",
+   "provenance_label": "undocumented",
+   "evidence": "Description lists the class distribution but does not say who assigned the block types."
+  },
+  {
+   "dataset": "optdigits-2",
+   "source": "openml",
+   "data_id": 980,
+   "openml_target": "binaryClass",
+   "provenance_class": "R",
+   "provenance_label": "relabelled downstream",
+   "evidence": "'The multi-class target feature is converted to a two-class nominal target feature by re-labeling the majority class as positive and all others as negative.' Re-coded by the uploader, not by the original collectors."
+  },
+  {
+   "dataset": "texture",
+   "source": "openml",
+   "data_id": 40499,
+   "openml_target": "Class",
+   "provenance_class": "E",
+   "provenance_label": "externally recorded",
+   "evidence": "'each class refers to a type of texture in the Brodatz album' -- known source image."
+  },
+  {
+   "dataset": "robot-nav",
+   "source": "openml",
+   "data_id": 1526,
+   "openml_target": "Class",
+   "provenance_class": "E",
+   "provenance_label": "externally recorded",
+   "evidence": "Navigation action recorded alongside the ultrasound readings."
+  },
+  {
+   "dataset": "first-order",
+   "source": "openml",
+   "data_id": 1475,
+   "openml_target": "Class",
+   "provenance_class": "U",
+   "provenance_label": "undocumented",
+   "evidence": "Description carries no statement of label origin."
+  },
+  {
+   "dataset": "gas-drift",
+   "source": "openml",
+   "data_id": 1476,
+   "openml_target": "Class",
+   "provenance_class": "E",
+   "provenance_label": "externally recorded",
+   "evidence": "Which of six pure gases was dosed, set by the experimenter."
+  },
+  {
+   "dataset": "har",
+   "source": "openml",
+   "data_id": 1478,
+   "openml_target": "Class",
+   "provenance_class": "E",
+   "provenance_label": "externally recorded",
+   "evidence": "'The experiments have been video-recorded to label the data manually'."
+  },
+  {
+   "dataset": "isolet",
+   "source": "openml",
+   "data_id": 300,
+   "openml_target": "class",
+   "provenance_class": "E",
+   "provenance_label": "externally recorded",
+   "evidence": "Letter the speaker was asked to say."
+  },
+  {
+   "dataset": "micro-mass",
+   "source": "openml",
+   "data_id": 1515,
+   "openml_target": "Class",
+   "provenance_class": "E",
+   "provenance_label": "externally recorded",
+   "evidence": "Known bacterial species in the prepared mixture."
+  },
+  {
+   "dataset": "libras",
+   "source": "openml",
+   "data_id": 299,
+   "openml_target": "class",
+   "provenance_class": "E",
+   "provenance_label": "externally recorded",
+   "evidence": "'each class references to a hand movement type in LIBRAS' -- the sign the performer was asked to make."
+  }
+ ],
+ "note": "Provenance is read from each dataset's distributed documentation, not assumed. 'Externally recorded' is the only class for which the word honest is defensible; the false-alarm claim should be read against that subset."
+}

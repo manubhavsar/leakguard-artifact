@@ -1,0 +1,39 @@
+{
+  "generated_at_utc": "2026-08-17T16:40:24.307585+00:00",
+  "readability_collapse": {
+    "n_features_before": 70,
+    "n_features_after": 65,
+    "pc1_explained_variance": 0.8703,
+    "condition_number_before": 7.048952501421571e+16,
+    "condition_number_after": 6.515952734813204e+16,
+    "full": {
+      "accuracy": 0.48,
+      "qwk": 0.3568
+    },
+    "collapsed": {
+      "accuracy": 0.4787,
+      "qwk": 0.3573
+    },
+    "qwk_diff": 0.0005,
+    "p": 0.91184,
+    "verdict": "collapsing costs nothing measurable and makes feature importances interpretable"
+  },
+  "llm_clarity_disattenuated": {
+    "clarity": {
+      "alpha_at_15_runs": 0.8833,
+      "implied_alpha_at_1_run": 0.3354,
+      "observed_rho": 0.0604,
+      "disattenuated_rho": 0.1043,
+      "runs_for_alpha_0.80": 7.9
+    },
+    "structure": {
+      "alpha_at_15_runs": 0.8347,
+      "implied_alpha_at_1_run": 0.2519,
+      "observed_rho": -0.0297,
+      "disattenuated_rho": -0.0592,
+      "runs_for_alpha_0.80": 11.9
+    },
+    "best_classical_readability_rho": 0.2921,
+    "note": "Our deployed feature uses a median of ONE run per talk, whose reliability is ~0.34. Segal et al. averaged 50 runs. Even after disattenuation the LLM score remains below classical readability on this label, but the honest gap is smaller than the raw correlation suggests."
+  }
+}

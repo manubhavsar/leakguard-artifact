@@ -1,0 +1,190 @@
+{
+  "generated_at_utc": "2026-08-20T07:47:12.406222+00:00",
+  "n": 2000,
+  "p": 40,
+  "k": 8,
+  "rows": [
+    {
+      "axis": "blend",
+      "level": 0.0,
+      "mean_ratio": 0.0335,
+      "verdicts": [
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "n_fail": 0,
+      "n": 3,
+      "seconds": 148.1
+    },
+    {
+      "axis": "blend",
+      "level": 0.1,
+      "mean_ratio": 0.0002,
+      "verdicts": [
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "n_fail": 0,
+      "n": 3,
+      "seconds": 360.9
+    },
+    {
+      "axis": "blend",
+      "level": 0.2,
+      "mean_ratio": 0.0725,
+      "verdicts": [
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "n_fail": 0,
+      "n": 3,
+      "seconds": 138.3
+    },
+    {
+      "axis": "blend",
+      "level": 0.3,
+      "mean_ratio": 0.1901,
+      "verdicts": [
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "n_fail": 0,
+      "n": 3,
+      "seconds": 135.8
+    },
+    {
+      "axis": "blend",
+      "level": 0.5,
+      "mean_ratio": 0.3634,
+      "verdicts": [
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "n_fail": 0,
+      "n": 3,
+      "seconds": 122.4
+    },
+    {
+      "axis": "blend",
+      "level": 0.7,
+      "mean_ratio": 0.7316,
+      "verdicts": [
+        "warn",
+        "warn",
+        "fail"
+      ],
+      "n_fail": 1,
+      "n": 3,
+      "seconds": 131.1
+    },
+    {
+      "axis": "blend",
+      "level": 0.85,
+      "mean_ratio": 1.0895,
+      "verdicts": [
+        "fail",
+        "fail",
+        "fail"
+      ],
+      "n_fail": 3,
+      "n": 3,
+      "seconds": 131.9
+    },
+    {
+      "axis": "blend",
+      "level": 1.0,
+      "mean_ratio": 1.5398,
+      "verdicts": [
+        "fail",
+        "fail",
+        "fail"
+      ],
+      "n_fail": 3,
+      "n": 3,
+      "seconds": 117.3
+    },
+    {
+      "axis": "fraction",
+      "level": 0.0,
+      "mean_ratio": 0.0335,
+      "verdicts": [
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "n_fail": 0,
+      "n": 3,
+      "seconds": 105.8
+    },
+    {
+      "axis": "fraction",
+      "level": 0.1,
+      "mean_ratio": 0.0398,
+      "verdicts": [
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "n_fail": 0,
+      "n": 3,
+      "seconds": 109.9
+    },
+    {
+      "axis": "fraction",
+      "level": 0.25,
+      "mean_ratio": 0.0709,
+      "verdicts": [
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "n_fail": 0,
+      "n": 3,
+      "seconds": 143.5
+    },
+    {
+      "axis": "fraction",
+      "level": 0.5,
+      "mean_ratio": 0.3397,
+      "verdicts": [
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "n_fail": 0,
+      "n": 3,
+      "seconds": 123.3
+    },
+    {
+      "axis": "fraction",
+      "level": 0.75,
+      "mean_ratio": 0.6888,
+      "verdicts": [
+        "warn",
+        "warn",
+        "fail"
+      ],
+      "n_fail": 1,
+      "n": 3,
+      "seconds": 134.5
+    },
+    {
+      "axis": "fraction",
+      "level": 1.0,
+      "mean_ratio": 1.5398,
+      "verdicts": [
+        "fail",
+        "fail",
+        "fail"
+      ],
+      "n_fail": 3,
+      "n": 3,
+      "seconds": 133.4
+    }
+  ]
+}

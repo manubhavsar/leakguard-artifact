@@ -1,0 +1,15 @@
+{
+  "generated_at_utc": "2026-08-15T11:13:38.290754+00:00",
+  "similarity": "Jaccard over content-word sets (stopwords removed)",
+  "similarity_floor": 0.3,
+  "labelled_talks": 2047,
+  "with_speaker_year_candidate": 1865,
+  "accepted_after_text_verification": 1854,
+  "rejected": 11,
+  "one_to_one_enforced": true,
+  "accepted_sim_mean": 0.8861,
+  "accepted_sim_min": 0.4206,
+  "accepted_sim_p05": 0.8036,
+  "rejected_sim_mean": 0.1531,
+  "margin_over_runner_up_mean": 0.8636
+}

@@ -1,0 +1,667 @@
+{
+  "generated_at_utc": "2026-12-20T09:47:57.734649+00:00",
+  "threshold": 0.8,
+  "results": {
+    "all": {
+      "n": 71,
+      "separation_auc": 0.6733,
+      "ci95": [
+        0.5937,
+        0.7495
+      ],
+      "constructed_flagged_at_0.8": 5,
+      "published_flagged_at_0.8": 1
+    },
+    "decidable": {
+      "n": 37,
+      "separation_auc": 0.6077,
+      "ci95": [
+        0.4887,
+        0.7268
+      ],
+      "constructed_flagged_at_0.8": 0,
+      "published_flagged_at_0.8": 1
+    }
+  },
+  "rows": [
+    {
+      "dataset": "iris",
+      "status": "ok",
+      "n": 150,
+      "p": 4,
+      "pps_constructed": 0.6486,
+      "pps_published": 0.9302,
+      "seconds": 1.0
+    },
+    {
+      "dataset": "wine",
+      "status": "ok",
+      "n": 178,
+      "p": 13,
+      "pps_constructed": 0.3218,
+      "pps_published": 0.5871,
+      "seconds": 1.2
+    },
+    {
+      "dataset": "diabetes",
+      "status": "ok",
+      "n": 442,
+      "p": 10,
+      "pps_constructed": 0.4264,
+      "pps_published": 0.2245,
+      "seconds": 1.0
+    },
+    {
+      "dataset": "breast_cancer",
+      "status": "ok",
+      "n": 569,
+      "p": 30,
+      "pps_constructed": 0.4564,
+      "pps_published": 0.7384,
+      "seconds": 1.4
+    },
+    {
+      "dataset": "california_housing",
+      "status": "ok",
+      "n": 3000,
+      "p": 8,
+      "pps_constructed": 0.2851,
+      "pps_published": 0.3226,
+      "seconds": 1.0
+    },
+    {
+      "dataset": "digits",
+      "status": "ok",
+      "n": 1797,
+      "p": 61,
+      "pps_constructed": 0.2786,
+      "pps_published": 0.1188,
+      "seconds": 1.8
+    },
+    {
+      "dataset": "covtype",
+      "status": "ok",
+      "n": 5000,
+      "p": 54,
+      "pps_constructed": 0.9351,
+      "pps_published": 0.3395,
+      "seconds": 1.7
+    },
+    {
+      "dataset": "20newsgroups",
+      "status": "ok",
+      "n": 2000,
+      "p": 300,
+      "pps_constructed": 0.4426,
+      "pps_published": 0.014,
+      "seconds": 5.4
+    },
+    {
+      "dataset": "synthetic_control",
+      "status": "ok",
+      "n": 2000,
+      "p": 30,
+      "pps_constructed": 0.2038,
+      "pps_published": 0.0842,
+      "seconds": 1.5
+    },
+    {
+      "dataset": "adult",
+      "status": "ok",
+      "n": 2500,
+      "p": 6,
+      "pps_constructed": 0.3376,
+      "pps_published": 0.28,
+      "seconds": 0.2
+    },
+    {
+      "dataset": "credit-g",
+      "status": "ok",
+      "n": 1000,
+      "p": 7,
+      "pps_constructed": 0.2628,
+      "pps_published": 0.1276,
+      "seconds": 0.1
+    },
+    {
+      "dataset": "spambase",
+      "status": "ok",
+      "n": 2500,
+      "p": 57,
+      "pps_constructed": 0.368,
+      "pps_published": 0.4935,
+      "seconds": 0.8
+    },
+    {
+      "dataset": "phoneme",
+      "status": "ok",
+      "n": 2500,
+      "p": 5,
+      "pps_constructed": 0.1951,
+      "pps_published": 0.3353,
+      "seconds": 0.1
+    },
+    {
+      "dataset": "vehicle",
+      "status": "ok",
+      "n": 846,
+      "p": 18,
+      "pps_constructed": 0.6618,
+      "pps_published": 0.3295,
+      "seconds": 0.2
+    },
+    {
+      "dataset": "segment",
+      "status": "ok",
+      "n": 2310,
+      "p": 17,
+      "pps_constructed": 0.7052,
+      "pps_published": 0.5578,
+      "seconds": 0.3
+    },
+    {
+      "dataset": "satimage",
+      "status": "ok",
+      "n": 2500,
+      "p": 36,
+      "pps_constructed": 0.7922,
+      "pps_published": 0.4536,
+      "seconds": 0.6
+    },
+    {
+      "dataset": "optdigits",
+      "status": "ok",
+      "n": 2500,
+      "p": 62,
+      "pps_constructed": 0.2121,
+      "pps_published": 0.1316,
+      "seconds": 0.9
+    },
+    {
+      "dataset": "mfeat-fourier",
+      "status": "ok",
+      "n": 2000,
+      "p": 76,
+      "pps_constructed": 0.1828,
+      "pps_published": 0.2316,
+      "seconds": 1.8
+    },
+    {
+      "dataset": "wine-quality-white",
+      "status": "ok",
+      "n": 2500,
+      "p": 11,
+      "pps_constructed": 0.3444,
+      "pps_published": 0.1681,
+      "seconds": 0.2
+    },
+    {
+      "dataset": "electricity",
+      "status": "ok",
+      "n": 2500,
+      "p": 7,
+      "pps_constructed": 0.4865,
+      "pps_published": 0.3162,
+      "seconds": 0.2
+    },
+    {
+      "dataset": "banknote",
+      "status": "ok",
+      "n": 1372,
+      "p": 4,
+      "pps_constructed": 0.3091,
+      "pps_published": 0.5875,
+      "seconds": 0.1
+    },
+    {
+      "dataset": "kc1",
+      "status": "ok",
+      "n": 2109,
+      "p": 21,
+      "pps_constructed": 0.8698,
+      "pps_published": 0.1686,
+      "seconds": 0.3
+    },
+    {
+      "dataset": "pc3",
+      "status": "ok",
+      "n": 1563,
+      "p": 37,
+      "pps_constructed": 0.2934,
+      "pps_published": 0.1418,
+      "seconds": 0.5
+    },
+    {
+      "dataset": "ilpd",
+      "status": "ok",
+      "n": 583,
+      "p": 9,
+      "pps_constructed": 0.1885,
+      "pps_published": 0.1494,
+      "seconds": 0.1
+    },
+    {
+      "dataset": "blood-transfusion",
+      "status": "ok",
+      "n": 748,
+      "p": 4,
+      "pps_constructed": 0.6861,
+      "pps_published": 0.0313,
+      "seconds": 0.1
+    },
+    {
+      "dataset": "sonar",
+      "status": "ok",
+      "n": 208,
+      "p": 60,
+      "pps_constructed": 0.1837,
+      "pps_published": 0.2881,
+      "seconds": 0.7
+    },
+    {
+      "dataset": "ionosphere",
+      "status": "ok",
+      "n": 351,
+      "p": 33,
+      "pps_constructed": 0.3182,
+      "pps_published": 0.6132,
+      "seconds": 0.4
+    },
+    {
+      "dataset": "waveform",
+      "status": "ok",
+      "n": 2500,
+      "p": 40,
+      "pps_constructed": 0.1422,
+      "pps_published": 0.253,
+      "seconds": 0.9
+    },
+    {
+      "dataset": "mfeat-karhunen",
+      "status": "ok",
+      "n": 2000,
+      "p": 64,
+      "pps_constructed": 0.1573,
+      "pps_published": 0.1986,
+      "seconds": 1.6
+    },
+    {
+      "dataset": "mfeat-zernike",
+      "status": "ok",
+      "n": 2000,
+      "p": 47,
+      "pps_constructed": 0.3389,
+      "pps_published": 0.1316,
+      "seconds": 1.1
+    },
+    {
+      "dataset": "mfeat-morphological",
+      "status": "ok",
+      "n": 2000,
+      "p": 6,
+      "pps_constructed": 0.4294,
+      "pps_published": 0.3328,
+      "seconds": 0.1
+    },
+    {
+      "dataset": "mfeat-factors",
+      "status": "ok",
+      "n": 2000,
+      "p": 216,
+      "pps_constructed": 0.5834,
+      "pps_published": 0.2739,
+      "seconds": 3.5
+    },
+    {
+      "dataset": "pendigits",
+      "status": "ok",
+      "n": 2500,
+      "p": 16,
+      "pps_constructed": 0.3578,
+      "pps_published": 0.2675,
+      "seconds": 0.3
+    },
+    {
+      "dataset": "letter",
+      "status": "ok",
+      "n": 2500,
+      "p": 16,
+      "pps_constructed": 0.2546,
+      "pps_published": 0.0687,
+      "seconds": 0.3
+    },
+    {
+      "dataset": "wine-quality-red",
+      "status": "ok",
+      "n": 1599,
+      "p": 11,
+      "pps_constructed": 0.259,
+      "pps_published": 0.2012,
+      "seconds": 0.2
+    },
+    {
+      "dataset": "kc2",
+      "status": "ok",
+      "n": 522,
+      "p": 21,
+      "pps_constructed": 0.8511,
+      "pps_published": 0.3643,
+      "seconds": 0.3
+    },
+    {
+      "dataset": "pc1",
+      "status": "ok",
+      "n": 1109,
+      "p": 21,
+      "pps_constructed": 0.727,
+      "pps_published": 0.0658,
+      "seconds": 0.3
+    },
+    {
+      "dataset": "pc4",
+      "status": "ok",
+      "n": 1458,
+      "p": 37,
+      "pps_constructed": 0.3616,
+      "pps_published": 0.1945,
+      "seconds": 0.5
+    },
+    {
+      "dataset": "jm1",
+      "status": "ok",
+      "n": 2500,
+      "p": 21,
+      "pps_constructed": 0.7281,
+      "pps_published": 0.1108,
+      "seconds": 0.4
+    },
+    {
+      "dataset": "climate",
+      "status": "ok",
+      "n": 540,
+      "p": 20,
+      "pps_constructed": 0.1405,
+      "pps_published": 0.0,
+      "seconds": 0.3
+    },
+    {
+      "dataset": "steel-plates",
+      "status": "ok",
+      "n": 1941,
+      "p": 33,
+      "pps_constructed": 0.1782,
+      "pps_published": 0.2022,
+      "seconds": 0.6
+    },
+    {
+      "dataset": "qsar-biodeg",
+      "status": "ok",
+      "n": 1055,
+      "p": 41,
+      "pps_constructed": 0.358,
+      "pps_published": 0.3705,
+      "seconds": 0.6
+    },
+    {
+      "dataset": "wdbc",
+      "status": "ok",
+      "n": 569,
+      "p": 30,
+      "pps_constructed": 0.4564,
+      "pps_published": 0.7324,
+      "seconds": 0.4
+    },
+    {
+      "dataset": "churn",
+      "status": "ok",
+      "n": 2500,
+      "p": 16,
+      "pps_constructed": 0.1578,
+      "pps_published": 0.0608,
+      "seconds": 0.3
+    },
+    {
+      "dataset": "cardiotocography",
+      "status": "ok",
+      "n": 2126,
+      "p": 35,
+      "pps_constructed": 0.1942,
+      "pps_published": 0.3016,
+      "seconds": 0.5
+    },
+    {
+      "dataset": "eeg-eye-state",
+      "status": "ok",
+      "n": 2500,
+      "p": 14,
+      "pps_constructed": 0.5193,
+      "pps_published": 0.1755,
+      "seconds": 0.3
+    },
+    {
+      "dataset": "madelon",
+      "status": "ok",
+      "n": 2500,
+      "p": 400,
+      "pps_constructed": 0.2043,
+      "pps_published": 0.1822,
+      "seconds": 7.3
+    },
+    {
+      "dataset": "scene",
+      "status": "ok",
+      "n": 2407,
+      "p": 294,
+      "pps_constructed": 0.325,
+      "pps_published": 0.0449,
+      "seconds": 7.7
+    },
+    {
+      "dataset": "musk",
+      "status": "ok",
+      "n": 2500,
+      "p": 166,
+      "pps_constructed": 0.4667,
+      "pps_published": 0.5435,
+      "seconds": 3.0
+    },
+    {
+      "dataset": "hill-valley",
+      "status": "ok",
+      "n": 1212,
+      "p": 100,
+      "pps_constructed": 0.9901,
+      "pps_published": 0.1372,
+      "seconds": 1.6
+    },
+    {
+      "dataset": "ozone",
+      "status": "ok",
+      "n": 2500,
+      "p": 72,
+      "pps_constructed": 0.5045,
+      "pps_published": 0.0844,
+      "seconds": 1.3
+    },
+    {
+      "dataset": "mammography",
+      "status": "ok",
+      "n": 2500,
+      "p": 6,
+      "pps_constructed": 0.512,
+      "pps_published": 0.1521,
+      "seconds": 0.1
+    },
+    {
+      "dataset": "wall-robot",
+      "status": "ok",
+      "n": 2500,
+      "p": 24,
+      "pps_constructed": 0.2515,
+      "pps_published": 0.5376,
+      "seconds": 0.5
+    },
+    {
+      "dataset": "yeast",
+      "status": "ok",
+      "n": 1484,
+      "p": 8,
+      "pps_constructed": 0.2695,
+      "pps_published": 0.1316,
+      "seconds": 0.1
+    },
+    {
+      "dataset": "gina",
+      "status": "ok",
+      "n": 2500,
+      "p": 400,
+      "pps_constructed": 0.3201,
+      "pps_published": 0.3813,
+      "seconds": 6.4
+    },
+    {
+      "dataset": "sylvine",
+      "status": "ok",
+      "n": 2500,
+      "p": 20,
+      "pps_constructed": 0.1758,
+      "pps_published": 0.7692,
+      "seconds": 0.4
+    },
+    {
+      "dataset": "philippine",
+      "status": "ok",
+      "n": 2500,
+      "p": 308,
+      "pps_constructed": 0.108,
+      "pps_published": 0.4161,
+      "seconds": 9.6
+    },
+    {
+      "dataset": "olivetti_faces",
+      "status": "ok",
+      "n": 400,
+      "p": 4096,
+      "pps_constructed": 0.4347,
+      "pps_published": 0.1466,
+      "seconds": 66.7
+    },
+    {
+      "dataset": "vowel",
+      "status": "ok",
+      "n": 990,
+      "p": 10,
+      "pps_constructed": 0.195,
+      "pps_published": 0.185,
+      "seconds": 0.2
+    },
+    {
+      "dataset": "abalone",
+      "status": "ok",
+      "n": 2500,
+      "p": 7,
+      "pps_constructed": 0.8788,
+      "pps_published": 0.123,
+      "seconds": 0.2
+    },
+    {
+      "dataset": "page-blocks",
+      "status": "ok",
+      "n": 2500,
+      "p": 10,
+      "pps_constructed": 0.4501,
+      "pps_published": 0.486,
+      "seconds": 0.2
+    },
+    {
+      "dataset": "nomao",
+      "status": "ok",
+      "n": 2500,
+      "p": 89,
+      "pps_constructed": 0.5418,
+      "pps_published": 0.6345,
+      "seconds": 1.5
+    },
+    {
+      "dataset": "texture",
+      "status": "ok",
+      "n": 2500,
+      "p": 40,
+      "pps_constructed": 0.7068,
+      "pps_published": 0.2938,
+      "seconds": 0.9
+    },
+    {
+      "dataset": "optdigits-2",
+      "status": "ok",
+      "n": 2500,
+      "p": 62,
+      "pps_constructed": 0.2121,
+      "pps_published": 0.0,
+      "seconds": 1.1
+    },
+    {
+      "dataset": "robot-nav",
+      "status": "ok",
+      "n": 2500,
+      "p": 4,
+      "pps_constructed": 0.2916,
+      "pps_published": 0.6492,
+      "seconds": 0.1
+    },
+    {
+      "dataset": "first-order",
+      "status": "ok",
+      "n": 2500,
+      "p": 51,
+      "pps_constructed": 0.6489,
+      "pps_published": 0.2235,
+      "seconds": 1.2
+    },
+    {
+      "dataset": "gas-drift",
+      "status": "ok",
+      "n": 2500,
+      "p": 128,
+      "pps_constructed": 0.6217,
+      "pps_published": 0.3467,
+      "seconds": 3.5
+    },
+    {
+      "dataset": "har",
+      "status": "ok",
+      "n": 2500,
+      "p": 400,
+      "pps_constructed": 0.4,
+      "pps_published": 0.4378,
+      "seconds": 13.5
+    },
+    {
+      "dataset": "isolet",
+      "status": "ok",
+      "n": 2500,
+      "p": 400,
+      "pps_constructed": 0.3238,
+      "pps_published": 0.0849,
+      "seconds": 11.4
+    },
+    {
+      "dataset": "libras",
+      "status": "ok",
+      "n": 360,
+      "p": 90,
+      "pps_constructed": 0.3818,
+      "pps_published": 0.0985,
+      "seconds": 1.2
+    },
+    {
+      "dataset": "micro-mass",
+      "status": "ok",
+      "n": 571,
+      "p": 400,
+      "pps_constructed": 0.0256,
+      "pps_published": 0.0699,
+      "seconds": 5.7
+    }
+  ]
+}

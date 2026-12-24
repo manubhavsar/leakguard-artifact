@@ -1,0 +1,47 @@
+{
+  "generated_at_utc": "2026-08-17T22:15:36.598420+00:00",
+  "n_talks": 2045,
+  "n_features": 838,
+  "protocol": "5 outer folds x 2 seeds, SVC default, text+embeddings",
+  "note": "reproduces phase6_tuning.py's default svm_rbf point estimate; adds QWK std/CI not saved there",
+  "accuracy": {
+    "mean": 0.5147,
+    "std": 0.0299,
+    "ci95": [
+      0.4584,
+      0.5517
+    ],
+    "values": [
+      0.5232,
+      0.528,
+      0.4572,
+      0.5172,
+      0.5441,
+      0.5171,
+      0.4623,
+      0.5147,
+      0.5294,
+      0.5539
+    ]
+  },
+  "qwk": {
+    "mean": 0.434,
+    "std": 0.0505,
+    "ci95": [
+      0.3584,
+      0.5096
+    ],
+    "values": [
+      0.4082,
+      0.4799,
+      0.3564,
+      0.491,
+      0.4581,
+      0.4382,
+      0.3654,
+      0.3935,
+      0.4345,
+      0.515
+    ]
+  }
+}

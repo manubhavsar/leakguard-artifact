@@ -1,0 +1,30 @@
+talks: 2045   honest text features: 70   reaction-marker features: 9
+
+category         AUC honest  AUC +markers     dAUC  UAR honest  UAR +markers     dUAR         p
+-----------------------------------------------------------------------------------------------
+Fascinating          0.7822        0.7929  +0.0106      0.7122        0.7179  +0.0056    0.0014
+Inspiring            0.7907        0.7956  +0.0049      0.7208        0.7178  -0.0029    0.0935
+Jaw-dropping         0.7008        0.7064  +0.0056      0.6455        0.6538  +0.0083    0.1886
+Funny                0.7131        0.8212  +0.1081      0.6606        0.7550  +0.0944    0.0000
+Beautiful            0.7779        0.7794  +0.0015      0.7029        0.7034  +0.0005    0.5850
+Courageous           0.8391        0.8468  +0.0077      0.7597        0.7677  +0.0081    0.0191
+Ingenious            0.7674        0.7792  +0.0118      0.6995        0.7088  +0.0093    0.0051
+Persuasive           0.8002        0.8061  +0.0059      0.7208        0.7323  +0.0115    0.0766
+Informative          0.7984        0.8017  +0.0033      0.7196        0.7171  -0.0024    0.3021
+Confusing            0.6230        0.6501  +0.0271      0.5817        0.6088  +0.0271    0.0002
+Longwinded           0.6838        0.7285  +0.0446      0.6277        0.6609  +0.0332    0.0000
+Unconvincing         0.6345        0.6568  +0.0223      0.6061        0.6108  +0.0047    0.0032
+Obnoxious            0.5497        0.5707  +0.0209      0.5330        0.5435  +0.0105    0.0177
+OK                   0.6657        0.7082  +0.0425      0.6205        0.6521  +0.0315    0.0004
+
+===============================================================================================
+  mean AUC   honest 0.7233  with markers 0.7460   delta +0.0227
+  mean UAR   honest 0.6650  with markers 0.6821   delta +0.0171
+  categories where markers help at p<0.05: 9/14
+
+  reference points (NOT reproductions):
+    Tanveer et al. 2019b  mean AUC 0.83 (text+prosody)
+    Weninger et al. 2013  UAR 74.9% positive / 60.3% other tags
+    Kerz et al. 2021      69% mean accuracy
+
+wrote outputs/phase33/priorwork_marker_channel.json

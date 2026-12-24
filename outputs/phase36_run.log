@@ -1,0 +1,68 @@
+dataset                    n     p       raw c/h                 calib c/h    det
+----------------------------------------------------------------------------------------
+sonar                    208    60     warn/pass inconclusive/inconclusive      .
+ionosphere               351    33     pass/pass                 fail/pass    YES
+waveform                2500    40     fail/pass                 fail/pass    YES
+tic-tac-toe             skipped (ValueError)
+mfeat-karhunen          2000    64     fail/pass                 fail/pass    YES
+mfeat-zernike           2000    47     warn/pass                 fail/warn      .
+mfeat-morphological     2000     6     pass/pass inconclusive/inconclusive      .
+mfeat-factors           2000   216     pass/pass                 fail/pass    YES
+mfeat-pixel             skipped (ValueError)
+pendigits               2500    16     warn/pass                 fail/pass    YES
+letter                  2500    16     warn/pass                 fail/pass    YES
+wine-quality-red        1599    11     warn/pass                 fail/pass    YES
+kc2                      522    21     pass/pass inconclusive/inconclusive      .
+pc1                     1109    21     pass/pass inconclusive/inconclusive      .
+pc4                     1458    37     warn/pass inconclusive/inconclusive      .
+jm1                     2500    21     pass/pass inconclusive/inconclusive      .
+climate                  540    20     fail/pass                 fail/pass    YES
+steel-plates            1941    33     pass/pass                 fail/pass    YES
+qsar-biodeg             1055    41     pass/pass inconclusive/inconclusive      .
+wdbc                     569    30     warn/pass                 fail/pass    YES
+banana                  skipped (ValueError)
+churn                   2500    16     fail/pass                 fail/pass    YES
+cardiotocography        2126    35     pass/pass inconclusive/inconclusive      .
+eeg-eye-state           2500    14     warn/pass                 fail/pass    YES
+madelon                 2500   400     pass/pass inconclusive/inconclusive      .
+scene                   2407   294     pass/pass inconclusive/inconclusive      .
+musk                    2500   166     pass/pass inconclusive/inconclusive      .
+hill-valley             1212   100     pass/fail inconclusive/inconclusive      .
+ozone                   2500    72     warn/pass                 fail/pass    YES
+mammography             2500     6     pass/pass inconclusive/inconclusive      .
+wall-robot              2500    24     pass/pass inconclusive/inconclusive      .
+yeast                   1484     8     warn/pass                 fail/pass    YES
+cnae-9                  skipped (anchor not constructible)
+semeion                 skipped (anchor not constructible)
+gina                    2500   400     pass/pass inconclusive/inconclusive      .
+sylvine                 2500    20     fail/pass                 fail/pass    YES
+philippine              2500   308     warn/pass                 fail/pass    YES
+nomao                   2500    89     pass/pass inconclusive/inconclusive      .
+vowel                    990    10     warn/pass                 pass/pass      .
+splice                  skipped (ValueError)
+kr-vs-kp                skipped (ValueError)
+mushroom                skipped (ValueError)
+abalone                 2500     7     pass/pass inconclusive/inconclusive      .
+page-blocks             2500    10     pass/pass                 fail/pass    YES
+optdigits-2             2500    62     pass/pass inconclusive/inconclusive      .
+texture                 2500    40     pass/pass inconclusive/inconclusive      .
+robot-nav               2500     4     pass/pass inconclusive/inconclusive      .
+first-order             2500    51     pass/pass inconclusive/inconclusive      .
+gas-drift               2500   128     pass/pass inconclusive/inconclusive      .
+har                     2500   400     pass/pass inconclusive/inconclusive      .
+isolet                  2500   400     pass/pass                 pass/pass      .
+micro-mass               571   400     pass/pass inconclusive/inconclusive      .
+arrhythmia              skipped (ValueError)
+dermatology             skipped (ValueError)
+libras                   360    90     fail/pass                 fail/pass    YES
+plants-texture          skipped (ValueError)
+
+========================================================================================
+  benchmarks audited        : 45   (skipped 11)
+  calibrated detections     : 18/45
+  raw fixed threshold       : 6/45
+  inconclusive (refused)    : 24
+  detected when decidable   : 18/21
+  FALSE ALARMS on honest    : 0
+
+wrote outputs/phase36/wide_audit_v2.json

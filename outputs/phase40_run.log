@@ -1,0 +1,22 @@
+condition                 leaky    ratio          verdicts  fail             v1
+----------------------------------------------------------------------------------
+honest_independent        False   -0.101    pass/pass/pass0/3       pass(-0.07)
+honest_linear             False   +1.093    fail/fail/fail3/3       fail(+0.91)
+honest_nonlinear          False   +0.268    pass/pass/pass0/3       pass(+0.24)
+circular_linear            True   +1.113    fail/fail/fail3/3       fail(+0.98)
+circular_weighted          True   +0.792    warn/fail/fail2/3       warn(+0.65)
+circular_noisy             True   +0.508    pass/warn/warn0/3       pass(+0.43)
+circular_quadratic         True   -3.729    pass/pass/pass0/3                 -
+circular_interaction       True   -2.864    pass/pass/pass0/3                 -
+circular_xor               True   -2.083    pass/pass/pass0/3                 -
+
+==================================================================================
+  circular conditions flagged : 5/18
+  honest conditions flagged   : 3/9  (false positives)
+  hard negative honest_linear : 3/3 flagged, ratio 1.0926 (v1: 0.905)
+
+  changes against the first committed detector:
+    circular_weighted        warn -> fail
+    circular_noisy           pass -> warn
+
+wrote outputs/phase40/detector_v2_validation.json

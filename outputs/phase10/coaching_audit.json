@@ -1,0 +1,12 @@
+{
+  "generated_at_utc": "2026-08-17T16:48:10.167888+00:00",
+  "model": "ollama:llama3:latest",
+  "n_sampled": 40,
+  "n_generated": 40,
+  "n_checked": 40,
+  "pass_rate": 0.75,
+  "unsupported_number_rate": 0.25,
+  "level_contradiction_rate": 0.025,
+  "mean_unsupported_per_narrative": 0.375,
+  "note": "Failures are detectable only because every claim is rule-derived from a percentile. A free-form coaching system offers nothing to verify against."
+}

@@ -1,0 +1,20 @@
+n=1500 p=40 k=8
+
+linear      flexible          spread(circ)  spread(hon)   margin  order
+----------------------------------------------------------------------
+logistic    random_forest          +0.2027      +0.0093  +0.1933  ok
+logistic    extra_trees            +0.1793      +0.0173  +0.1620  ok
+logistic    boosting               +0.1913      +0.0273  +0.1640  ok
+ridge       random_forest          -0.0087      +0.0100  -0.0187  INVERTED
+ridge       extra_trees            -0.0320      +0.0180  -0.0500  INVERTED
+ridge       boosting               -0.0200      +0.0280  -0.0480  INVERTED
+linear_svm  random_forest          +0.1960      +0.0107  +0.1853  ok
+linear_svm  extra_trees            +0.1727      +0.0187  +0.1540  ok
+linear_svm  boosting               +0.1847      +0.0287  +0.1560  ok
+
+======================================================================
+  pairings tested            : 18 (3 linear x 3 flexible x 2 seeds)
+  circular above honest in   : 13/18
+  margin: min -0.0500  median +0.1630  max +0.2327
+
+wrote outputs/phase45/family_robustness.json

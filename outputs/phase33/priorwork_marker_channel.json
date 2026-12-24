@@ -1,0 +1,156 @@
+{
+  "generated_at_utc": "2026-08-19T16:55:23.511745+00:00",
+  "n_talks": 2045,
+  "task": "per-category share-of-ratings, median split, as reported by Weninger 2013 / Tanveer 2019 / Kerz 2021",
+  "protocol": "speaker-disjoint, 5 folds x 2 seeds",
+  "claim": "This measures the exposure of the published FORMULATION to reaction markers on the same public transcripts. It is not a reproduction of any published pipeline, and asserts nothing about whether any specific paper retained the markers -- none of them states it.",
+  "mean_auc_honest": 0.7233,
+  "mean_auc_with_markers": 0.746,
+  "delta_auc": 0.0227,
+  "mean_uar_honest": 0.665,
+  "mean_uar_with_markers": 0.6821,
+  "delta_uar": 0.0171,
+  "n_categories_significant": 9,
+  "rows": [
+    {
+      "category": "Fascinating",
+      "auc_honest": 0.7822,
+      "auc_with_markers": 0.7929,
+      "delta_auc": 0.0106,
+      "uar_honest": 0.7122,
+      "uar_with_markers": 0.7179,
+      "delta_uar": 0.0056,
+      "p_paired": 0.00142
+    },
+    {
+      "category": "Inspiring",
+      "auc_honest": 0.7907,
+      "auc_with_markers": 0.7956,
+      "delta_auc": 0.0049,
+      "uar_honest": 0.7208,
+      "uar_with_markers": 0.7178,
+      "delta_uar": -0.0029,
+      "p_paired": 0.09346
+    },
+    {
+      "category": "Jaw-dropping",
+      "auc_honest": 0.7008,
+      "auc_with_markers": 0.7064,
+      "delta_auc": 0.0056,
+      "uar_honest": 0.6455,
+      "uar_with_markers": 0.6538,
+      "delta_uar": 0.0083,
+      "p_paired": 0.1886
+    },
+    {
+      "category": "Funny",
+      "auc_honest": 0.7131,
+      "auc_with_markers": 0.8212,
+      "delta_auc": 0.1081,
+      "uar_honest": 0.6606,
+      "uar_with_markers": 0.755,
+      "delta_uar": 0.0944,
+      "p_paired": 0.0
+    },
+    {
+      "category": "Beautiful",
+      "auc_honest": 0.7779,
+      "auc_with_markers": 0.7794,
+      "delta_auc": 0.0015,
+      "uar_honest": 0.7029,
+      "uar_with_markers": 0.7034,
+      "delta_uar": 0.0005,
+      "p_paired": 0.58505
+    },
+    {
+      "category": "Courageous",
+      "auc_honest": 0.8391,
+      "auc_with_markers": 0.8468,
+      "delta_auc": 0.0077,
+      "uar_honest": 0.7597,
+      "uar_with_markers": 0.7677,
+      "delta_uar": 0.0081,
+      "p_paired": 0.01912
+    },
+    {
+      "category": "Ingenious",
+      "auc_honest": 0.7674,
+      "auc_with_markers": 0.7792,
+      "delta_auc": 0.0118,
+      "uar_honest": 0.6995,
+      "uar_with_markers": 0.7088,
+      "delta_uar": 0.0093,
+      "p_paired": 0.00514
+    },
+    {
+      "category": "Persuasive",
+      "auc_honest": 0.8002,
+      "auc_with_markers": 0.8061,
+      "delta_auc": 0.0059,
+      "uar_honest": 0.7208,
+      "uar_with_markers": 0.7323,
+      "delta_uar": 0.0115,
+      "p_paired": 0.07657
+    },
+    {
+      "category": "Informative",
+      "auc_honest": 0.7984,
+      "auc_with_markers": 0.8017,
+      "delta_auc": 0.0033,
+      "uar_honest": 0.7196,
+      "uar_with_markers": 0.7171,
+      "delta_uar": -0.0024,
+      "p_paired": 0.30214
+    },
+    {
+      "category": "Confusing",
+      "auc_honest": 0.623,
+      "auc_with_markers": 0.6501,
+      "delta_auc": 0.0271,
+      "uar_honest": 0.5817,
+      "uar_with_markers": 0.6088,
+      "delta_uar": 0.0271,
+      "p_paired": 0.00016
+    },
+    {
+      "category": "Longwinded",
+      "auc_honest": 0.6838,
+      "auc_with_markers": 0.7285,
+      "delta_auc": 0.0446,
+      "uar_honest": 0.6277,
+      "uar_with_markers": 0.6609,
+      "delta_uar": 0.0332,
+      "p_paired": 0.0
+    },
+    {
+      "category": "Unconvincing",
+      "auc_honest": 0.6345,
+      "auc_with_markers": 0.6568,
+      "delta_auc": 0.0223,
+      "uar_honest": 0.6061,
+      "uar_with_markers": 0.6108,
+      "delta_uar": 0.0047,
+      "p_paired": 0.00323
+    },
+    {
+      "category": "Obnoxious",
+      "auc_honest": 0.5497,
+      "auc_with_markers": 0.5707,
+      "delta_auc": 0.0209,
+      "uar_honest": 0.533,
+      "uar_with_markers": 0.5435,
+      "delta_uar": 0.0105,
+      "p_paired": 0.01772
+    },
+    {
+      "category": "OK",
+      "auc_honest": 0.6657,
+      "auc_with_markers": 0.7082,
+      "delta_auc": 0.0425,
+      "uar_honest": 0.6205,
+      "uar_with_markers": 0.6521,
+      "delta_uar": 0.0315,
+      "p_paired": 0.00036
+    }
+  ]
+}

@@ -1,0 +1,220 @@
+{
+  "created_utc": "2026-11-05T21:07:53.530834+00:00",
+  "rule": "The phase 43 rule, continued: OpenML active list, ascending id, 500<=n<=20000, 5<=p<=200, 2<=classes<=10, excluding every dataset used in phases 19/30/36 and every id in the phase 43 manifest. No dataset selected for its content.",
+  "supersedes_manifest_sha256": "9aac5baa0fc7a99672b2d893c26809f9686580cce44c1820fd9f31c03beee25d",
+  "suite_size": 30,
+  "ids_sha256": "4f78cecff5abde9af741deca2753a22312e53da8299deb48b361eff44b8ca10c",
+  "leakguard_sha256": "4329d5244b52b77432d95e8fa2f94dcf994df40ddf973aca9b59de5a18f33260",
+  "datasets": [
+    {
+      "data_id": 717,
+      "name": "oml_717",
+      "n": 508,
+      "p": 10,
+      "n_classes": 2
+    },
+    {
+      "data_id": 718,
+      "name": "oml_718",
+      "n": 1000,
+      "p": 100,
+      "n_classes": 2
+    },
+    {
+      "data_id": 720,
+      "name": "oml_720",
+      "n": 4177,
+      "p": 7,
+      "n_classes": 2
+    },
+    {
+      "data_id": 722,
+      "name": "oml_722",
+      "n": 15000,
+      "p": 26,
+      "n_classes": 2
+    },
+    {
+      "data_id": 723,
+      "name": "oml_723",
+      "n": 1000,
+      "p": 25,
+      "n_classes": 2
+    },
+    {
+      "data_id": 725,
+      "name": "oml_725",
+      "n": 8192,
+      "p": 8,
+      "n_classes": 2
+    },
+    {
+      "data_id": 728,
+      "name": "oml_728",
+      "n": 4052,
+      "p": 7,
+      "n_classes": 2
+    },
+    {
+      "data_id": 734,
+      "name": "oml_734",
+      "n": 13750,
+      "p": 40,
+      "n_classes": 2
+    },
+    {
+      "data_id": 735,
+      "name": "oml_735",
+      "n": 8192,
+      "p": 12,
+      "n_classes": 2
+    },
+    {
+      "data_id": 737,
+      "name": "oml_737",
+      "n": 3107,
+      "p": 6,
+      "n_classes": 2
+    },
+    {
+      "data_id": 740,
+      "name": "oml_740",
+      "n": 1000,
+      "p": 10,
+      "n_classes": 2
+    },
+    {
+      "data_id": 742,
+      "name": "oml_742",
+      "n": 500,
+      "p": 100,
+      "n_classes": 2
+    },
+    {
+      "data_id": 743,
+      "name": "oml_743",
+      "n": 1000,
+      "p": 5,
+      "n_classes": 2
+    },
+    {
+      "data_id": 749,
+      "name": "oml_749",
+      "n": 500,
+      "p": 5,
+      "n_classes": 2
+    },
+    {
+      "data_id": 750,
+      "name": "oml_750",
+      "n": 500,
+      "p": 7,
+      "n_classes": 2
+    },
+    {
+      "data_id": 751,
+      "name": "oml_751",
+      "n": 1000,
+      "p": 10,
+      "n_classes": 2
+    },
+    {
+      "data_id": 752,
+      "name": "oml_752",
+      "n": 8192,
+      "p": 32,
+      "n_classes": 2
+    },
+    {
+      "data_id": 761,
+      "name": "oml_761",
+      "n": 8192,
+      "p": 21,
+      "n_classes": 2
+    },
+    {
+      "data_id": 766,
+      "name": "oml_766",
+      "n": 500,
+      "p": 50,
+      "n_classes": 2
+    },
+    {
+      "data_id": 770,
+      "name": "oml_770",
+      "n": 625,
+      "p": 6,
+      "n_classes": 2
+    },
+    {
+      "data_id": 779,
+      "name": "oml_779",
+      "n": 500,
+      "p": 25,
+      "n_classes": 2
+    },
+    {
+      "data_id": 792,
+      "name": "oml_792",
+      "n": 500,
+      "p": 5,
+      "n_classes": 2
+    },
+    {
+      "data_id": 797,
+      "name": "oml_797",
+      "n": 1000,
+      "p": 50,
+      "n_classes": 2
+    },
+    {
+      "data_id": 799,
+      "name": "oml_799",
+      "n": 1000,
+      "p": 5,
+      "n_classes": 2
+    },
+    {
+      "data_id": 802,
+      "name": "oml_802",
+      "n": 1116,
+      "p": 12,
+      "n_classes": 2
+    },
+    {
+      "data_id": 803,
+      "name": "oml_803",
+      "n": 7129,
+      "p": 5,
+      "n_classes": 2
+    },
+    {
+      "data_id": 805,
+      "name": "oml_805",
+      "n": 500,
+      "p": 50,
+      "n_classes": 2
+    },
+    {
+      "data_id": 806,
+      "name": "oml_806",
+      "n": 1000,
+      "p": 50,
+      "n_classes": 2
+    },
+    {
+      "data_id": 807,
+      "name": "oml_807",
+      "n": 8192,
+      "p": 8,
+      "n_classes": 2
+    },
+    {
+      "data_id": 813,
+      "name": "oml_813",
+      "n": 1000,
+      "p": 5,
+      "n_classes": 2
+    }
+  ]
+}

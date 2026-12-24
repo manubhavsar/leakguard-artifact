@@ -1,0 +1,104 @@
+{
+  "generated_at_utc": "2026-08-19T21:41:50.491440+00:00",
+  "note": "Thresholds frozen at committed values. Honest labels include a genuinely linear outcome, which is the hard negative: a screen that flags it cannot distinguish leakage from ordinary linear predictability.",
+  "n": 2000,
+  "p": 40,
+  "rows": [
+    {
+      "kind": "honest_independent",
+      "k": 5,
+      "lam": 1.0,
+      "n": 2000,
+      "p": 40,
+      "mean_ratio": -0.0663,
+      "verdicts": [
+        "pass",
+        "pass"
+      ],
+      "n_fail": 0,
+      "n_runs": 2,
+      "is_honest": true,
+      "seconds": 57.2
+    },
+    {
+      "kind": "honest_linear",
+      "k": 5,
+      "lam": 1.0,
+      "n": 2000,
+      "p": 40,
+      "mean_ratio": 0.9049,
+      "verdicts": [
+        "fail",
+        "fail"
+      ],
+      "n_fail": 2,
+      "n_runs": 2,
+      "is_honest": true,
+      "seconds": 61.1
+    },
+    {
+      "kind": "honest_nonlinear",
+      "k": 5,
+      "lam": 1.0,
+      "n": 2000,
+      "p": 40,
+      "mean_ratio": 0.2375,
+      "verdicts": [
+        "pass",
+        "pass"
+      ],
+      "n_fail": 0,
+      "n_runs": 2,
+      "is_honest": true,
+      "seconds": 164.0
+    },
+    {
+      "kind": "circular_linear",
+      "k": 5,
+      "lam": 1.0,
+      "n": 2000,
+      "p": 40,
+      "mean_ratio": 0.9784,
+      "verdicts": [
+        "fail",
+        "fail"
+      ],
+      "n_fail": 2,
+      "n_runs": 2,
+      "is_honest": false,
+      "seconds": 293.3
+    },
+    {
+      "kind": "circular_weighted",
+      "k": 5,
+      "lam": 1.0,
+      "n": 2000,
+      "p": 40,
+      "mean_ratio": 0.6446,
+      "verdicts": [
+        "warn",
+        "warn"
+      ],
+      "n_fail": 0,
+      "n_runs": 2,
+      "is_honest": false,
+      "seconds": 410.0
+    },
+    {
+      "kind": "circular_noisy",
+      "k": 5,
+      "lam": 1.0,
+      "n": 2000,
+      "p": 40,
+      "mean_ratio": 0.4284,
+      "verdicts": [
+        "pass",
+        "pass"
+      ],
+      "n_fail": 0,
+      "n_runs": 2,
+      "is_honest": false,
+      "seconds": 615.2
+    }
+  ]
+}

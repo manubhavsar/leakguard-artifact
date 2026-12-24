@@ -1,0 +1,57 @@
+{
+  "generated_at_utc": "2026-08-17T10:40:26.909605+00:00",
+  "n_talks": 2045,
+  "samples_per_component": {
+    "100": 20.4,
+    "200": 10.2,
+    "300": 6.8
+  },
+  "results": {
+    "handcrafted_only": {
+      "accuracy": 0.469,
+      "acc_std": 0.023,
+      "qwk": 0.3351
+    },
+    "tfidf_svd100_only": {
+      "accuracy": 0.4878,
+      "acc_std": 0.0188,
+      "qwk": 0.4111
+    },
+    "handcrafted_plus_tfidf100": {
+      "accuracy": 0.4951,
+      "acc_std": 0.0232,
+      "qwk": 0.4174
+    },
+    "tfidf_svd200_only": {
+      "accuracy": 0.4797,
+      "acc_std": 0.027,
+      "qwk": 0.3864
+    },
+    "handcrafted_plus_tfidf200": {
+      "accuracy": 0.4846,
+      "acc_std": 0.0246,
+      "qwk": 0.4105
+    },
+    "tfidf_svd300_only": {
+      "accuracy": 0.4787,
+      "acc_std": 0.0312,
+      "qwk": 0.3812
+    },
+    "handcrafted_plus_tfidf300": {
+      "accuracy": 0.5019,
+      "acc_std": 0.0265,
+      "qwk": 0.4228
+    }
+  },
+  "verdict": {
+    "best_tfidf_config": "handcrafted_plus_tfidf300",
+    "qwk_gain": 0.0877,
+    "p": 0.00017,
+    "significant": true
+  },
+  "topic_confound_test": {
+    "accuracy": 0.8039,
+    "acc_std": 0.0164,
+    "qwk": 0.5208
+  }
+}

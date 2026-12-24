@@ -1,0 +1,85 @@
+{
+  "generated_at_utc": "2026-08-17T15:04:53.243545+00:00",
+  "n_talks": 2045,
+  "n_features": 838,
+  "model": "SVC(rbf) defaults - best config from phase 6",
+  "reference_cv": {
+    "accuracy": 0.5147,
+    "qwk": 0.434
+  },
+  "topic_holdout": {
+    "technology": {
+      "accuracy": 0.4598,
+      "qwk": 0.2673,
+      "n_train": 1436,
+      "n_test": 609
+    },
+    "science": {
+      "accuracy": 0.4457,
+      "qwk": 0.3105,
+      "n_train": 1529,
+      "n_test": 516
+    },
+    "global issues": {
+      "accuracy": 0.5301,
+      "qwk": 0.4666,
+      "n_train": 1596,
+      "n_test": 449
+    },
+    "tedx": {
+      "accuracy": 0.5013,
+      "qwk": 0.4778,
+      "n_train": 1672,
+      "n_test": 373
+    }
+  },
+  "temporal_holdout": {
+    "2013": {
+      "accuracy": 0.5148,
+      "qwk": 0.4662,
+      "n_train": 1029,
+      "n_test": 1016
+    },
+    "2014": {
+      "accuracy": 0.5242,
+      "qwk": 0.4911,
+      "n_train": 1240,
+      "n_test": 805
+    },
+    "2015": {
+      "accuracy": 0.5431,
+      "qwk": 0.5164,
+      "n_train": 1454,
+      "n_test": 591
+    }
+  },
+  "tedx_holdout": {
+    "accuracy": 0.5064,
+    "qwk": 0.4655,
+    "n_train": 1652,
+    "n_test": 393
+  },
+  "label_sensitivity": {
+    "primary_debiased": {
+      "accuracy": 0.5212,
+      "qwk": 0.4472,
+      "agreement_with_primary_pct": 99.9
+    },
+    "raw_composite_no_debias": {
+      "accuracy": 0.5093,
+      "qwk": 0.4321,
+      "agreement_with_primary_pct": 91.2
+    },
+    "debiased_plus_log_views": {
+      "accuracy": 0.5166,
+      "qwk": 0.4599,
+      "agreement_with_primary_pct": 84.89
+    },
+    "composite_incl_informative": {
+      "accuracy": 0.4682,
+      "qwk": 0.353,
+      "agreement_with_primary_pct": 66.85
+    }
+  },
+  "label_sensitivity_qwk_spread": 0.1069
+}

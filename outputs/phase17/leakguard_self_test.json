@@ -1,0 +1,30 @@
+{
+  "honest": {
+    "name": "model_family_spread",
+    "verdict": "pass",
+    "detail": "linear 0.474 vs best flexible 0.480 (spread -0.005); linear leading by >0.10 is the circular-label signature",
+    "numbers": {
+      "linear": 0.4744,
+      "forest": 0.4798,
+      "boosting": 0.469,
+      "spread_linear_minus_flexible": -0.0055
+    }
+  },
+  "circular": {
+    "name": "model_family_spread",
+    "verdict": "fail",
+    "detail": "linear 0.937 vs best flexible 0.797 (spread +0.140); linear leading by >0.10 is the circular-label signature",
+    "numbers": {
+      "linear": 0.9369,
+      "forest": 0.7331,
+      "boosting": 0.7971,
+      "spread_linear_minus_flexible": 0.1398
+    }
+  },
+  "separation": 0.1453,
+  "passed": true,
+  "thresholds": {
+    "warn": 0.05,
+    "fail": 0.1
+  }
+}

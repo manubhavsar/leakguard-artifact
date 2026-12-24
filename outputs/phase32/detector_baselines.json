@@ -1,0 +1,246 @@
+{
+  "generated_at_utc": "2026-08-19T16:26:50.071931+00:00",
+  "note": "threshold-free comparison; AUC is over one circular and one honest score per benchmark. Privacy definitions (DP, k-anonymity, membership inference) are deliberately not baselines: they quantify individual re-identification, not target leakage.",
+  "summary": {
+    "max_abs_corr": {
+      "separation_auc": 0.74,
+      "mean_circular": 0.7177,
+      "mean_honest": 0.4832,
+      "mean_gap": 0.2345,
+      "n": 10
+    },
+    "linear_accuracy": {
+      "separation_auc": 0.61,
+      "mean_circular": 0.9176,
+      "mean_honest": 0.7803,
+      "mean_gap": 0.1373,
+      "n": 10
+    },
+    "best_stump": {
+      "separation_auc": 0.62,
+      "mean_circular": 0.5995,
+      "mean_honest": 0.4798,
+      "mean_gap": 0.1198,
+      "n": 10
+    },
+    "family_spread": {
+      "separation_auc": 0.81,
+      "mean_circular": 0.0299,
+      "mean_honest": -0.0322,
+      "mean_gap": 0.0621,
+      "n": 10
+    }
+  },
+  "rows": [
+    {
+      "dataset": "iris",
+      "n": 150,
+      "p": 4,
+      "max_abs_corr": {
+        "circular": 0.8891,
+        "honest": 0.9382
+      },
+      "linear_accuracy": {
+        "circular": 0.9667,
+        "honest": 0.9533
+      },
+      "best_stump": {
+        "circular": 0.66,
+        "honest": 0.6667
+      },
+      "family_spread": {
+        "circular": 0.02,
+        "honest": -0.0067
+      }
+    },
+    {
+      "dataset": "wine",
+      "n": 178,
+      "p": 13,
+      "max_abs_corr": {
+        "circular": 0.6909,
+        "honest": 0.8549
+      },
+      "linear_accuracy": {
+        "circular": 0.8986,
+        "honest": 0.9833
+      },
+      "best_stump": {
+        "circular": 0.584,
+        "honest": 0.6967
+      },
+      "family_spread": {
+        "circular": 0.079,
+        "honest": 0.0003
+      }
+    },
+    {
+      "dataset": "breast_cancer",
+      "n": 569,
+      "p": 30,
+      "max_abs_corr": {
+        "circular": 0.8094,
+        "honest": 0.7963
+      },
+      "linear_accuracy": {
+        "circular": 0.9385,
+        "honest": 0.9737
+      },
+      "best_stump": {
+        "circular": 0.6256,
+        "honest": 0.9227
+      },
+      "family_spread": {
+        "circular": 0.065,
+        "honest": 0.007
+      }
+    },
+    {
+      "dataset": "diabetes",
+      "n": 442,
+      "p": 10,
+      "max_abs_corr": {
+        "circular": 0.7621,
+        "honest": 0.3242
+      },
+      "linear_accuracy": {
+        "circular": 0.957,
+        "honest": 0.5656
+      },
+      "best_stump": {
+        "circular": 0.5972,
+        "honest": 0.5182
+      },
+      "family_spread": {
+        "circular": 0.07,
+        "honest": -0.0069
+      }
+    },
+    {
+      "dataset": "digits",
+      "n": 1797,
+      "p": 61,
+      "max_abs_corr": {
+        "circular": 0.4895,
+        "honest": 0.3863
+      },
+      "linear_accuracy": {
+        "circular": 0.9349,
+        "honest": 0.9711
+      },
+      "best_stump": {
+        "circular": 0.5665,
+        "honest": 0.1992
+      },
+      "family_spread": {
+        "circular": -0.0039,
+        "honest": -0.0089
+      }
+    },
+    {
+      "dataset": "california_housing",
+      "n": 3000,
+      "p": 8,
+      "max_abs_corr": {
+        "circular": 0.6826,
+        "honest": 0.2944
+      },
+      "linear_accuracy": {
+        "circular": 0.9623,
+        "honest": 0.7087
+      },
+      "best_stump": {
+        "circular": 0.5517,
+        "honest": 0.5387
+      },
+      "family_spread": {
+        "circular": 0.0813,
+        "honest": -0.0653
+      }
+    },
+    {
+      "dataset": "covtype",
+      "n": 5000,
+      "p": 54,
+      "max_abs_corr": {
+        "circular": 0.8898,
+        "honest": 0.4941
+      },
+      "linear_accuracy": {
+        "circular": 0.9754,
+        "honest": 0.7154
+      },
+      "best_stump": {
+        "circular": 0.6632,
+        "honest": 0.6326
+      },
+      "family_spread": {
+        "circular": -0.018,
+        "honest": -0.052
+      }
+    },
+    {
+      "dataset": "olivetti_faces",
+      "n": 400,
+      "p": 4096,
+      "max_abs_corr": {
+        "circular": 0.7448,
+        "honest": 0.3267
+      },
+      "linear_accuracy": {
+        "circular": 0.795,
+        "honest": 0.975
+      },
+      "best_stump": {
+        "circular": 0.62,
+        "honest": 0.05
+      },
+      "family_spread": {
+        "circular": 0.04,
+        "honest": 0.0225
+      }
+    },
+    {
+      "dataset": "20newsgroups",
+      "n": 2000,
+      "p": 300,
+      "max_abs_corr": {
+        "circular": 0.6237,
+        "honest": 0.1844
+      },
+      "linear_accuracy": {
+        "circular": 0.771,
+        "honest": 0.3005
+      },
+      "best_stump": {
+        "circular": 0.5835,
+        "honest": 0.09
+      },
+      "family_spread": {
+        "circular": -0.151,
+        "honest": -0.0345
+      }
+    },
+    {
+      "dataset": "synthetic_control",
+      "n": 2000,
+      "p": 30,
+      "max_abs_corr": {
+        "circular": 0.5954,
+        "honest": 0.2324
+      },
+      "linear_accuracy": {
+        "circular": 0.9765,
+        "honest": 0.6565
+      },
+      "best_stump": {
+        "circular": 0.5435,
+        "honest": 0.483
+      },
+      "family_spread": {
+        "circular": 0.1165,
+        "honest": -0.178
+      }
+    }
+  ]
+}

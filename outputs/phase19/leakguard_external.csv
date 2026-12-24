@@ -1,0 +1,11 @@
+dataset,note,n,n_features,honest_spread,honest_verdict,circular_spread,circular_verdict,separation,detected,cal_honest_ratio,cal_circular_ratio,cal_honest_verdict,cal_circular_verdict,cal_detected
+iris,"botany, n=150, p=4",150,4,-0.0067,pass,0.02,pass,0.0267,False,-0.3333,1.0,pass,fail,True
+wine,"chemical assay, n=178, p=13",178,13,0.0003,pass,0.079,warn,0.0787,False,0.0063,1.571,pass,fail,True
+breast_cancer,"medical diagnostics, n=569, p=30",569,30,0.007,pass,0.065,warn,0.058,False,0.1742,1.6059,pass,fail,True
+diabetes,"clinical, n=442, p=10, binned",442,10,-0.0069,pass,0.07,warn,0.0769,False,-0.1793,1.8214,pass,fail,True
+digits,"digit pixels, n=1797, p=61, sparse",1797,61,-0.0089,pass,-0.0039,pass,0.005,False,-0.3267,-0.1426,pass,pass,False
+california_housing,"census demography, n=3000, p=8",3000,8,-0.0653,pass,0.0813,warn,0.1466,False,-0.8634,1.0749,pass,fail,True
+covtype,"forest cover, n=5000, p=54",5000,54,-0.052,pass,-0.018,pass,0.034,False,,,skipped,skipped,False
+olivetti_faces,"face pixels, n=400, p=4096, sparse",400,4096,0.0225,pass,0.04,pass,0.0175,False,-9.0,-16.0,pass,pass,False
+20newsgroups,"bag-of-words, n=2000, p=300, very sparse",2000,300,-0.0345,pass,-0.151,pass,-0.1165,False,0.7667,3.3556,fail,fail,False
+synthetic_control,"synthetic, honest by construction",2000,30,-0.178,pass,0.1165,fail,0.2945,True,-1.2276,0.8034,pass,fail,True

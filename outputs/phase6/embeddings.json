@@ -1,0 +1,15 @@
+{
+  "generated_at_utc": "2026-08-16T06:49:13.475479+00:00",
+  "model": "sentence-transformers/all-MiniLM-L6-v2",
+  "dim": 384,
+  "talks": 2047,
+  "features": 768,
+  "chunking": {
+    "chunk_words": 220,
+    "stride": 180
+  },
+  "leak_check_sampled_dims": 96,
+  "max_abs_rho_with_laughter": 0.2184,
+  "max_abs_rho_with_applause": 0.115,
+  "note": "parentheticals stripped before encoding; the correlations above confirm no single dimension tracks audience reaction"
+}

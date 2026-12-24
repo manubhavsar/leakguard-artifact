@@ -1,0 +1,122 @@
+{
+  "probed_at_utc": "2026-08-15T10:28:19.189977+00:00",
+  "results": [
+    {
+      "role": "label",
+      "name": "ROC-HCI tedanalytics index.csv",
+      "url": "https://raw.githubusercontent.com/ROC-HCI/tedanalytics/master/index.csv",
+      "note": "Per-talk counts for 14 TED viewer rating categories + total views. Labels come from ted.com viewers, not from our features.",
+      "http_status": 200,
+      "final_url": "https://raw.githubusercontent.com/ROC-HCI/tedanalytics/master/index.csv",
+      "content_type": "text/plain; charset=utf-8",
+      "content_length": "203286",
+      "soft_404": false,
+      "usable": true,
+      "error": null
+    },
+    {
+      "role": "label_meta",
+      "name": "ROC-HCI tedanalytics talk metadata CSV",
+      "url": "https://raw.githubusercontent.com/ROC-HCI/tedanalytics/master/TED%20Talks%20as%20of%2010.18.2017.csv",
+      "note": "speaker_name / headline / event / published date. Needed to map talk titles to speaker+year so audio can be joined.",
+      "http_status": 200,
+      "final_url": "https://raw.githubusercontent.com/ROC-HCI/tedanalytics/master/TED%20Talks%20as%20of%2010.18.2017.csv",
+      "content_type": "text/plain; charset=utf-8",
+      "content_length": "525335",
+      "soft_404": false,
+      "usable": true,
+      "error": null
+    },
+    {
+      "role": "label_alt",
+      "name": "Kaggle rounakbanik/ted-talks",
+      "url": "https://www.kaggle.com/datasets/rounakbanik/ted-talks",
+      "note": "Same ratings JSON; requires Kaggle account + API token.",
+      "http_status": 200,
+      "final_url": "https://www.kaggle.com/datasets/rounakbanik/ted-talks",
+      "content_type": "text/html; charset=utf-8",
+      "content_length": null,
+      "soft_404": false,
+      "usable": true,
+      "error": null
+    },
+    {
+      "role": "audio",
+      "name": "HuggingFace LIUM/tedlium (release3)",
+      "url": "https://huggingface.co/api/datasets/LIUM/tedlium",
+      "note": "2351 TED talks, 452h, 16kHz, aligned transcripts. Gated: needs HF account, licence acceptance and a read token.",
+      "http_status": 401,
+      "final_url": "https://huggingface.co/api/datasets/LIUM/tedlium",
+      "content_type": "application/json; charset=utf-8",
+      "content_length": "41",
+      "soft_404": false,
+      "usable": false,
+      "error": null
+    },
+    {
+      "role": "audio",
+      "name": "OpenSLR SLR51 (TED-LIUM 3)",
+      "url": "https://www.openslr.org/resources/51/TEDLIUM_release-3.tgz",
+      "note": "Historic canonical mirror.",
+      "http_status": 404,
+      "final_url": "https://www.openslr.org/resources/51/TEDLIUM_release-3.tgz",
+      "content_type": "text/html; charset=iso-8859-1",
+      "content_length": "278",
+      "soft_404": true,
+      "usable": false,
+      "error": null
+    },
+    {
+      "role": "audio",
+      "name": "OpenSLR SLR19 (TED-LIUM 2)",
+      "url": "https://www.openslr.org/19/",
+      "note": "1495 talks, 207h.",
+      "http_status": 200,
+      "final_url": "https://www.openslr.org/19/",
+      "content_type": "text/html; charset=UTF-8",
+      "content_length": "650",
+      "soft_404": true,
+      "usable": false,
+      "error": null
+    },
+    {
+      "role": "audio",
+      "name": "OpenSLR SLR7 (TED-LIUM 1)",
+      "url": "https://www.openslr.org/7/",
+      "note": "774 talks, 118h.",
+      "http_status": 200,
+      "final_url": "https://www.openslr.org/7/",
+      "content_type": "text/html; charset=UTF-8",
+      "content_length": "650",
+      "soft_404": true,
+      "usable": false,
+      "error": null
+    },
+    {
+      "role": "audio",
+      "name": "openslr.trmal.net mirror SLR51",
+      "url": "https://openslr.trmal.net/51/",
+      "note": "Community mirror of OpenSLR.",
+      "http_status": 200,
+      "final_url": "https://openslr.trmal.net/51/",
+      "content_type": "text/html; charset=UTF-8",
+      "content_length": "651",
+      "soft_404": true,
+      "usable": false,
+      "error": null
+    },
+    {
+      "role": "control",
+      "name": "HuggingFace openslr/librispeech_asr (ungated control)",
+      "url": "https://huggingface.co/api/datasets/openslr/librispeech_asr",
+      "note": "Control: an ungated HF dataset. If this is 200 while LIUM/tedlium is 401, the 401 is gating, not a network problem.",
+      "http_status": 200,
+      "final_url": "https://huggingface.co/api/datasets/openslr/librispeech_asr",
+      "content_type": "application/json; charset=utf-8",
+      "content_length": null,
+      "soft_404": false,
+      "usable": true,
+      "error": null
+    }
+  ]
+}

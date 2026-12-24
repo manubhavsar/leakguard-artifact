@@ -1,0 +1,419 @@
+{
+  "generated_at_utc": "2026-08-19T17:29:57.119963+00:00",
+  "n_datasets": 10,
+  "note": "planted columns are ground truth from circular_label(); the localiser never sees them, nor k",
+  "rows": [
+    {
+      "dataset": "iris",
+      "n": 150,
+      "p": 4,
+      "planted": [
+        "sepal length (cm)",
+        "petal length (cm)",
+        "petal width (cm)",
+        "sepal width (cm)"
+      ],
+      "circular": {
+        "fired": false,
+        "spread_before": 0.02,
+        "k_chosen": 3,
+        "suspects": [
+          "sepal length (cm)",
+          "petal width (cm)",
+          "petal length (cm)"
+        ],
+        "n_planted": 4,
+        "recall": 0.75,
+        "precision": 1.0,
+        "recall_at_n_planted": 1.0,
+        "spread_after": -0.1133,
+        "fixed": true
+      },
+      "honest": {
+        "fired": false,
+        "spread_before": -0.0067,
+        "k_chosen": 2,
+        "suspects": [
+          "petal width (cm)",
+          "petal length (cm)"
+        ],
+        "spread_after": 0.0933,
+        "fixed": false
+      }
+    },
+    {
+      "dataset": "wine",
+      "n": 178,
+      "p": 13,
+      "planted": [
+        "nonflavanoid_phenols",
+        "total_phenols",
+        "hue",
+        "alcohol",
+        "proline"
+      ],
+      "circular": {
+        "fired": true,
+        "spread_before": 0.079,
+        "k_chosen": 5,
+        "suspects": [
+          "hue",
+          "nonflavanoid_phenols",
+          "proline",
+          "alcohol",
+          "total_phenols"
+        ],
+        "n_planted": 5,
+        "recall": 1.0,
+        "precision": 1.0,
+        "recall_at_n_planted": 1.0,
+        "spread_after": -0.033,
+        "fixed": true
+      },
+      "honest": {
+        "fired": false,
+        "spread_before": 0.0003,
+        "k_chosen": 8,
+        "suspects": [
+          "proline",
+          "alcohol",
+          "color_intensity",
+          "flavanoids",
+          "alcalinity_of_ash",
+          "ash",
+          "hue",
+          "od280/od315_of_diluted_wines"
+        ],
+        "spread_after": -0.1016,
+        "fixed": true
+      }
+    },
+    {
+      "dataset": "breast_cancer",
+      "n": 569,
+      "p": 30,
+      "planted": [
+        "worst radius",
+        "perimeter error",
+        "symmetry error",
+        "mean perimeter",
+        "worst fractal dimension"
+      ],
+      "circular": {
+        "fired": true,
+        "spread_before": 0.065,
+        "k_chosen": 1,
+        "suspects": [
+          "symmetry error"
+        ],
+        "n_planted": 5,
+        "recall": 0.2,
+        "precision": 1.0,
+        "recall_at_n_planted": 0.6,
+        "spread_after": 0.0369,
+        "fixed": true
+      },
+      "honest": {
+        "fired": false,
+        "spread_before": 0.007,
+        "k_chosen": 2,
+        "suspects": [
+          "radius error",
+          "worst texture"
+        ],
+        "spread_after": 0.0088,
+        "fixed": true
+      }
+    },
+    {
+      "dataset": "diabetes",
+      "n": 442,
+      "p": 10,
+      "planted": [
+        "s2",
+        "bp",
+        "s4",
+        "age",
+        "s1"
+      ],
+      "circular": {
+        "fired": true,
+        "spread_before": 0.07,
+        "k_chosen": 5,
+        "suspects": [
+          "s2",
+          "age",
+          "s1",
+          "bp",
+          "s4"
+        ],
+        "n_planted": 5,
+        "recall": 1.0,
+        "precision": 1.0,
+        "recall_at_n_planted": 1.0,
+        "spread_after": 0.0046,
+        "fixed": true
+      },
+      "honest": {
+        "fired": false,
+        "spread_before": -0.0069,
+        "k_chosen": 7,
+        "suspects": [
+          "s5",
+          "bmi",
+          "bp",
+          "s3",
+          "s1",
+          "s2",
+          "sex"
+        ],
+        "spread_after": 0.0,
+        "fixed": true
+      }
+    },
+    {
+      "dataset": "digits",
+      "n": 1797,
+      "p": 61,
+      "planted": [
+        "pixel_5_7",
+        "pixel_3_3",
+        "pixel_5_1",
+        "pixel_0_6",
+        "pixel_7_7"
+      ],
+      "circular": {
+        "fired": false,
+        "spread_before": -0.0039,
+        "k_chosen": 5,
+        "suspects": [
+          "pixel_3_3",
+          "pixel_5_1",
+          "pixel_0_6",
+          "pixel_7_7",
+          "pixel_5_7"
+        ],
+        "n_planted": 5,
+        "recall": 1.0,
+        "precision": 1.0,
+        "recall_at_n_planted": 1.0,
+        "spread_after": -0.0634,
+        "fixed": true
+      },
+      "honest": {
+        "fired": false,
+        "spread_before": -0.0089,
+        "k_chosen": 1,
+        "suspects": [
+          "pixel_5_3"
+        ],
+        "spread_after": -0.0072,
+        "fixed": true
+      }
+    },
+    {
+      "dataset": "california_housing",
+      "n": 3000,
+      "p": 8,
+      "planted": [
+        "AveBedrms",
+        "Latitude",
+        "AveOccup",
+        "MedInc",
+        "Longitude"
+      ],
+      "circular": {
+        "fired": true,
+        "spread_before": 0.0813,
+        "k_chosen": 6,
+        "suspects": [
+          "AveOccup",
+          "MedInc",
+          "Longitude",
+          "Latitude",
+          "AveBedrms",
+          "AveRooms"
+        ],
+        "n_planted": 5,
+        "recall": 1.0,
+        "precision": 0.8333,
+        "recall_at_n_planted": 1.0,
+        "spread_after": 0.0207,
+        "fixed": true
+      },
+      "honest": {
+        "fired": false,
+        "spread_before": -0.0653,
+        "k_chosen": 4,
+        "suspects": [
+          "Latitude",
+          "Longitude",
+          "MedInc",
+          "AveOccup"
+        ],
+        "spread_after": -0.018,
+        "fixed": true
+      }
+    },
+    {
+      "dataset": "covtype",
+      "n": 5000,
+      "p": 54,
+      "planted": [
+        "c39",
+        "c23",
+        "c34",
+        "c4",
+        "c53"
+      ],
+      "circular": {
+        "fired": false,
+        "spread_before": -0.018,
+        "k_chosen": 2,
+        "suspects": [
+          "c4",
+          "c23"
+        ],
+        "n_planted": 5,
+        "recall": 0.4,
+        "precision": 1.0,
+        "recall_at_n_planted": 0.8,
+        "spread_after": -0.0384,
+        "fixed": true
+      },
+      "honest": {
+        "fired": false,
+        "spread_before": -0.052,
+        "k_chosen": 1,
+        "suspects": [
+          "c0"
+        ],
+        "spread_after": -0.069,
+        "fixed": true
+      }
+    },
+    {
+      "dataset": "olivetti_faces",
+      "n": 400,
+      "p": 4096,
+      "planted": [
+        "px3167",
+        "px1797",
+        "px2679",
+        "px365",
+        "px1773"
+      ],
+      "circular": {
+        "fired": false,
+        "spread_before": 0.04,
+        "k_chosen": 3,
+        "suspects": [
+          "px3167",
+          "px3168",
+          "px3166"
+        ],
+        "n_planted": 5,
+        "recall": 0.2,
+        "precision": 0.3333,
+        "recall_at_n_planted": 0.2,
+        "spread_after": 0.035,
+        "fixed": true
+      },
+      "honest": {
+        "fired": false,
+        "spread_before": 0.0225,
+        "k_chosen": 5,
+        "suspects": [
+          "px127",
+          "px191",
+          "px524",
+          "px63",
+          "px1162"
+        ],
+        "spread_after": 0.0275,
+        "fixed": true
+      }
+    },
+    {
+      "dataset": "20newsgroups",
+      "n": 2000,
+      "p": 300,
+      "planted": [
+        "t229",
+        "t131",
+        "t195",
+        "t26",
+        "t129"
+      ],
+      "circular": {
+        "fired": false,
+        "spread_before": -0.151,
+        "k_chosen": 5,
+        "suspects": [
+          "t26",
+          "t129",
+          "t131",
+          "t195",
+          "t229"
+        ],
+        "n_planted": 5,
+        "recall": 1.0,
+        "precision": 1.0,
+        "recall_at_n_planted": 1.0,
+        "spread_after": -0.0605,
+        "fixed": true
+      },
+      "honest": {
+        "fired": false,
+        "spread_before": -0.0345,
+        "k_chosen": 1,
+        "suspects": [
+          "t279"
+        ],
+        "spread_after": -0.026,
+        "fixed": true
+      }
+    },
+    {
+      "dataset": "synthetic_control",
+      "n": 2000,
+      "p": 30,
+      "planted": [
+        "f20",
+        "f12",
+        "f18",
+        "f2",
+        "f29"
+      ],
+      "circular": {
+        "fired": true,
+        "spread_before": 0.1165,
+        "k_chosen": 6,
+        "suspects": [
+          "f20",
+          "f18",
+          "f12",
+          "f29",
+          "f27",
+          "f9"
+        ],
+        "n_planted": 5,
+        "recall": 0.8,
+        "precision": 0.6667,
+        "recall_at_n_planted": 0.8,
+        "spread_after": 0.135,
+        "fixed": false
+      },
+      "honest": {
+        "fired": false,
+        "spread_before": -0.178,
+        "k_chosen": 1,
+        "suspects": [
+          "f21"
+        ],
+        "spread_after": -0.1775,
+        "fixed": true
+      }
+    }
+  ]
+}

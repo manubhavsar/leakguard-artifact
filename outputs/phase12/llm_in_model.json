@@ -1,0 +1,56 @@
+{
+  "generated_at_utc": "2026-08-18T06:39:21.466650+00:00",
+  "n_talks": 2045,
+  "median_llm_runs_per_talk": 1.0,
+  "protocol": "speaker-disjoint, 5 folds x 2 seeds, SVC(rbf)",
+  "results": {
+    "text": {
+      "n_features": 70,
+      "accuracy": 0.48,
+      "qwk": 0.3568
+    },
+    "text_plus_llm": {
+      "n_features": 72,
+      "accuracy": 0.48,
+      "qwk": 0.3567
+    },
+    "text_minus_readability": {
+      "n_features": 64,
+      "accuracy": 0.4805,
+      "qwk": 0.36
+    },
+    "llm_replaces_readability": {
+      "n_features": 66,
+      "accuracy": 0.4782,
+      "qwk": 0.3544
+    },
+    "llm_alone": {
+      "n_features": 2,
+      "accuracy": 0.3496,
+      "qwk": 0.0494
+    },
+    "readability_alone": {
+      "n_features": 6,
+      "accuracy": 0.421,
+      "qwk": 0.2086
+    }
+  },
+  "tests": {
+    "llm_adds_to_text": {
+      "qwk_diff": -0.0001,
+      "p": 0.98973,
+      "significant": false
+    },
+    "llm_substitutes_for_readability": {
+      "qwk_diff": -0.0056,
+      "p": 0.21424,
+      "significant": false
+    },
+    "llm_vs_readability_alone": {
+      "qwk_diff": -0.1592,
+      "p": 0.0,
+      "significant": true
+    }
+  },
+  "caveat": "The LLM feature is a median of one run per talk, reliability 0.335 by Spearman-Brown from the 15-run study. A null result here is partly a statement about that measurement, not only about the feature."
+}

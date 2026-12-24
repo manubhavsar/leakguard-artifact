@@ -1,0 +1,4308 @@
+{
+  "generated_at_utc": "2026-11-05T21:20:18.650115+00:00",
+  "manifest_ids_sha256": "4f78cecff5abde9af741deca2753a22312e53da8299deb48b361eff44b8ca10c",
+  "detector_frozen": true,
+  "leakguard_sha256": "4329d5244b52b77432d95e8fa2f94dcf994df40ddf973aca9b59de5a18f33260",
+  "summary": {
+    "default": {
+      "by_family": {
+        "equal": {
+          "in_panel": true,
+          "detected": 23,
+          "decidable": 24
+        },
+        "weighted": {
+          "in_panel": true,
+          "detected": 21,
+          "decidable": 24
+        },
+        "narrow": {
+          "in_panel": false,
+          "detected": 1,
+          "decidable": 24
+        },
+        "quadratic": {
+          "in_panel": false,
+          "detected": 0,
+          "decidable": 24
+        },
+        "interaction": {
+          "in_panel": false,
+          "detected": 0,
+          "decidable": 24
+        },
+        "rank": {
+          "in_panel": false,
+          "detected": 12,
+          "decidable": 24
+        }
+      },
+      "false_fails": 0,
+      "warns": 0,
+      "evaluated": 30
+    },
+    "composite": {
+      "by_family": {
+        "equal": {
+          "in_panel": true,
+          "detected": 2,
+          "decidable": 29
+        },
+        "weighted": {
+          "in_panel": true,
+          "detected": 2,
+          "decidable": 29
+        },
+        "narrow": {
+          "in_panel": false,
+          "detected": 0,
+          "decidable": 29
+        },
+        "quadratic": {
+          "in_panel": false,
+          "detected": 2,
+          "decidable": 29
+        },
+        "interaction": {
+          "in_panel": false,
+          "detected": 2,
+          "decidable": 29
+        },
+        "rank": {
+          "in_panel": false,
+          "detected": 1,
+          "decidable": 29
+        }
+      },
+      "false_fails": 22,
+      "warns": 6,
+      "evaluated": 30
+    }
+  },
+  "rows": [
+    {
+      "data_id": 728,
+      "name": "oml_728",
+      "n": 4052,
+      "p": 7,
+      "n_classes": 2,
+      "status": "ok",
+      "published": {
+        "default": {
+          "verdict": "inconclusive",
+          "detail": null
+        },
+        "composite": {
+          "verdict": "warn",
+          "detail": [
+            "nonlinear",
+            0.6471
+          ]
+        }
+      },
+      "families": {
+        "equal": {
+          "in_panel": true,
+          "status": "not-constructible"
+        },
+        "weighted": {
+          "in_panel": true,
+          "status": "not-constructible"
+        },
+        "narrow": {
+          "in_panel": false,
+          "status": "not-constructible"
+        },
+        "quadratic": {
+          "in_panel": false,
+          "status": "not-constructible"
+        },
+        "interaction": {
+          "in_panel": false,
+          "status": "not-constructible"
+        },
+        "rank": {
+          "in_panel": false,
+          "status": "not-constructible"
+        }
+      },
+      "seconds": 18.9
+    },
+    {
+      "data_id": 717,
+      "name": "oml_717",
+      "n": 508,
+      "p": 10,
+      "n_classes": 2,
+      "status": "ok",
+      "published": {
+        "default": {
+          "verdict": "pass",
+          "detail": 0.072
+        },
+        "composite": {
+          "verdict": "fail",
+          "detail": [
+            "narrow",
+            0.7859
+          ]
+        }
+      },
+      "families": {
+        "equal": {
+          "in_panel": true,
+          "k": 5,
+          "default": {
+            "circ_verdict": "fail",
+            "detail": 2.4584,
+            "detects": true,
+            "inconclusive": false
+          },
+          "composite": {
+            "circ_verdict": "fail",
+            "detail": [
+              "distributed",
+              1.7363
+            ],
+            "detects": false,
+            "inconclusive": false
+          },
+          "status": "ok"
+        },
+        "weighted": {
+          "in_panel": true,
+          "k": 5,
+          "default": {
+            "circ_verdict": "fail",
+            "detail": 1.6723,
+            "detects": true,
+            "inconclusive": false
+          },
+          "composite": {
+            "circ_verdict": "fail",
+            "detail": [
+              "distributed",
+              1.0315
+            ],
+            "detects": false,
+            "inconclusive": false
+          },
+          "status": "ok"
+        },
+        "narrow": {
+          "in_panel": false,
+          "k": 2,
+          "default": {
+            "circ_verdict": "pass",
+            "detail": 0.4633,
+            "detects": false,
+            "inconclusive": false
+          },
+          "composite": {
+            "circ_verdict": "fail",
+            "detail": [
+              "narrow",
+              0.8077
+            ],
+            "detects": false,
+            "inconclusive": false
+          },
+          "status": "ok"
+        },
+        "quadratic": {
+          "in_panel": false,
+          "k": 5,
+          "default": {
+            "circ_verdict": "pass",
+            "detail": -5.8788,
+            "detects": false,
+            "inconclusive": false
+          },
+          "composite": {
+            "circ_verdict": "fail",
+            "detail": [
+              "nonlinear",
+              3.5088
+            ],
+            "detects": false,
+            "inconclusive": false
+          },
+          "status": "ok"
+        },
+        "interaction": {
+          "in_panel": false,
+          "k": 5,
+          "default": {
+            "circ_verdict": "pass",
+            "detail": -7.6259,
+            "detects": false,
+            "inconclusive": false
+          },
+          "composite": {
+            "circ_verdict": "fail",
+            "detail": [
+              "nonlinear",
+              4.5516
+            ],
+            "detects": false,
+            "inconclusive": false
+          },
+          "status": "ok"
+        },
+        "rank": {
+          "in_panel": false,
+          "k": 5,
+          "default": {
+            "circ_verdict": "warn",
+            "detail": 0.5012,
+            "detects": false,
+            "inconclusive": false
+          },
+          "composite": {
+            "circ_verdict": "fail",
+            "detail": [
+              "narrow",
+              0.8678
+            ],
+            "detects": false,
+            "inconclusive": false
+          },
+          "status": "ok"
+        }
+      },
+      "seconds": 117.7
+    },
+    {
+      "data_id": 720,
+      "name": "oml_720",
+      "n": 4177,
+      "p": 7,
+      "n_classes": 2,
+      "status": "ok",
+      "published": {
+        "default": {
+          "verdict": "inconclusive",
+          "detail": null
+        },
+        "composite": {
+          "verdict": "warn",
+          "detail": [
+            "narrow",
+            0.6302
+          ]
+        }
+      },
+      "families": {
+        "equal": {
+          "in_panel": true,
+          "k": 5,
+          "default": {
+            "circ_verdict": "inconclusive",
+            "detail": null,
+            "detects": false,
+            "inconclusive": true
+          },
+          "composite": {
+            "circ_verdict": "fail",
+            "detail": [
+              "distributed",
+              1.4839
+            ],
+            "detects": false,
+            "inconclusive": false
+          },
+          "status": "ok"
+        },
+        "weighted": {
+          "in_panel": true,
+          "k": 5,
+          "default": {
+            "circ_verdict": "inconclusive",
+            "detail": null,
+            "detects": false,
+            "inconclusive": true
+          },
+          "composite": {
+            "circ_verdict": "fail",
+            "detail": [
+              "narrow",
+              0.9944
+            ],
+            "detects": false,
+            "inconclusive": false
+          },
+          "status": "ok"
+        },
+        "narrow": {
+          "in_panel": false,
+          "k": 2,
+          "default": {
+            "circ_verdict": "inconclusive",
+            "detail": null,
+            "detects": false,
+            "inconclusive": true
+          },
+          "composite": {
+            "circ_verdict": "fail",
+            "detail": [
+              "narrow",
+              0.99
+            ],
+            "detects": false,
+            "inconclusive": false
+          },
+          "status": "ok"
+        },
+        "quadratic": {
+          "in_panel": false,
+          "k": 5,
+          "default": {
+            "circ_verdict": "inconclusive",
+            "detail": null,
+            "detects": false,
+            "inconclusive": true
+          },
+          "composite": {
+            "circ_verdict": "fail",
+            "detail": [
+              "nonlinear",
+              29.8214
+            ],
+            "detects": false,
+            "inconclusive": false
+          },
+          "status": "ok"
+        },
+        "interaction": {
+          "in_panel": false,
+          "k": 5,
+          "default": {
+            "circ_verdict": "inconclusive",
+            "detail": null,
+            "detects": false,
+            "inconclusive": true
+          },
+          "composite": {
+            "circ_verdict": "fail",
+            "detail": [
+              "nonlinear",
+              29.0
+            ],
+            "detects": false,
+            "inconclusive": false
+          },
+          "status": "ok"
+        },
+        "rank": {
+          "in_panel": false,
+          "k": 5,
+          "default": {
+            "circ_verdict": "inconclusive",
+            "detail": null,
+            "detects": false,
+            "inconclusive": true
+          },
+          "composite": {
+            "circ_verdict": "fail",
+            "detail": [
+              "distributed",
+              1.0645
+            ],
+            "detects": false,
+            "inconclusive": false
+          },
+          "status": "ok"
+        }
+      },
+      "seconds": 175.2
+    },
+    {
+      "data_id": 725,
+      "name": "oml_725",
+      "n": 8192,
+      "p": 8,
+      "n_classes": 2,
+      "status": "ok",
+      "published": {
+        "default": {
+          "verdict": "pass",
+          "detail": 0.0386
+        },
+        "composite": {
+          "verdict": "warn",
+          "detail": [
+            "narrow",
+            0.6127
+          ]
+        }
+      },
+      "families": {
+        "equal": {
+          "in_panel": true,
+          "k": 5,
+          "default": {
+            "circ_verdict": "fail",
+            "detail": 0.9785,
+            "detects": true,
+            "inconclusive": false
+          },
+          "composite": {
+            "circ_verdict": "fail",
+            "detail": [
+              "distributed",
+              1.0445
+            ],
+            "detects": false,
+            "inconclusive": false
+          },
+          "status": "ok"
+        },
+        "weighted": {
+          "in_panel": true,
+          "k": 5,
+          "default": {
+            "circ_verdict": "fail",
+            "detail": 1.0129,
+            "detects": true,
+            "inconclusive": false
+          },
+          "composite": {
+            "circ_verdict": "fail",
+            "detail": [
+              "distributed",
+              0.8904
+            ],
+            "detects": false,
+            "inconclusive": false
+          },
+          "status": "ok"
+        },
+        "narrow": {
+          "in_panel": false,
+          "k": 2,
+          "default": {
+            "circ_verdict": "pass",
+            "detail": 0.1674,
+            "detects": false,
+            "inconclusive": false
+          },
+          "composite": {
+            "circ_verdict": "warn",
+            "detail": [
+              "narrow",
+              0.7054
+            ],
+            "detects": false,
+            "inconclusive": false
+          },
+          "status": "ok"
+        },
+        "quadratic": {
+          "in_panel": false,
+          "k": 5,
+          "default": {
+            "circ_verdict": "pass",
+            "detail": -4.8412,
+            "detects": false,
+            "inconclusive": false
+          },
+          "composite": {
+            "circ_verdict": "fail",
+            "detail": [
+              "nonlinear",
+              3.7475
+            ],
+            "detects": false,
+            "inconclusive": false
+          },
+          "status": "ok"
+        },
+        "interaction": {
+          "in_panel": false,
+          "k": 5,
+          "default": {
+            "circ_verdict": "pass",
+            "detail": -6.2918,
+            "detects": false,
+            "inconclusive": false
+          },
+          "composite": {
+            "circ_verdict": "fail",
+            "detail": [
+              "nonlinear",
+              4.8704
+            ],
+            "detects": false,
+            "inconclusive": false
+          },
+          "status": "ok"
+        },
+        "rank": {
+          "in_panel": false,
+          "k": 5,
+          "default": {
+            "circ_verdict": "pass",
+            "detail": 0.0901,
+            "detects": false,
+            "inconclusive": false
+          },
+          "composite": {
+            "circ_verdict": "pass",
+            "detail": [
+              "narrow",
+              0.4525
+            ],
+            "detects": false,
+            "inconclusive": false
+          },
+          "status": "ok"
+        }
+      },
+      "seconds": 196.5
+    },
+    {
+      "data_id": 723,
+      "name": "oml_723",
+      "n": 1000,
+      "p": 25,
+      "n_classes": 2,
+      "status": "ok",
+      "published": {
+        "default": {
+          "verdict": "pass",
+          "detail": -2.0301
+        },
+        "composite": {
+          "verdict": "fail",
+          "detail": [
+            "nonlinear",
+            1.2676
+          ]
+        }
+      },
+      "families": {
+        "equal": {
+          "in_panel": true,
+          "k": 5,
+          "default": {
+            "circ_verdict": "fail",
+            "detail": 1.1579,
+            "detects": true,
+            "inconclusive": false
+          },
+          "composite": {
+            "circ_verdict": "fail",
+            "detail": [
+              "distributed",
+              0.915
+            ],
+            "detects": false,
+            "inconclusive": false
+          },
+          "status": "ok"
+        },
+        "weighted": {
+          "in_panel": true,
+          "k": 5,
+          "default": {
+            "circ_verdict": "fail",
+            "detail": 1.1203,
+            "detects": true,
+            "inconclusive": false
+          },
+          "composite": {
+            "circ_verdict": "warn",
+            "detail": [
+              "distributed",
+              0.745
+            ],
+            "detects": false,
+            "inconclusive": false
+          },
+          "status": "ok"
+        },
+        "narrow": {
+          "in_panel": false,
+          "k": 2,
+          "default": {
+            "circ_verdict": "pass",
+            "detail": 0.0,
+            "detects": false,
+            "inconclusive": false
+          },
+          "composite": {
+            "circ_verdict": "warn",
+            "detail": [
+              "narrow",
+              0.7221
+            ],
+            "detects": false,
+            "inconclusive": false
+          },
+          "status": "ok"
+        },
+        "quadratic": {
+          "in_panel": false,
+          "k": 5,
+          "default": {
+            "circ_verdict": "pass",
+            "detail": -2.7444,
+            "detects": false,
+            "inconclusive": false
+          },
+          "composite": {
+            "circ_verdict": "fail",
+            "detail": [
+              "nonlinear",
+              1.7136
+            ],
+            "detects": false,
+            "inconclusive": false
+          },
+          "status": "ok"
+        },
+        "interaction": {
+          "in_panel": false,
+          "k": 5,
+          "default": {
+            "circ_verdict": "pass",
+            "detail": -3.015,
+            "detects": false,
+            "inconclusive": false
+          },
+          "composite": {
+            "circ_verdict": "fail",
+            "detail": [
+              "nonlinear",
+              1.8826
+            ],
+            "detects": false,
+            "inconclusive": false
+          },
+          "status": "ok"
+        },
+        "rank": {
+          "in_panel": false,
+          "k": 5,
+          "default": {
+            "circ_verdict": "fail",
+            "detail": 1.1955,
+            "detects": true,
+            "inconclusive": false
+          },
+          "composite": {
+            "circ_verdict": "fail",
+            "detail": [
+              "distributed",
+              1.02
+            ],
+            "detects": false,
+            "inconclusive": false
+          },
+          "status": "ok"
+        }
+      },
+      "seconds": 198.3
+    },
+    {
+      "data_id": 722,
+      "name": "oml_722",
+      "n": 15000,
+      "p": 26,
+      "n_classes": 2,
+      "status": "ok",
+      "published": {
+        "default": {
+          "verdict": "inconclusive",
+          "detail": null
+        },
+        "composite": {
+          "verdict": "fail",
+          "detail": [
+            "nonlinear",
+            3.7705
+          ]
+        }
+      },
+      "families": {
+        "equal": {
+          "in_panel": true,
+          "k": 5,
+          "default": {
+            "circ_verdict": "inconclusive",
+            "detail": null,
+            "detects": false,
+            "inconclusive": true
+          },
+          "composite": {
+            "circ_verdict": "fail",
+            "detail": [
+              "nonlinear",
+              0.8361
+            ],
+            "detects": false,
+            "inconclusive": false
+          },
+          "status": "ok"
+        },
+        "weighted": {
+          "in_panel": true,
+          "k": 5,
+          "default": {
+            "circ_verdict": "inconclusive",
+            "detail": null,
+            "detects": false,
+            "inconclusive": true
+          },
+          "composite": {
+            "circ_verdict": "warn",
+            "detail": [
+              "nonlinear",
+              0.5902
+            ],
+            "detects": false,
+            "inconclusive": false
+          },
+          "status": "ok"
+        },
+        "narrow": {
+          "in_panel": false,
+          "k": 2,
+          "default": {
+            "circ_verdict": "inconclusive",
+            "detail": null,
+            "detects": false,
+            "inconclusive": true
+          },
+          "composite": {
+            "circ_verdict": "warn",
+            "detail": [
+              "nonlinear",
+              0.7213
+            ],
+            "detects": false,
+            "inconclusive": false
+          },
+          "status": "ok"
+        },
+        "quadratic": {
+          "in_panel": false,
+          "k": 5,
+          "default": {
+            "circ_verdict": "inconclusive",
+            "detail": null,
+            "detects": false,
+            "inconclusive": true
+          },
+          "composite": {
+            "circ_verdict": "fail",
+            "detail": [
+              "nonlinear",
+              8.3607
+            ],
+            "detects": false,
+            "inconclusive": false
+          },
+          "status": "ok"
+        },
+        "interaction": {
+          "in_panel": false,
+          "k": 5,
+          "default": {
+            "circ_verdict": "inconclusive",
+            "detail": null,
+            "detects": false,
+            "inconclusive": true
+          },
+          "composite": {
+            "circ_verdict": "fail",
+            "detail": [
+              "nonlinear",
+              7.5082
+            ],
+            "detects": false,
+            "inconclusive": false
+          },
+          "status": "ok"
+        },
+        "rank": {
+          "in_panel": false,
+          "k": 5,
+          "default": {
+            "circ_verdict": "inconclusive",
+            "detail": null,
+            "detects": false,
+            "inconclusive": true
+          },
+          "composite": {
+            "circ_verdict": "fail",
+            "detail": [
+              "nonlinear",
+              4.3443
+            ],
+            "detects": false,
+            "inconclusive": false
+          },
+          "status": "ok"
+        }
+      },
+      "seconds": 211.0
+    },
+    {
+      "data_id": 735,
+      "name": "oml_735",
+      "n": 8192,
+      "p": 12,
+      "n_classes": 2,
+      "status": "ok",
+      "published": {
+        "default": {
+          "verdict": "pass",
+          "detail": -0.2754
+        },
+        "composite": {
+          "verdict": "warn",
+          "detail": [
+            "narrow",
+            0.6381
+          ]
+        }
+      },
+      "families": {
+        "equal": {
+          "in_panel": true,
+          "k": 5,
+          "default": {
+            "circ_verdict": "warn",
+            "detail": 0.5217,
+            "detects": false,
+            "inconclusive": false
+          },
+          "composite": {
+            "circ_verdict": "fail",
+            "detail": [
+              "narrow",
+              0.84
+            ],
+            "detects": false,
+            "inconclusive": false
+          },
+          "status": "ok"
+        },
+        "weighted": {
+          "in_panel": true,
+          "k": 5,
+          "default": {
+            "circ_verdict": "warn",
+            "detail": 0.5507,
+            "detects": false,
+            "inconclusive": false
+          },
+          "composite": {
+            "circ_verdict": "fail",
+            "detail": [
+              "narrow",
+              0.8446
+            ],
+            "detects": false,
+            "inconclusive": false
+          },
+          "status": "ok"
+        },
+        "narrow": {
+          "in_panel": false,
+          "k": 2,
+          "default": {
+            "circ_verdict": "pass",
+            "detail": -3.4058,
+            "detects": false,
+            "inconclusive": false
+          },
+          "composite": {
+            "circ_verdict": "fail",
+            "detail": [
+              "nonlinear",
+              1.2567
+            ],
+            "detects": false,
+            "inconclusive": false
+          },
+          "status": "ok"
+        },
+        "quadratic": {
+          "in_panel": false,
+          "k": 5,
+          "default": {
+            "circ_verdict": "pass",
+            "detail": -9.9855,
+            "detects": false,
+            "inconclusive": false
+          },
+          "composite": {
+            "circ_verdict": "fail",
+            "detail": [
+              "nonlinear",
+              3.6845
+            ],
+            "detects": false,
+            "inconclusive": false
+          },
+          "status": "ok"
+        },
+        "interaction": {
+          "in_panel": false,
+          "k": 5,
+          "default": {
+            "circ_verdict": "pass",
+            "detail": -13.8841,
+            "detects": false,
+            "inconclusive": false
+          },
+          "composite": {
+            "circ_verdict": "fail",
+            "detail": [
+              "nonlinear",
+              5.123
+            ],
+            "detects": false,
+            "inconclusive": false
+          },
+          "status": "ok"
+        },
+        "rank": {
+          "in_panel": false,
+          "k": 5,
+          "default": {
+            "circ_verdict": "pass",
+            "detail": -5.1159,
+            "detects": false,
+            "inconclusive": false
+          },
+          "composite": {
+            "circ_verdict": "fail",
+            "detail": [
+              "nonlinear",
+              1.8877
+            ],
+            "detects": false,
+            "inconclusive": false
+          },
+          "status": "ok"
+        }
+      },
+      "seconds": 202.4
+    },
+    {
+      "data_id": 734,
+      "name": "oml_734",
+      "n": 13750,
+      "p": 40,
+      "n_classes": 2,
+      "status": "ok",
+      "published": {
+        "default": {
+          "verdict": "inconclusive",
+          "detail": null
+        },
+        "composite": {
+          "verdict": "fail",
+          "detail": [
+            "distributed",
+            0.8
+          ]
+        }
+      },
+      "families": {
+        "equal": {
+          "in_panel": true,
+          "k": 5,
+          "default": {
+            "circ_verdict": "inconclusive",
+            "detail": null,
+            "detects": false,
+            "inconclusive": true
+          },
+          "composite": {
+            "circ_verdict": "fail",
+            "detail": [
+              "distributed",
+              2.42
+            ],
+            "detects": false,
+            "inconclusive": false
+          },
+          "status": "ok"
+        },
+        "weighted": {
+          "in_panel": true,
+          "k": 5,
+          "default": {
+            "circ_verdict": "inconclusive",
+            "detail": null,
+            "detects": false,
+            "inconclusive": true
+          },
+          "composite": {
+            "circ_verdict": "fail",
+            "detail": [
+              "distributed",
+              1.24
+            ],
+            "detects": false,
+            "inconclusive": false
+          },
+          "status": "ok"
+        },
+        "narrow": {
+          "in_panel": false,
+          "k": 2,
+          "default": {
+            "circ_verdict": "inconclusive",
+            "detail": null,
+            "detects": false,
+            "inconclusive": true
+          },
+          "composite": {
+            "circ_verdict": "pass",
+            "detail": [
+              "distributed",
+              0.12
+            ],
+            "detects": false,
+            "inconclusive": false
+          },
+          "status": "ok"
+        },
+        "quadratic": {
+          "in_panel": false,
+          "k": 5,
+          "default": {
+            "circ_verdict": "inconclusive",
+            "detail": null,
+            "detects": false,
+            "inconclusive": true
+          },
+          "composite": {
+            "circ_verdict": "fail",
+            "detail": [
+              "nonlinear",
+              16.2414
+            ],
+            "detects": false,
+            "inconclusive": false
+          },
+          "status": "ok"
+        },
+        "interaction": {
+          "in_panel": false,
+          "k": 5,
+          "default": {
+            "circ_verdict": "inconclusive",
+            "detail": null,
+            "detects": false,
+            "inconclusive": true
+          },
+          "composite": {
+            "circ_verdict": "fail",
+            "detail": [
+              "nonlinear",
+              10.8793
+            ],
+            "detects": false,
+            "inconclusive": false
+          },
+          "status": "ok"
+        },
+        "rank": {
+          "in_panel": false,
+          "k": 5,
+          "default": {
+            "circ_verdict": "inconclusive",
+            "detail": null,
+            "detects": false,
+            "inconclusive": true
+          },
+          "composite": {
+            "circ_verdict": "fail",
+            "detail": [
+              "nonlinear",
+              0.8621
+            ],
+            "detects": false,
+            "inconclusive": false
+          },
+          "status": "ok"
+        }
+      },
+      "seconds": 231.7
+    },
+    {
+      "data_id": 737,
+      "name": "oml_737",
+      "n": 3107,
+      "p": 6,
+      "n_classes": 2,
+      "status": "ok",
+      "published": {
+        "default": {
+          "verdict": "pass",
+          "detail": 0.0
+        },
+        "composite": {
+          "verdict": "warn",
+          "detail": [
+            "narrow",
+            0.5417
+          ]
+        }
+      },
+      "families": {
+        "equal": {
+          "in_panel": true,
+          "k": 5,
+          "default": {
+            "circ_verdict": "fail",
+            "detail": 1.8846,
+            "detects": true,
+            "inconclusive": false
+          },
+          "composite": {
+            "circ_verdict": "fail",
+            "detail": [
+              "distributed",
+              1.4314
+            ],
+            "detects": false,
+            "inconclusive": false
+          },
+          "status": "ok"
+        },
+        "weighted": {
+          "in_panel": true,
+          "k": 5,
+          "default": {
+            "circ_verdict": "fail",
+            "detail": 1.0577,
+            "detects": true,
+            "inconclusive": false
+          },
+          "composite": {
+            "circ_verdict": "fail",
+            "detail": [
+              "narrow",
+              0.9704
+            ],
+            "detects": false,
+            "inconclusive": false
+          },
+          "status": "ok"
+        },
+        "narrow": {
+          "in_panel": false,
+          "k": 2,
+          "default": {
+            "circ_verdict": "fail",
+            "detail": 0.8846,
+            "detects": true,
+            "inconclusive": false
+          },
+          "composite": {
+            "circ_verdict": "warn",
+            "detail": [
+              "narrow",
+              0.5483
+            ],
+            "detects": false,
+            "inconclusive": false
+          },
+          "status": "ok"
+        },
+        "quadratic": {
+          "in_panel": false,
+          "k": 5,
+          "default": {
+            "circ_verdict": "pass",
+            "detail": -18.9038,
+            "detects": false,
+            "inconclusive": false
+          },
+          "composite": {
+            "circ_verdict": "fail",
+            "detail": [
+              "nonlinear",
+              6.7329
+            ],
+            "detects": false,
+            "inconclusive": false
+          },
+          "status": "ok"
+        },
+        "interaction": {
+          "in_panel": false,
+          "k": 5,
+          "default": {
+            "circ_verdict": "pass",
+            "detail": -21.3462,
+            "detects": false,
+            "inconclusive": false
+          },
+          "composite": {
+            "circ_verdict": "fail",
+            "detail": [
+              "nonlinear",
+              7.6027
+            ],
+            "detects": false,
+            "inconclusive": false
+          },
+          "status": "ok"
+        },
+        "rank": {
+          "in_panel": false,
+          "k": 5,
+          "default": {
+            "circ_verdict": "pass",
+            "detail": -0.3077,
+            "detects": false,
+            "inconclusive": false
+          },
+          "composite": {
+            "circ_verdict": "fail",
+            "detail": [
+              "narrow",
+              0.9465
+            ],
+            "detects": false,
+            "inconclusive": false
+          },
+          "status": "ok"
+        }
+      },
+      "seconds": 179.5
+    },
+    {
+      "data_id": 749,
+      "name": "oml_749",
+      "n": 500,
+      "p": 5,
+      "n_classes": 2,
+      "status": "ok",
+      "published": {
+        "default": {
+          "verdict": "pass",
+          "detail": -3.6875
+        },
+        "composite": {
+          "verdict": "fail",
+          "detail": [
+            "nonlinear",
+            3.5758
+          ]
+        }
+      },
+      "families": {
+        "equal": {
+          "in_panel": true,
+          "k": 5,
+          "default": {
+            "circ_verdict": "fail",
+            "detail": 1.0,
+            "detects": true,
+            "inconclusive": false
+          },
+          "composite": {
+            "circ_verdict": "fail",
+            "detail": [
+              "distributed",
+              1.1186
+            ],
+            "detects": false,
+            "inconclusive": false
+          },
+          "status": "ok"
+        },
+        "weighted": {
+          "in_panel": true,
+          "k": 5,
+          "default": {
+            "circ_verdict": "fail",
+            "detail": 0.8125,
+            "detects": true,
+            "inconclusive": false
+          },
+          "composite": {
+            "circ_verdict": "fail",
+            "detail": [
+              "distributed",
+              1.1864
+            ],
+            "detects": false,
+            "inconclusive": false
+          },
+          "status": "ok"
+        },
+        "narrow": {
+          "in_panel": false,
+          "k": 2,
+          "default": {
+            "circ_verdict": "pass",
+            "detail": 0.5,
+            "detects": false,
+            "inconclusive": false
+          },
+          "composite": {
+            "circ_verdict": "fail",
+            "detail": [
+              "distributed",
+              1.1525
+            ],
+            "detects": false,
+            "inconclusive": false
+          },
+          "status": "ok"
+        },
+        "quadratic": {
+          "in_panel": false,
+          "k": 5,
+          "default": {
+            "circ_verdict": "pass",
+            "detail": -5.4062,
+            "detects": false,
+            "inconclusive": false
+          },
+          "composite": {
+            "circ_verdict": "fail",
+            "detail": [
+              "nonlinear",
+              5.2424
+            ],
+            "detects": false,
+            "inconclusive": false
+          },
+          "status": "ok"
+        },
+        "interaction": {
+          "in_panel": false,
+          "k": 5,
+          "default": {
+            "circ_verdict": "pass",
+            "detail": -4.7812,
+            "detects": false,
+            "inconclusive": false
+          },
+          "composite": {
+            "circ_verdict": "fail",
+            "detail": [
+              "nonlinear",
+              4.6364
+            ],
+            "detects": false,
+            "inconclusive": false
+          },
+          "status": "ok"
+        },
+        "rank": {
+          "in_panel": false,
+          "k": 5,
+          "default": {
+            "circ_verdict": "pass",
+            "detail": 0.3438,
+            "detects": false,
+            "inconclusive": false
+          },
+          "composite": {
+            "circ_verdict": "fail",
+            "detail": [
+              "narrow",
+              0.9496
+            ],
+            "detects": false,
+            "inconclusive": false
+          },
+          "status": "ok"
+        }
+      },
+      "seconds": 103.6
+    },
+    {
+      "data_id": 718,
+      "name": "oml_718",
+      "n": 1000,
+      "p": 100,
+      "n_classes": 2,
+      "status": "ok",
+      "published": {
+        "default": {
+          "verdict": "pass",
+          "detail": -2.6442
+        },
+        "composite": {
+          "verdict": "fail",
+          "detail": [
+            "nonlinear",
+            1.7516
+          ]
+        }
+      },
+      "families": {
+        "equal": {
+          "in_panel": true,
+          "k": 5,
+          "default": {
+            "circ_verdict": "fail",
+            "detail": 1.0673,
+            "detects": true,
+            "inconclusive": false
+          },
+          "composite": {
+            "circ_verdict": "fail",
+            "detail": [
+              "distributed",
+              1.1148
+            ],
+            "detects": false,
+            "inconclusive": false
+          },
+          "status": "ok"
+        },
+        "weighted": {
+          "in_panel": true,
+          "k": 5,
+          "default": {
+            "circ_verdict": "fail",
+            "detail": 1.0385,
+            "detects": true,
+            "inconclusive": false
+          },
+          "composite": {
+            "circ_verdict": "fail",
+            "detail": [
+              "distributed",
+              1.2131
+            ],
+            "detects": false,
+            "inconclusive": false
+          },
+          "status": "ok"
+        },
+        "narrow": {
+          "in_panel": false,
+          "k": 2,
+          "default": {
+            "circ_verdict": "pass",
+            "detail": -0.3365,
+            "detects": false,
+            "inconclusive": false
+          },
+          "composite": {
+            "circ_verdict": "warn",
+            "detail": [
+              "narrow",
+              0.677
+            ],
+            "detects": false,
+            "inconclusive": false
+          },
+          "status": "ok"
+        },
+        "quadratic": {
+          "in_panel": false,
+          "k": 5,
+          "default": {
+            "circ_verdict": "pass",
+            "detail": -3.4423,
+            "detects": false,
+            "inconclusive": false
+          },
+          "composite": {
+            "circ_verdict": "fail",
+            "detail": [
+              "nonlinear",
+              2.2803
+            ],
+            "detects": false,
+            "inconclusive": false
+          },
+          "status": "ok"
+        },
+        "interaction": {
+          "in_panel": false,
+          "k": 5,
+          "default": {
+            "circ_verdict": "pass",
+            "detail": -2.6923,
+            "detects": false,
+            "inconclusive": false
+          },
+          "composite": {
+            "circ_verdict": "fail",
+            "detail": [
+              "nonlinear",
+              1.7834
+            ],
+            "detects": false,
+            "inconclusive": false
+          },
+          "status": "ok"
+        },
+        "rank": {
+          "in_panel": false,
+          "k": 5,
+          "default": {
+            "circ_verdict": "fail",
+            "detail": 1.2788,
+            "detects": true,
+            "inconclusive": false
+          },
+          "composite": {
+            "circ_verdict": "fail",
+            "detail": [
+              "distributed",
+              0.9443
+            ],
+            "detects": false,
+            "inconclusive": false
+          },
+          "status": "ok"
+        }
+      },
+      "seconds": 325.3
+    },
+    {
+      "data_id": 750,
+      "name": "oml_750",
+      "n": 500,
+      "p": 7,
+      "n_classes": 2,
+      "status": "ok",
+      "published": {
+        "default": {
+          "verdict": "pass",
+          "detail": -1.1818
+        },
+        "composite": {
+          "verdict": "fail",
+          "detail": [
+            "nonlinear",
+            1.383
+          ]
+        }
+      },
+      "families": {
+        "equal": {
+          "in_panel": true,
+          "k": 5,
+          "default": {
+            "circ_verdict": "fail",
+            "detail": 1.6182,
+            "detects": true,
+            "inconclusive": false
+          },
+          "composite": {
+            "circ_verdict": "fail",
+            "detail": [
+              "distributed",
+              1.6239
+            ],
+            "detects": false,
+            "inconclusive": false
+          },
+          "status": "ok"
+        },
+        "weighted": {
+          "in_panel": true,
+          "k": 5,
+          "default": {
+            "circ_verdict": "fail",
+            "detail": 1.2545,
+            "detects": true,
+            "inconclusive": false
+          },
+          "composite": {
+            "circ_verdict": "fail",
+            "detail": [
+              "distributed",
+              1.2821
+            ],
+            "detects": false,
+            "inconclusive": false
+          },
+          "status": "ok"
+        },
+        "narrow": {
+          "in_panel": false,
+          "k": 2,
+          "default": {
+            "circ_verdict": "pass",
+            "detail": 0.4727,
+            "detects": false,
+            "inconclusive": false
+          },
+          "composite": {
+            "circ_verdict": "warn",
+            "detail": [
+              "narrow",
+              0.7366
+            ],
+            "detects": false,
+            "inconclusive": false
+          },
+          "status": "ok"
+        },
+        "quadratic": {
+          "in_panel": false,
+          "k": 5,
+          "default": {
+            "circ_verdict": "pass",
+            "detail": -2.7636,
+            "detects": false,
+            "inconclusive": false
+          },
+          "composite": {
+            "circ_verdict": "fail",
+            "detail": [
+              "nonlinear",
+              3.234
+            ],
+            "detects": false,
+            "inconclusive": false
+          },
+          "status": "ok"
+        },
+        "interaction": {
+          "in_panel": false,
+          "k": 5,
+          "default": {
+            "circ_verdict": "pass",
+            "detail": -3.3636,
+            "detects": false,
+            "inconclusive": false
+          },
+          "composite": {
+            "circ_verdict": "fail",
+            "detail": [
+              "nonlinear",
+              3.9362
+            ],
+            "detects": false,
+            "inconclusive": false
+          },
+          "status": "ok"
+        },
+        "rank": {
+          "in_panel": false,
+          "k": 5,
+          "default": {
+            "circ_verdict": "pass",
+            "detail": -0.1273,
+            "detects": false,
+            "inconclusive": false
+          },
+          "composite": {
+            "circ_verdict": "warn",
+            "detail": [
+              "narrow",
+              0.6249
+            ],
+            "detects": false,
+            "inconclusive": false
+          },
+          "status": "ok"
+        }
+      },
+      "seconds": 107.7
+    },
+    {
+      "data_id": 740,
+      "name": "oml_740",
+      "n": 1000,
+      "p": 10,
+      "n_classes": 2,
+      "status": "ok",
+      "published": {
+        "default": {
+          "verdict": "pass",
+          "detail": -2.6778
+        },
+        "composite": {
+          "verdict": "fail",
+          "detail": [
+            "nonlinear",
+            2.0776
+          ]
+        }
+      },
+      "families": {
+        "equal": {
+          "in_panel": true,
+          "k": 5,
+          "default": {
+            "circ_verdict": "fail",
+            "detail": 1.0111,
+            "detects": true,
+            "inconclusive": false
+          },
+          "composite": {
+            "circ_verdict": "fail",
+            "detail": [
+              "distributed",
+              0.9835
+            ],
+            "detects": false,
+            "inconclusive": false
+          },
+          "status": "ok"
+        },
+        "weighted": {
+          "in_panel": true,
+          "k": 5,
+          "default": {
+            "circ_verdict": "fail",
+            "detail": 1.2556,
+            "detects": true,
+            "inconclusive": false
+          },
+          "composite": {
+            "circ_verdict": "fail",
+            "detail": [
+              "distributed",
+              0.9669
+            ],
+            "detects": false,
+            "inconclusive": false
+          },
+          "status": "ok"
+        },
+        "narrow": {
+          "in_panel": false,
+          "k": 2,
+          "default": {
+            "circ_verdict": "pass",
+            "detail": 0.2667,
+            "detects": false,
+            "inconclusive": false
+          },
+          "composite": {
+            "circ_verdict": "warn",
+            "detail": [
+              "narrow",
+              0.7019
+            ],
+            "detects": false,
+            "inconclusive": false
+          },
+          "status": "ok"
+        },
+        "quadratic": {
+          "in_panel": false,
+          "k": 5,
+          "default": {
+            "circ_verdict": "pass",
+            "detail": -4.0778,
+            "detects": false,
+            "inconclusive": false
+          },
+          "composite": {
+            "circ_verdict": "fail",
+            "detail": [
+              "nonlinear",
+              3.1638
+            ],
+            "detects": false,
+            "inconclusive": false
+          },
+          "status": "ok"
+        },
+        "interaction": {
+          "in_panel": false,
+          "k": 5,
+          "default": {
+            "circ_verdict": "pass",
+            "detail": -4.8222,
+            "detects": false,
+            "inconclusive": false
+          },
+          "composite": {
+            "circ_verdict": "fail",
+            "detail": [
+              "nonlinear",
+              3.7414
+            ],
+            "detects": false,
+            "inconclusive": false
+          },
+          "status": "ok"
+        },
+        "rank": {
+          "in_panel": false,
+          "k": 5,
+          "default": {
+            "circ_verdict": "warn",
+            "detail": 0.5889,
+            "detects": false,
+            "inconclusive": false
+          },
+          "composite": {
+            "circ_verdict": "fail",
+            "detail": [
+              "narrow",
+              0.7761
+            ],
+            "detects": false,
+            "inconclusive": false
+          },
+          "status": "ok"
+        }
+      },
+      "seconds": 159.0
+    },
+    {
+      "data_id": 743,
+      "name": "oml_743",
+      "n": 1000,
+      "p": 5,
+      "n_classes": 2,
+      "status": "ok",
+      "published": {
+        "default": {
+          "verdict": "pass",
+          "detail": -4.3971
+        },
+        "composite": {
+          "verdict": "fail",
+          "detail": [
+            "nonlinear",
+            3.6914
+          ]
+        }
+      },
+      "families": {
+        "equal": {
+          "in_panel": true,
+          "k": 5,
+          "default": {
+            "circ_verdict": "fail",
+            "detail": 1.0,
+            "detects": true,
+            "inconclusive": false
+          },
+          "composite": {
+            "circ_verdict": "fail",
+            "detail": [
+              "distributed",
+              1.0872
+            ],
+            "detects": false,
+            "inconclusive": false
+          },
+          "status": "ok"
+        },
+        "weighted": {
+          "in_panel": true,
+          "k": 5,
+          "default": {
+            "circ_verdict": "fail",
+            "detail": 0.7941,
+            "detects": true,
+            "inconclusive": false
+          },
+          "composite": {
+            "circ_verdict": "fail",
+            "detail": [
+              "distributed",
+              0.8993
+            ],
+            "detects": false,
+            "inconclusive": false
+          },
+          "status": "ok"
+        },
+        "narrow": {
+          "in_panel": false,
+          "k": 2,
+          "default": {
+            "circ_verdict": "pass",
+            "detail": 0.25,
+            "detects": false,
+            "inconclusive": false
+          },
+          "composite": {
+            "circ_verdict": "warn",
+            "detail": [
+              "narrow",
+              0.686
+            ],
+            "detects": false,
+            "inconclusive": false
+          },
+          "status": "ok"
+        },
+        "quadratic": {
+          "in_panel": false,
+          "k": 5,
+          "default": {
+            "circ_verdict": "pass",
+            "detail": -7.5882,
+            "detects": false,
+            "inconclusive": false
+          },
+          "composite": {
+            "circ_verdict": "fail",
+            "detail": [
+              "nonlinear",
+              6.3704
+            ],
+            "detects": false,
+            "inconclusive": false
+          },
+          "status": "ok"
+        },
+        "interaction": {
+          "in_panel": false,
+          "k": 5,
+          "default": {
+            "circ_verdict": "pass",
+            "detail": -8.2059,
+            "detects": false,
+            "inconclusive": false
+          },
+          "composite": {
+            "circ_verdict": "fail",
+            "detail": [
+              "nonlinear",
+              6.8889
+            ],
+            "detects": false,
+            "inconclusive": false
+          },
+          "status": "ok"
+        },
+        "rank": {
+          "in_panel": false,
+          "k": 5,
+          "default": {
+            "circ_verdict": "fail",
+            "detail": 1.0735,
+            "detects": true,
+            "inconclusive": false
+          },
+          "composite": {
+            "circ_verdict": "fail",
+            "detail": [
+              "distributed",
+              0.9799
+            ],
+            "detects": false,
+            "inconclusive": false
+          },
+          "status": "ok"
+        }
+      },
+      "seconds": 146.9
+    },
+    {
+      "data_id": 742,
+      "name": "oml_742",
+      "n": 500,
+      "p": 100,
+      "n_classes": 2,
+      "status": "ok",
+      "published": {
+        "default": {
+          "verdict": "inconclusive",
+          "detail": null
+        },
+        "composite": {
+          "verdict": "fail",
+          "detail": [
+            "nonlinear",
+            3.0714
+          ]
+        }
+      },
+      "families": {
+        "equal": {
+          "in_panel": true,
+          "k": 5,
+          "default": {
+            "circ_verdict": "inconclusive",
+            "detail": null,
+            "detects": false,
+            "inconclusive": true
+          },
+          "composite": {
+            "circ_verdict": "fail",
+            "detail": [
+              "distributed",
+              1.0465
+            ],
+            "detects": false,
+            "inconclusive": false
+          },
+          "status": "ok"
+        },
+        "weighted": {
+          "in_panel": true,
+          "k": 5,
+          "default": {
+            "circ_verdict": "inconclusive",
+            "detail": null,
+            "detects": false,
+            "inconclusive": true
+          },
+          "composite": {
+            "circ_verdict": "warn",
+            "detail": [
+              "distributed",
+              0.6744
+            ],
+            "detects": false,
+            "inconclusive": false
+          },
+          "status": "ok"
+        },
+        "narrow": {
+          "in_panel": false,
+          "k": 2,
+          "default": {
+            "circ_verdict": "inconclusive",
+            "detail": null,
+            "detects": false,
+            "inconclusive": true
+          },
+          "composite": {
+            "circ_verdict": "fail",
+            "detail": [
+              "nonlinear",
+              0.9048
+            ],
+            "detects": false,
+            "inconclusive": false
+          },
+          "status": "ok"
+        },
+        "quadratic": {
+          "in_panel": false,
+          "k": 5,
+          "default": {
+            "circ_verdict": "inconclusive",
+            "detail": null,
+            "detects": false,
+            "inconclusive": true
+          },
+          "composite": {
+            "circ_verdict": "fail",
+            "detail": [
+              "nonlinear",
+              3.4286
+            ],
+            "detects": false,
+            "inconclusive": false
+          },
+          "status": "ok"
+        },
+        "interaction": {
+          "in_panel": false,
+          "k": 5,
+          "default": {
+            "circ_verdict": "inconclusive",
+            "detail": null,
+            "detects": false,
+            "inconclusive": true
+          },
+          "composite": {
+            "circ_verdict": "fail",
+            "detail": [
+              "nonlinear",
+              1.9524
+            ],
+            "detects": false,
+            "inconclusive": false
+          },
+          "status": "ok"
+        },
+        "rank": {
+          "in_panel": false,
+          "k": 5,
+          "default": {
+            "circ_verdict": "inconclusive",
+            "detail": null,
+            "detects": false,
+            "inconclusive": true
+          },
+          "composite": {
+            "circ_verdict": "pass",
+            "detail": [
+              "narrow",
+              0.4884
+            ],
+            "detects": false,
+            "inconclusive": false
+          },
+          "status": "ok"
+        }
+      },
+      "seconds": 189.1
+    },
+    {
+      "data_id": 751,
+      "name": "oml_751",
+      "n": 1000,
+      "p": 10,
+      "n_classes": 2,
+      "status": "ok",
+      "published": {
+        "default": {
+          "verdict": "pass",
+          "detail": -2.5495
+        },
+        "composite": {
+          "verdict": "fail",
+          "detail": [
+            "nonlinear",
+            2.1284
+          ]
+        }
+      },
+      "families": {
+        "equal": {
+          "in_panel": true,
+          "k": 5,
+          "default": {
+            "circ_verdict": "fail",
+            "detail": 1.033,
+            "detects": true,
+            "inconclusive": false
+          },
+          "composite": {
+            "circ_verdict": "fail",
+            "detail": [
+              "distributed",
+              0.9958
+            ],
+            "detects": false,
+            "inconclusive": false
+          },
+          "status": "ok"
+        },
+        "weighted": {
+          "in_panel": true,
+          "k": 5,
+          "default": {
+            "circ_verdict": "fail",
+            "detail": 1.0989,
+            "detects": true,
+            "inconclusive": false
+          },
+          "composite": {
+            "circ_verdict": "fail",
+            "detail": [
+              "distributed",
+              0.954
+            ],
+            "detects": false,
+            "inconclusive": false
+          },
+          "status": "ok"
+        },
+        "narrow": {
+          "in_panel": false,
+          "k": 2,
+          "default": {
+            "circ_verdict": "pass",
+            "detail": 0.2637,
+            "detects": false,
+            "inconclusive": false
+          },
+          "composite": {
+            "circ_verdict": "warn",
+            "detail": [
+              "narrow",
+              0.7107
+            ],
+            "detects": false,
+            "inconclusive": false
+          },
+          "status": "ok"
+        },
+        "quadratic": {
+          "in_panel": false,
+          "k": 5,
+          "default": {
+            "circ_verdict": "pass",
+            "detail": -3.7582,
+            "detects": false,
+            "inconclusive": false
+          },
+          "composite": {
+            "circ_verdict": "fail",
+            "detail": [
+              "nonlinear",
+              3.1376
+            ],
+            "detects": false,
+            "inconclusive": false
+          },
+          "status": "ok"
+        },
+        "interaction": {
+          "in_panel": false,
+          "k": 5,
+          "default": {
+            "circ_verdict": "pass",
+            "detail": -5.4725,
+            "detects": false,
+            "inconclusive": false
+          },
+          "composite": {
+            "circ_verdict": "fail",
+            "detail": [
+              "nonlinear",
+              4.5688
+            ],
+            "detects": false,
+            "inconclusive": false
+          },
+          "status": "ok"
+        },
+        "rank": {
+          "in_panel": false,
+          "k": 5,
+          "default": {
+            "circ_verdict": "fail",
+            "detail": 0.7912,
+            "detects": true,
+            "inconclusive": false
+          },
+          "composite": {
+            "circ_verdict": "fail",
+            "detail": [
+              "narrow",
+              0.7536
+            ],
+            "detects": false,
+            "inconclusive": false
+          },
+          "status": "ok"
+        }
+      },
+      "seconds": 163.2
+    },
+    {
+      "data_id": 770,
+      "name": "oml_770",
+      "n": 625,
+      "p": 6,
+      "n_classes": 2,
+      "status": "ok",
+      "published": {
+        "default": {
+          "verdict": "pass",
+          "detail": -4.8542
+        },
+        "composite": {
+          "verdict": "fail",
+          "detail": [
+            "nonlinear",
+            4.1607
+          ]
+        }
+      },
+      "families": {
+        "equal": {
+          "in_panel": true,
+          "k": 5,
+          "default": {
+            "circ_verdict": "fail",
+            "detail": 1.0417,
+            "detects": true,
+            "inconclusive": false
+          },
+          "composite": {
+            "circ_verdict": "fail",
+            "detail": [
+              "distributed",
+              1.009
+            ],
+            "detects": false,
+            "inconclusive": false
+          },
+          "status": "ok"
+        },
+        "weighted": {
+          "in_panel": true,
+          "k": 5,
+          "default": {
+            "circ_verdict": "fail",
+            "detail": 0.875,
+            "detects": true,
+            "inconclusive": false
+          },
+          "composite": {
+            "circ_verdict": "fail",
+            "detail": [
+              "distributed",
+              1.045
+            ],
+            "detects": false,
+            "inconclusive": false
+          },
+          "status": "ok"
+        },
+        "narrow": {
+          "in_panel": false,
+          "k": 2,
+          "default": {
+            "circ_verdict": "pass",
+            "detail": 0.1875,
+            "detects": false,
+            "inconclusive": false
+          },
+          "composite": {
+            "circ_verdict": "fail",
+            "detail": [
+              "narrow",
+              0.7506
+            ],
+            "detects": false,
+            "inconclusive": false
+          },
+          "status": "ok"
+        },
+        "quadratic": {
+          "in_panel": false,
+          "k": 5,
+          "default": {
+            "circ_verdict": "pass",
+            "detail": -3.4375,
+            "detects": false,
+            "inconclusive": false
+          },
+          "composite": {
+            "circ_verdict": "fail",
+            "detail": [
+              "nonlinear",
+              2.9464
+            ],
+            "detects": false,
+            "inconclusive": false
+          },
+          "status": "ok"
+        },
+        "interaction": {
+          "in_panel": false,
+          "k": 5,
+          "default": {
+            "circ_verdict": "pass",
+            "detail": -5.4167,
+            "detects": false,
+            "inconclusive": false
+          },
+          "composite": {
+            "circ_verdict": "fail",
+            "detail": [
+              "nonlinear",
+              4.6429
+            ],
+            "detects": false,
+            "inconclusive": false
+          },
+          "status": "ok"
+        },
+        "rank": {
+          "in_panel": false,
+          "k": 5,
+          "default": {
+            "circ_verdict": "pass",
+            "detail": -0.5,
+            "detects": false,
+            "inconclusive": false
+          },
+          "composite": {
+            "circ_verdict": "warn",
+            "detail": [
+              "narrow",
+              0.6176
+            ],
+            "detects": false,
+            "inconclusive": false
+          },
+          "status": "ok"
+        }
+      },
+      "seconds": 130.8
+    },
+    {
+      "data_id": 792,
+      "name": "oml_792",
+      "n": 500,
+      "p": 5,
+      "n_classes": 2,
+      "status": "ok",
+      "published": {
+        "default": {
+          "verdict": "pass",
+          "detail": -4.1923
+        },
+        "composite": {
+          "verdict": "fail",
+          "detail": [
+            "nonlinear",
+            2.7949
+          ]
+        }
+      },
+      "families": {
+        "equal": {
+          "in_panel": true,
+          "k": 5,
+          "default": {
+            "circ_verdict": "fail",
+            "detail": 1.5,
+            "detects": true,
+            "inconclusive": false
+          },
+          "composite": {
+            "circ_verdict": "fail",
+            "detail": [
+              "distributed",
+              1.0
+            ],
+            "detects": false,
+            "inconclusive": false
+          },
+          "status": "ok"
+        },
+        "weighted": {
+          "in_panel": true,
+          "k": 5,
+          "default": {
+            "circ_verdict": "fail",
+            "detail": 1.2692,
+            "detects": true,
+            "inconclusive": false
+          },
+          "composite": {
+            "circ_verdict": "fail",
+            "detail": [
+              "distributed",
+              0.8974
+            ],
+            "detects": false,
+            "inconclusive": false
+          },
+          "status": "ok"
+        },
+        "narrow": {
+          "in_panel": false,
+          "k": 2,
+          "default": {
+            "circ_verdict": "warn",
+            "detail": 0.5769,
+            "detects": false,
+            "inconclusive": false
+          },
+          "composite": {
+            "circ_verdict": "fail",
+            "detail": [
+              "narrow",
+              0.7911
+            ],
+            "detects": false,
+            "inconclusive": false
+          },
+          "status": "ok"
+        },
+        "quadratic": {
+          "in_panel": false,
+          "k": 5,
+          "default": {
+            "circ_verdict": "pass",
+            "detail": -9.6538,
+            "detects": false,
+            "inconclusive": false
+          },
+          "composite": {
+            "circ_verdict": "fail",
+            "detail": [
+              "nonlinear",
+              6.4359
+            ],
+            "detects": false,
+            "inconclusive": false
+          },
+          "status": "ok"
+        },
+        "interaction": {
+          "in_panel": false,
+          "k": 5,
+          "default": {
+            "circ_verdict": "pass",
+            "detail": -6.8077,
+            "detects": false,
+            "inconclusive": false
+          },
+          "composite": {
+            "circ_verdict": "fail",
+            "detail": [
+              "nonlinear",
+              4.5385
+            ],
+            "detects": false,
+            "inconclusive": false
+          },
+          "status": "ok"
+        },
+        "rank": {
+          "in_panel": false,
+          "k": 5,
+          "default": {
+            "circ_verdict": "fail",
+            "detail": 0.9231,
+            "detects": true,
+            "inconclusive": false
+          },
+          "composite": {
+            "circ_verdict": "fail",
+            "detail": [
+              "narrow",
+              0.8556
+            ],
+            "detects": false,
+            "inconclusive": false
+          },
+          "status": "ok"
+        }
+      },
+      "seconds": 127.6
+    },
+    {
+      "data_id": 779,
+      "name": "oml_779",
+      "n": 500,
+      "p": 25,
+      "n_classes": 2,
+      "status": "ok",
+      "published": {
+        "default": {
+          "verdict": "pass",
+          "detail": -1.2809
+        },
+        "composite": {
+          "verdict": "fail",
+          "detail": [
+            "nonlinear",
+            1.0088
+          ]
+        }
+      },
+      "families": {
+        "equal": {
+          "in_panel": true,
+          "k": 5,
+          "default": {
+            "circ_verdict": "fail",
+            "detail": 0.8202,
+            "detects": true,
+            "inconclusive": false
+          },
+          "composite": {
+            "circ_verdict": "fail",
+            "detail": [
+              "distributed",
+              0.7751
+            ],
+            "detects": false,
+            "inconclusive": false
+          },
+          "status": "ok"
+        },
+        "weighted": {
+          "in_panel": true,
+          "k": 5,
+          "default": {
+            "circ_verdict": "fail",
+            "detail": 0.8539,
+            "detects": true,
+            "inconclusive": false
+          },
+          "composite": {
+            "circ_verdict": "fail",
+            "detail": [
+              "distributed",
+              0.7943
+            ],
+            "detects": false,
+            "inconclusive": false
+          },
+          "status": "ok"
+        },
+        "narrow": {
+          "in_panel": false,
+          "k": 2,
+          "default": {
+            "circ_verdict": "pass",
+            "detail": 0.0787,
+            "detects": false,
+            "inconclusive": false
+          },
+          "composite": {
+            "circ_verdict": "warn",
+            "detail": [
+              "narrow",
+              0.6899
+            ],
+            "detects": false,
+            "inconclusive": false
+          },
+          "status": "ok"
+        },
+        "quadratic": {
+          "in_panel": false,
+          "k": 5,
+          "default": {
+            "circ_verdict": "pass",
+            "detail": -1.9438,
+            "detects": false,
+            "inconclusive": false
+          },
+          "composite": {
+            "circ_verdict": "fail",
+            "detail": [
+              "nonlinear",
+              1.531
+            ],
+            "detects": false,
+            "inconclusive": false
+          },
+          "status": "ok"
+        },
+        "interaction": {
+          "in_panel": false,
+          "k": 5,
+          "default": {
+            "circ_verdict": "pass",
+            "detail": -1.7753,
+            "detects": false,
+            "inconclusive": false
+          },
+          "composite": {
+            "circ_verdict": "fail",
+            "detail": [
+              "nonlinear",
+              1.3982
+            ],
+            "detects": false,
+            "inconclusive": false
+          },
+          "status": "ok"
+        },
+        "rank": {
+          "in_panel": false,
+          "k": 5,
+          "default": {
+            "circ_verdict": "fail",
+            "detail": 0.8764,
+            "detects": true,
+            "inconclusive": false
+          },
+          "composite": {
+            "circ_verdict": "warn",
+            "detail": [
+              "distributed",
+              0.7464
+            ],
+            "detects": false,
+            "inconclusive": false
+          },
+          "status": "ok"
+        }
+      },
+      "seconds": 150.6
+    },
+    {
+      "data_id": 766,
+      "name": "oml_766",
+      "n": 500,
+      "p": 50,
+      "n_classes": 2,
+      "status": "ok",
+      "published": {
+        "default": {
+          "verdict": "pass",
+          "detail": -2.2542
+        },
+        "composite": {
+          "verdict": "fail",
+          "detail": [
+            "nonlinear",
+            1.5465
+          ]
+        }
+      },
+      "families": {
+        "equal": {
+          "in_panel": true,
+          "k": 5,
+          "default": {
+            "circ_verdict": "fail",
+            "detail": 1.2373,
+            "detects": true,
+            "inconclusive": false
+          },
+          "composite": {
+            "circ_verdict": "fail",
+            "detail": [
+              "distributed",
+              1.2468
+            ],
+            "detects": false,
+            "inconclusive": false
+          },
+          "status": "ok"
+        },
+        "weighted": {
+          "in_panel": true,
+          "k": 5,
+          "default": {
+            "circ_verdict": "fail",
+            "detail": 0.8814,
+            "detects": true,
+            "inconclusive": false
+          },
+          "composite": {
+            "circ_verdict": "fail",
+            "detail": [
+              "distributed",
+              1.026
+            ],
+            "detects": false,
+            "inconclusive": false
+          },
+          "status": "ok"
+        },
+        "narrow": {
+          "in_panel": false,
+          "k": 2,
+          "default": {
+            "circ_verdict": "pass",
+            "detail": -0.3898,
+            "detects": false,
+            "inconclusive": false
+          },
+          "composite": {
+            "circ_verdict": "warn",
+            "detail": [
+              "narrow",
+              0.7067
+            ],
+            "detects": false,
+            "inconclusive": false
+          },
+          "status": "ok"
+        },
+        "quadratic": {
+          "in_panel": false,
+          "k": 5,
+          "default": {
+            "circ_verdict": "pass",
+            "detail": -2.4915,
+            "detects": false,
+            "inconclusive": false
+          },
+          "composite": {
+            "circ_verdict": "fail",
+            "detail": [
+              "nonlinear",
+              1.7093
+            ],
+            "detects": false,
+            "inconclusive": false
+          },
+          "status": "ok"
+        },
+        "interaction": {
+          "in_panel": false,
+          "k": 5,
+          "default": {
+            "circ_verdict": "pass",
+            "detail": -2.0339,
+            "detects": false,
+            "inconclusive": false
+          },
+          "composite": {
+            "circ_verdict": "fail",
+            "detail": [
+              "nonlinear",
+              1.3953
+            ],
+            "detects": false,
+            "inconclusive": false
+          },
+          "status": "ok"
+        },
+        "rank": {
+          "in_panel": false,
+          "k": 5,
+          "default": {
+            "circ_verdict": "fail",
+            "detail": 1.3051,
+            "detects": true,
+            "inconclusive": false
+          },
+          "composite": {
+            "circ_verdict": "fail",
+            "detail": [
+              "distributed",
+              1.1169
+            ],
+            "detects": false,
+            "inconclusive": false
+          },
+          "status": "ok"
+        }
+      },
+      "seconds": 171.5
+    },
+    {
+      "data_id": 761,
+      "name": "oml_761",
+      "n": 8192,
+      "p": 21,
+      "n_classes": 2,
+      "status": "ok",
+      "published": {
+        "default": {
+          "verdict": "inconclusive",
+          "detail": null
+        },
+        "composite": {
+          "verdict": "fail",
+          "detail": [
+            "narrow",
+            0.7732
+          ]
+        }
+      },
+      "families": {
+        "equal": {
+          "in_panel": true,
+          "k": 5,
+          "default": {
+            "circ_verdict": "inconclusive",
+            "detail": null,
+            "detects": false,
+            "inconclusive": true
+          },
+          "composite": {
+            "circ_verdict": "fail",
+            "detail": [
+              "distributed",
+              0.8366
+            ],
+            "detects": false,
+            "inconclusive": false
+          },
+          "status": "ok"
+        },
+        "weighted": {
+          "in_panel": true,
+          "k": 5,
+          "default": {
+            "circ_verdict": "inconclusive",
+            "detail": null,
+            "detects": false,
+            "inconclusive": true
+          },
+          "composite": {
+            "circ_verdict": "fail",
+            "detail": [
+              "narrow",
+              0.7963
+            ],
+            "detects": false,
+            "inconclusive": false
+          },
+          "status": "ok"
+        },
+        "narrow": {
+          "in_panel": false,
+          "k": 2,
+          "default": {
+            "circ_verdict": "inconclusive",
+            "detail": null,
+            "detects": false,
+            "inconclusive": true
+          },
+          "composite": {
+            "circ_verdict": "fail",
+            "detail": [
+              "nonlinear",
+              2.55
+            ],
+            "detects": false,
+            "inconclusive": false
+          },
+          "status": "ok"
+        },
+        "quadratic": {
+          "in_panel": false,
+          "k": 5,
+          "default": {
+            "circ_verdict": "inconclusive",
+            "detail": null,
+            "detects": false,
+            "inconclusive": true
+          },
+          "composite": {
+            "circ_verdict": "fail",
+            "detail": [
+              "nonlinear",
+              20.4
+            ],
+            "detects": false,
+            "inconclusive": false
+          },
+          "status": "ok"
+        },
+        "interaction": {
+          "in_panel": false,
+          "k": 5,
+          "default": {
+            "circ_verdict": "inconclusive",
+            "detail": null,
+            "detects": false,
+            "inconclusive": true
+          },
+          "composite": {
+            "circ_verdict": "fail",
+            "detail": [
+              "nonlinear",
+              42.5
+            ],
+            "detects": false,
+            "inconclusive": false
+          },
+          "status": "ok"
+        },
+        "rank": {
+          "in_panel": false,
+          "k": 5,
+          "default": {
+            "circ_verdict": "inconclusive",
+            "detail": null,
+            "detects": false,
+            "inconclusive": true
+          },
+          "composite": {
+            "circ_verdict": "fail",
+            "detail": [
+              "nonlinear",
+              17.4
+            ],
+            "detects": false,
+            "inconclusive": false
+          },
+          "status": "ok"
+        }
+      },
+      "seconds": 241.9
+    },
+    {
+      "data_id": 799,
+      "name": "oml_799",
+      "n": 1000,
+      "p": 5,
+      "n_classes": 2,
+      "status": "ok",
+      "published": {
+        "default": {
+          "verdict": "pass",
+          "detail": -0.3226
+        },
+        "composite": {
+          "verdict": "pass",
+          "detail": [
+            "narrow",
+            0.4719
+          ]
+        }
+      },
+      "families": {
+        "equal": {
+          "in_panel": true,
+          "k": 5,
+          "default": {
+            "circ_verdict": "fail",
+            "detail": 1.2016,
+            "detects": true,
+            "inconclusive": false
+          },
+          "composite": {
+            "circ_verdict": "fail",
+            "detail": [
+              "distributed",
+              1.0896
+            ],
+            "detects": true,
+            "inconclusive": false
+          },
+          "status": "ok"
+        },
+        "weighted": {
+          "in_panel": true,
+          "k": 5,
+          "default": {
+            "circ_verdict": "fail",
+            "detail": 0.9194,
+            "detects": true,
+            "inconclusive": false
+          },
+          "composite": {
+            "circ_verdict": "fail",
+            "detail": [
+              "distributed",
+              0.8172
+            ],
+            "detects": true,
+            "inconclusive": false
+          },
+          "status": "ok"
+        },
+        "narrow": {
+          "in_panel": false,
+          "k": 2,
+          "default": {
+            "circ_verdict": "pass",
+            "detail": 0.1452,
+            "detects": false,
+            "inconclusive": false
+          },
+          "composite": {
+            "circ_verdict": "warn",
+            "detail": [
+              "narrow",
+              0.6908
+            ],
+            "detects": false,
+            "inconclusive": false
+          },
+          "status": "ok"
+        },
+        "quadratic": {
+          "in_panel": false,
+          "k": 5,
+          "default": {
+            "circ_verdict": "pass",
+            "detail": -3.6855,
+            "detects": false,
+            "inconclusive": false
+          },
+          "composite": {
+            "circ_verdict": "fail",
+            "detail": [
+              "nonlinear",
+              3.0066
+            ],
+            "detects": true,
+            "inconclusive": false
+          },
+          "status": "ok"
+        },
+        "interaction": {
+          "in_panel": false,
+          "k": 5,
+          "default": {
+            "circ_verdict": "pass",
+            "detail": -4.1694,
+            "detects": false,
+            "inconclusive": false
+          },
+          "composite": {
+            "circ_verdict": "fail",
+            "detail": [
+              "nonlinear",
+              3.4013
+            ],
+            "detects": true,
+            "inconclusive": false
+          },
+          "status": "ok"
+        },
+        "rank": {
+          "in_panel": false,
+          "k": 5,
+          "default": {
+            "circ_verdict": "fail",
+            "detail": 1.0242,
+            "detects": true,
+            "inconclusive": false
+          },
+          "composite": {
+            "circ_verdict": "fail",
+            "detail": [
+              "distributed",
+              0.9964
+            ],
+            "detects": true,
+            "inconclusive": false
+          },
+          "status": "ok"
+        }
+      },
+      "seconds": 181.2
+    },
+    {
+      "data_id": 752,
+      "name": "oml_752",
+      "n": 8192,
+      "p": 32,
+      "n_classes": 2,
+      "status": "ok",
+      "published": {
+        "default": {
+          "verdict": "pass",
+          "detail": -2.3976
+        },
+        "composite": {
+          "verdict": "fail",
+          "detail": [
+            "nonlinear",
+            1.8313
+          ]
+        }
+      },
+      "families": {
+        "equal": {
+          "in_panel": true,
+          "k": 5,
+          "default": {
+            "circ_verdict": "fail",
+            "detail": 1.2249,
+            "detects": true,
+            "inconclusive": false
+          },
+          "composite": {
+            "circ_verdict": "fail",
+            "detail": [
+              "distributed",
+              1.0159
+            ],
+            "detects": false,
+            "inconclusive": false
+          },
+          "status": "ok"
+        },
+        "weighted": {
+          "in_panel": true,
+          "k": 5,
+          "default": {
+            "circ_verdict": "fail",
+            "detail": 1.0763,
+            "detects": true,
+            "inconclusive": false
+          },
+          "composite": {
+            "circ_verdict": "fail",
+            "detail": [
+              "distributed",
+              0.9841
+            ],
+            "detects": false,
+            "inconclusive": false
+          },
+          "status": "ok"
+        },
+        "narrow": {
+          "in_panel": false,
+          "k": 2,
+          "default": {
+            "circ_verdict": "pass",
+            "detail": 0.0161,
+            "detects": false,
+            "inconclusive": false
+          },
+          "composite": {
+            "circ_verdict": "warn",
+            "detail": [
+              "narrow",
+              0.6949
+            ],
+            "detects": false,
+            "inconclusive": false
+          },
+          "status": "ok"
+        },
+        "quadratic": {
+          "in_panel": false,
+          "k": 5,
+          "default": {
+            "circ_verdict": "pass",
+            "detail": -4.6386,
+            "detects": false,
+            "inconclusive": false
+          },
+          "composite": {
+            "circ_verdict": "fail",
+            "detail": [
+              "nonlinear",
+              3.5429
+            ],
+            "detects": false,
+            "inconclusive": false
+          },
+          "status": "ok"
+        },
+        "interaction": {
+          "in_panel": false,
+          "k": 5,
+          "default": {
+            "circ_verdict": "pass",
+            "detail": -5.0683,
+            "detects": false,
+            "inconclusive": false
+          },
+          "composite": {
+            "circ_verdict": "fail",
+            "detail": [
+              "nonlinear",
+              3.8712
+            ],
+            "detects": false,
+            "inconclusive": false
+          },
+          "status": "ok"
+        },
+        "rank": {
+          "in_panel": false,
+          "k": 5,
+          "default": {
+            "circ_verdict": "fail",
+            "detail": 1.1888,
+            "detects": true,
+            "inconclusive": false
+          },
+          "composite": {
+            "circ_verdict": "fail",
+            "detail": [
+              "distributed",
+              0.9986
+            ],
+            "detects": false,
+            "inconclusive": false
+          },
+          "status": "ok"
+        }
+      },
+      "seconds": 318.1
+    },
+    {
+      "data_id": 802,
+      "name": "oml_802",
+      "n": 1116,
+      "p": 12,
+      "n_classes": 2,
+      "status": "ok",
+      "published": {
+        "default": {
+          "verdict": "pass",
+          "detail": -2.0776
+        },
+        "composite": {
+          "verdict": "fail",
+          "detail": [
+            "nonlinear",
+            1.8605
+          ]
+        }
+      },
+      "families": {
+        "equal": {
+          "in_panel": true,
+          "k": 5,
+          "default": {
+            "circ_verdict": "fail",
+            "detail": 0.8314,
+            "detects": true,
+            "inconclusive": false
+          },
+          "composite": {
+            "circ_verdict": "fail",
+            "detail": [
+              "distributed",
+              0.7761
+            ],
+            "detects": false,
+            "inconclusive": false
+          },
+          "status": "ok"
+        },
+        "weighted": {
+          "in_panel": true,
+          "k": 5,
+          "default": {
+            "circ_verdict": "warn",
+            "detail": 0.6492,
+            "detects": false,
+            "inconclusive": false
+          },
+          "composite": {
+            "circ_verdict": "fail",
+            "detail": [
+              "narrow",
+              0.7731
+            ],
+            "detects": false,
+            "inconclusive": false
+          },
+          "status": "ok"
+        },
+        "narrow": {
+          "in_panel": false,
+          "k": 2,
+          "default": {
+            "circ_verdict": "pass",
+            "detail": 0.2857,
+            "detects": false,
+            "inconclusive": false
+          },
+          "composite": {
+            "circ_verdict": "fail",
+            "detail": [
+              "narrow",
+              0.7732
+            ],
+            "detects": false,
+            "inconclusive": false
+          },
+          "status": "ok"
+        },
+        "quadratic": {
+          "in_panel": false,
+          "k": 5,
+          "default": {
+            "circ_verdict": "pass",
+            "detail": -4.2857,
+            "detects": false,
+            "inconclusive": false
+          },
+          "composite": {
+            "circ_verdict": "fail",
+            "detail": [
+              "nonlinear",
+              3.8379
+            ],
+            "detects": false,
+            "inconclusive": false
+          },
+          "status": "ok"
+        },
+        "interaction": {
+          "in_panel": false,
+          "k": 5,
+          "default": {
+            "circ_verdict": "pass",
+            "detail": -5.2985,
+            "detects": false,
+            "inconclusive": false
+          },
+          "composite": {
+            "circ_verdict": "fail",
+            "detail": [
+              "nonlinear",
+              4.7447
+            ],
+            "detects": false,
+            "inconclusive": false
+          },
+          "status": "ok"
+        },
+        "rank": {
+          "in_panel": false,
+          "k": 5,
+          "default": {
+            "circ_verdict": "pass",
+            "detail": 0.2074,
+            "detects": false,
+            "inconclusive": false
+          },
+          "composite": {
+            "circ_verdict": "fail",
+            "detail": [
+              "narrow",
+              0.7837
+            ],
+            "detects": false,
+            "inconclusive": false
+          },
+          "status": "ok"
+        }
+      },
+      "seconds": 191.0
+    },
+    {
+      "data_id": 797,
+      "name": "oml_797",
+      "n": 1000,
+      "p": 50,
+      "n_classes": 2,
+      "status": "ok",
+      "published": {
+        "default": {
+          "verdict": "pass",
+          "detail": -1.7361
+        },
+        "composite": {
+          "verdict": "fail",
+          "detail": [
+            "nonlinear",
+            1.2755
+          ]
+        }
+      },
+      "families": {
+        "equal": {
+          "in_panel": true,
+          "k": 5,
+          "default": {
+            "circ_verdict": "fail",
+            "detail": 0.9444,
+            "detects": true,
+            "inconclusive": false
+          },
+          "composite": {
+            "circ_verdict": "fail",
+            "detail": [
+              "distributed",
+              0.8659
+            ],
+            "detects": false,
+            "inconclusive": false
+          },
+          "status": "ok"
+        },
+        "weighted": {
+          "in_panel": true,
+          "k": 5,
+          "default": {
+            "circ_verdict": "fail",
+            "detail": 0.8819,
+            "detects": true,
+            "inconclusive": false
+          },
+          "composite": {
+            "circ_verdict": "fail",
+            "detail": [
+              "distributed",
+              0.8212
+            ],
+            "detects": false,
+            "inconclusive": false
+          },
+          "status": "ok"
+        },
+        "narrow": {
+          "in_panel": false,
+          "k": 2,
+          "default": {
+            "circ_verdict": "pass",
+            "detail": -0.0347,
+            "detects": false,
+            "inconclusive": false
+          },
+          "composite": {
+            "circ_verdict": "warn",
+            "detail": [
+              "narrow",
+              0.7112
+            ],
+            "detects": false,
+            "inconclusive": false
+          },
+          "status": "ok"
+        },
+        "quadratic": {
+          "in_panel": false,
+          "k": 5,
+          "default": {
+            "circ_verdict": "pass",
+            "detail": -2.3472,
+            "detects": false,
+            "inconclusive": false
+          },
+          "composite": {
+            "circ_verdict": "fail",
+            "detail": [
+              "nonlinear",
+              1.7245
+            ],
+            "detects": false,
+            "inconclusive": false
+          },
+          "status": "ok"
+        },
+        "interaction": {
+          "in_panel": false,
+          "k": 5,
+          "default": {
+            "circ_verdict": "pass",
+            "detail": -2.4306,
+            "detects": false,
+            "inconclusive": false
+          },
+          "composite": {
+            "circ_verdict": "fail",
+            "detail": [
+              "nonlinear",
+              1.7857
+            ],
+            "detects": false,
+            "inconclusive": false
+          },
+          "status": "ok"
+        },
+        "rank": {
+          "in_panel": false,
+          "k": 5,
+          "default": {
+            "circ_verdict": "warn",
+            "detail": 0.5833,
+            "detects": false,
+            "inconclusive": false
+          },
+          "composite": {
+            "circ_verdict": "warn",
+            "detail": [
+              "distributed",
+              0.7151
+            ],
+            "detects": false,
+            "inconclusive": false
+          },
+          "status": "ok"
+        }
+      },
+      "seconds": 270.2
+    },
+    {
+      "data_id": 805,
+      "name": "oml_805",
+      "n": 500,
+      "p": 50,
+      "n_classes": 2,
+      "status": "ok",
+      "published": {
+        "default": {
+          "verdict": "pass",
+          "detail": -2.8409
+        },
+        "composite": {
+          "verdict": "fail",
+          "detail": [
+            "nonlinear",
+            1.5823
+          ]
+        }
+      },
+      "families": {
+        "equal": {
+          "in_panel": true,
+          "k": 5,
+          "default": {
+            "circ_verdict": "fail",
+            "detail": 1.1364,
+            "detects": true,
+            "inconclusive": false
+          },
+          "composite": {
+            "circ_verdict": "fail",
+            "detail": [
+              "distributed",
+              0.8904
+            ],
+            "detects": false,
+            "inconclusive": false
+          },
+          "status": "ok"
+        },
+        "weighted": {
+          "in_panel": true,
+          "k": 5,
+          "default": {
+            "circ_verdict": "fail",
+            "detail": 1.3636,
+            "detects": true,
+            "inconclusive": false
+          },
+          "composite": {
+            "circ_verdict": "fail",
+            "detail": [
+              "distributed",
+              0.8767
+            ],
+            "detects": false,
+            "inconclusive": false
+          },
+          "status": "ok"
+        },
+        "narrow": {
+          "in_panel": false,
+          "k": 2,
+          "default": {
+            "circ_verdict": "pass",
+            "detail": -0.4318,
+            "detects": false,
+            "inconclusive": false
+          },
+          "composite": {
+            "circ_verdict": "warn",
+            "detail": [
+              "narrow",
+              0.7306
+            ],
+            "detects": false,
+            "inconclusive": false
+          },
+          "status": "ok"
+        },
+        "quadratic": {
+          "in_panel": false,
+          "k": 5,
+          "default": {
+            "circ_verdict": "pass",
+            "detail": -2.8864,
+            "detects": false,
+            "inconclusive": false
+          },
+          "composite": {
+            "circ_verdict": "fail",
+            "detail": [
+              "nonlinear",
+              1.6076
+            ],
+            "detects": false,
+            "inconclusive": false
+          },
+          "status": "ok"
+        },
+        "interaction": {
+          "in_panel": false,
+          "k": 5,
+          "default": {
+            "circ_verdict": "pass",
+            "detail": -2.75,
+            "detects": false,
+            "inconclusive": false
+          },
+          "composite": {
+            "circ_verdict": "fail",
+            "detail": [
+              "nonlinear",
+              1.5316
+            ],
+            "detects": false,
+            "inconclusive": false
+          },
+          "status": "ok"
+        },
+        "rank": {
+          "in_panel": false,
+          "k": 5,
+          "default": {
+            "circ_verdict": "fail",
+            "detail": 1.0227,
+            "detects": true,
+            "inconclusive": false
+          },
+          "composite": {
+            "circ_verdict": "fail",
+            "detail": [
+              "distributed",
+              0.7808
+            ],
+            "detects": false,
+            "inconclusive": false
+          },
+          "status": "ok"
+        }
+      },
+      "seconds": 174.9
+    },
+    {
+      "data_id": 803,
+      "name": "oml_803",
+      "n": 7129,
+      "p": 5,
+      "n_classes": 2,
+      "status": "ok",
+      "published": {
+        "default": {
+          "verdict": "pass",
+          "detail": -0.036
+        },
+        "composite": {
+          "verdict": "pass",
+          "detail": [
+            "nonlinear",
+            0.0294
+          ]
+        }
+      },
+      "families": {
+        "equal": {
+          "in_panel": true,
+          "k": 5,
+          "default": {
+            "circ_verdict": "fail",
+            "detail": 1.036,
+            "detects": true,
+            "inconclusive": false
+          },
+          "composite": {
+            "circ_verdict": "fail",
+            "detail": [
+              "distributed",
+              1.0338
+            ],
+            "detects": true,
+            "inconclusive": false
+          },
+          "status": "ok"
+        },
+        "weighted": {
+          "in_panel": true,
+          "k": 5,
+          "default": {
+            "circ_verdict": "warn",
+            "detail": 0.732,
+            "detects": false,
+            "inconclusive": false
+          },
+          "composite": {
+            "circ_verdict": "fail",
+            "detail": [
+              "distributed",
+              0.7838
+            ],
+            "detects": true,
+            "inconclusive": false
+          },
+          "status": "ok"
+        },
+        "narrow": {
+          "in_panel": false,
+          "k": 2,
+          "default": {
+            "circ_verdict": "pass",
+            "detail": 0.088,
+            "detects": false,
+            "inconclusive": false
+          },
+          "composite": {
+            "circ_verdict": "pass",
+            "detail": [
+              "distributed",
+              0.1385
+            ],
+            "detects": false,
+            "inconclusive": false
+          },
+          "status": "ok"
+        },
+        "quadratic": {
+          "in_panel": false,
+          "k": 5,
+          "default": {
+            "circ_verdict": "pass",
+            "detail": -5.152,
+            "detects": false,
+            "inconclusive": false
+          },
+          "composite": {
+            "circ_verdict": "fail",
+            "detail": [
+              "nonlinear",
+              4.2092
+            ],
+            "detects": true,
+            "inconclusive": false
+          },
+          "status": "ok"
+        },
+        "interaction": {
+          "in_panel": false,
+          "k": 5,
+          "default": {
+            "circ_verdict": "pass",
+            "detail": -4.692,
+            "detects": false,
+            "inconclusive": false
+          },
+          "composite": {
+            "circ_verdict": "fail",
+            "detail": [
+              "nonlinear",
+              3.8333
+            ],
+            "detects": true,
+            "inconclusive": false
+          },
+          "status": "ok"
+        },
+        "rank": {
+          "in_panel": false,
+          "k": 5,
+          "default": {
+            "circ_verdict": "pass",
+            "detail": -0.312,
+            "detects": false,
+            "inconclusive": false
+          },
+          "composite": {
+            "circ_verdict": "pass",
+            "detail": [
+              "nonlinear",
+              0.2549
+            ],
+            "detects": false,
+            "inconclusive": false
+          },
+          "status": "ok"
+        }
+      },
+      "seconds": 191.3
+    },
+    {
+      "data_id": 813,
+      "name": "oml_813",
+      "n": 1000,
+      "p": 5,
+      "n_classes": 2,
+      "status": "ok",
+      "published": {
+        "default": {
+          "verdict": "pass",
+          "detail": -6.5385
+        },
+        "composite": {
+          "verdict": "fail",
+          "detail": [
+            "nonlinear",
+            4.8113
+          ]
+        }
+      },
+      "families": {
+        "equal": {
+          "in_panel": true,
+          "k": 5,
+          "default": {
+            "circ_verdict": "fail",
+            "detail": 1.0256,
+            "detects": true,
+            "inconclusive": false
+          },
+          "composite": {
+            "circ_verdict": "fail",
+            "detail": [
+              "distributed",
+              1.0707
+            ],
+            "detects": false,
+            "inconclusive": false
+          },
+          "status": "ok"
+        },
+        "weighted": {
+          "in_panel": true,
+          "k": 5,
+          "default": {
+            "circ_verdict": "fail",
+            "detail": 1.1282,
+            "detects": true,
+            "inconclusive": false
+          },
+          "composite": {
+            "circ_verdict": "fail",
+            "detail": [
+              "distributed",
+              1.1515
+            ],
+            "detects": false,
+            "inconclusive": false
+          },
+          "status": "ok"
+        },
+        "narrow": {
+          "in_panel": false,
+          "k": 2,
+          "default": {
+            "circ_verdict": "warn",
+            "detail": 0.7436,
+            "detects": false,
+            "inconclusive": false
+          },
+          "composite": {
+            "circ_verdict": "fail",
+            "detail": [
+              "distributed",
+              1.1515
+            ],
+            "detects": false,
+            "inconclusive": false
+          },
+          "status": "ok"
+        },
+        "quadratic": {
+          "in_panel": false,
+          "k": 5,
+          "default": {
+            "circ_verdict": "pass",
+            "detail": -10.6154,
+            "detects": false,
+            "inconclusive": false
+          },
+          "composite": {
+            "circ_verdict": "fail",
+            "detail": [
+              "nonlinear",
+              7.8113
+            ],
+            "detects": false,
+            "inconclusive": false
+          },
+          "status": "ok"
+        },
+        "interaction": {
+          "in_panel": false,
+          "k": 5,
+          "default": {
+            "circ_verdict": "pass",
+            "detail": -8.2564,
+            "detects": false,
+            "inconclusive": false
+          },
+          "composite": {
+            "circ_verdict": "fail",
+            "detail": [
+              "nonlinear",
+              6.0755
+            ],
+            "detects": false,
+            "inconclusive": false
+          },
+          "status": "ok"
+        },
+        "rank": {
+          "in_panel": false,
+          "k": 5,
+          "default": {
+            "circ_verdict": "fail",
+            "detail": 1.0513,
+            "detects": true,
+            "inconclusive": false
+          },
+          "composite": {
+            "circ_verdict": "fail",
+            "detail": [
+              "narrow",
+              0.9517
+            ],
+            "detects": false,
+            "inconclusive": false
+          },
+          "status": "ok"
+        }
+      },
+      "seconds": 129.8
+    },
+    {
+      "data_id": 807,
+      "name": "oml_807",
+      "n": 8192,
+      "p": 8,
+      "n_classes": 2,
+      "status": "ok",
+      "published": {
+        "default": {
+          "verdict": "pass",
+          "detail": -0.8327
+        },
+        "composite": {
+          "verdict": "warn",
+          "detail": [
+            "nonlinear",
+            0.6903
+          ]
+        }
+      },
+      "families": {
+        "equal": {
+          "in_panel": true,
+          "k": 5,
+          "default": {
+            "circ_verdict": "fail",
+            "detail": 1.0,
+            "detects": true,
+            "inconclusive": false
+          },
+          "composite": {
+            "circ_verdict": "fail",
+            "detail": [
+              "distributed",
+              0.9175
+            ],
+            "detects": false,
+            "inconclusive": false
+          },
+          "status": "ok"
+        },
+        "weighted": {
+          "in_panel": true,
+          "k": 5,
+          "default": {
+            "circ_verdict": "fail",
+            "detail": 0.9494,
+            "detects": true,
+            "inconclusive": false
+          },
+          "composite": {
+            "circ_verdict": "fail",
+            "detail": [
+              "distributed",
+              0.8482
+            ],
+            "detects": false,
+            "inconclusive": false
+          },
+          "status": "ok"
+        },
+        "narrow": {
+          "in_panel": false,
+          "k": 2,
+          "default": {
+            "circ_verdict": "pass",
+            "detail": 0.1673,
+            "detects": false,
+            "inconclusive": false
+          },
+          "composite": {
+            "circ_verdict": "warn",
+            "detail": [
+              "narrow",
+              0.6818
+            ],
+            "detects": false,
+            "inconclusive": false
+          },
+          "status": "ok"
+        },
+        "quadratic": {
+          "in_panel": false,
+          "k": 5,
+          "default": {
+            "circ_verdict": "pass",
+            "detail": -4.6965,
+            "detects": false,
+            "inconclusive": false
+          },
+          "composite": {
+            "circ_verdict": "fail",
+            "detail": [
+              "nonlinear",
+              3.8935
+            ],
+            "detects": false,
+            "inconclusive": false
+          },
+          "status": "ok"
+        },
+        "interaction": {
+          "in_panel": false,
+          "k": 5,
+          "default": {
+            "circ_verdict": "pass",
+            "detail": -4.9339,
+            "detects": false,
+            "inconclusive": false
+          },
+          "composite": {
+            "circ_verdict": "fail",
+            "detail": [
+              "nonlinear",
+              4.0903
+            ],
+            "detects": false,
+            "inconclusive": false
+          },
+          "status": "ok"
+        },
+        "rank": {
+          "in_panel": false,
+          "k": 5,
+          "default": {
+            "circ_verdict": "fail",
+            "detail": 0.9066,
+            "detects": true,
+            "inconclusive": false
+          },
+          "composite": {
+            "circ_verdict": "fail",
+            "detail": [
+              "distributed",
+              0.934
+            ],
+            "detects": false,
+            "inconclusive": false
+          },
+          "status": "ok"
+        }
+      },
+      "seconds": 162.1
+    },
+    {
+      "data_id": 806,
+      "name": "oml_806",
+      "n": 1000,
+      "p": 50,
+      "n_classes": 2,
+      "status": "ok",
+      "published": {
+        "default": {
+          "verdict": "pass",
+          "detail": -1.9274
+        },
+        "composite": {
+          "verdict": "fail",
+          "detail": [
+            "nonlinear",
+            1.5321
+          ]
+        }
+      },
+      "families": {
+        "equal": {
+          "in_panel": true,
+          "k": 5,
+          "default": {
+            "circ_verdict": "fail",
+            "detail": 1.1532,
+            "detects": true,
+            "inconclusive": false
+          },
+          "composite": {
+            "circ_verdict": "fail",
+            "detail": [
+              "distributed",
+              1.2492
+            ],
+            "detects": false,
+            "inconclusive": false
+          },
+          "status": "ok"
+        },
+        "weighted": {
+          "in_panel": true,
+          "k": 5,
+          "default": {
+            "circ_verdict": "fail",
+            "detail": 0.9758,
+            "detects": true,
+            "inconclusive": false
+          },
+          "composite": {
+            "circ_verdict": "fail",
+            "detail": [
+              "distributed",
+              0.9644
+            ],
+            "detects": false,
+            "inconclusive": false
+          },
+          "status": "ok"
+        },
+        "narrow": {
+          "in_panel": false,
+          "k": 2,
+          "default": {
+            "circ_verdict": "pass",
+            "detail": -0.0968,
+            "detects": false,
+            "inconclusive": false
+          },
+          "composite": {
+            "circ_verdict": "warn",
+            "detail": [
+              "narrow",
+              0.7454
+            ],
+            "detects": false,
+            "inconclusive": false
+          },
+          "status": "ok"
+        },
+        "quadratic": {
+          "in_panel": false,
+          "k": 5,
+          "default": {
+            "circ_verdict": "pass",
+            "detail": -2.4758,
+            "detects": false,
+            "inconclusive": false
+          },
+          "composite": {
+            "circ_verdict": "fail",
+            "detail": [
+              "nonlinear",
+              1.9679
+            ],
+            "detects": false,
+            "inconclusive": false
+          },
+          "status": "ok"
+        },
+        "interaction": {
+          "in_panel": false,
+          "k": 5,
+          "default": {
+            "circ_verdict": "pass",
+            "detail": -2.8065,
+            "detects": false,
+            "inconclusive": false
+          },
+          "composite": {
+            "circ_verdict": "fail",
+            "detail": [
+              "nonlinear",
+              2.2308
+            ],
+            "detects": false,
+            "inconclusive": false
+          },
+          "status": "ok"
+        },
+        "rank": {
+          "in_panel": false,
+          "k": 5,
+          "default": {
+            "circ_verdict": "warn",
+            "detail": 0.6048,
+            "detects": false,
+            "inconclusive": false
+          },
+          "composite": {
+            "circ_verdict": "fail",
+            "detail": [
+              "distributed",
+              0.7702
+            ],
+            "detects": false,
+            "inconclusive": false
+          },
+          "status": "ok"
+        }
+      },
+      "seconds": 223.3
+    }
+  ]
+}

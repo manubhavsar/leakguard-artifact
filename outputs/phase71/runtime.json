@@ -1,0 +1,288 @@
+{
+ "median": 15.7,
+ "p90": 52.6,
+ "max": 256.6,
+ "slowest": "isolet",
+ "rows": [
+  {
+   "dataset": "isolet",
+   "n": 2500,
+   "p": 400,
+   "classes": 26,
+   "cpu_seconds": 256.6
+  },
+  {
+   "dataset": "philippine",
+   "n": 2500,
+   "p": 308,
+   "classes": 2,
+   "cpu_seconds": 129.5
+  },
+  {
+   "dataset": "mfeat-factors",
+   "n": 2000,
+   "p": 216,
+   "classes": 10,
+   "cpu_seconds": 75.2
+  },
+  {
+   "dataset": "gas-drift",
+   "n": 2500,
+   "p": 128,
+   "classes": 6,
+   "cpu_seconds": 69.1
+  },
+  {
+   "dataset": "mfeat-fourier",
+   "n": 2000,
+   "p": 76,
+   "classes": 10,
+   "cpu_seconds": 50.8
+  },
+  {
+   "dataset": "mfeat-karhunen",
+   "n": 2000,
+   "p": 64,
+   "classes": 10,
+   "cpu_seconds": 46.4
+  },
+  {
+   "dataset": "mfeat-zernike",
+   "n": 2000,
+   "p": 47,
+   "classes": 10,
+   "cpu_seconds": 37.1
+  },
+  {
+   "dataset": "ozone",
+   "n": 2500,
+   "p": 72,
+   "classes": 2,
+   "cpu_seconds": 35.3
+  },
+  {
+   "dataset": "waveform",
+   "n": 2500,
+   "p": 40,
+   "classes": 3,
+   "cpu_seconds": 35.3
+  },
+  {
+   "dataset": "synthetic_control",
+   "n": 2000,
+   "p": 30,
+   "classes": 3,
+   "cpu_seconds": 27.1
+  },
+  {
+   "dataset": "sylvine",
+   "n": 2500,
+   "p": 20,
+   "classes": 2,
+   "cpu_seconds": 22.0
+  },
+  {
+   "dataset": "letter",
+   "n": 2500,
+   "p": 16,
+   "classes": 26,
+   "cpu_seconds": 21.7
+  },
+  {
+   "dataset": "digits",
+   "n": 1797,
+   "p": 61,
+   "classes": 10,
+   "cpu_seconds": 20.9
+  },
+  {
+   "dataset": "pendigits",
+   "n": 2500,
+   "p": 16,
+   "classes": 10,
+   "cpu_seconds": 18.9
+  },
+  {
+   "dataset": "churn",
+   "n": 2500,
+   "p": 16,
+   "classes": 2,
+   "cpu_seconds": 18.6
+  },
+  {
+   "dataset": "segment",
+   "n": 2310,
+   "p": 17,
+   "classes": 7,
+   "cpu_seconds": 18.4
+  },
+  {
+   "dataset": "steel-plates",
+   "n": 1941,
+   "p": 33,
+   "classes": 2,
+   "cpu_seconds": 18.4
+  },
+  {
+   "dataset": "page-blocks",
+   "n": 2500,
+   "p": 10,
+   "classes": 5,
+   "cpu_seconds": 17.2
+  },
+  {
+   "dataset": "wine-quality-white",
+   "n": 2500,
+   "p": 11,
+   "classes": 7,
+   "cpu_seconds": 16.9
+  },
+  {
+   "dataset": "california_housing",
+   "n": 3000,
+   "p": 8,
+   "classes": 3,
+   "cpu_seconds": 16.4
+  },
+  {
+   "dataset": "eeg-eye-state",
+   "n": 2500,
+   "p": 14,
+   "classes": 2,
+   "cpu_seconds": 15.0
+  },
+  {
+   "dataset": "libras",
+   "n": 360,
+   "p": 90,
+   "classes": 15,
+   "cpu_seconds": 13.2
+  },
+  {
+   "dataset": "wine-quality-red",
+   "n": 1599,
+   "p": 11,
+   "classes": 6,
+   "cpu_seconds": 13.1
+  },
+  {
+   "dataset": "phoneme",
+   "n": 2500,
+   "p": 5,
+   "classes": 2,
+   "cpu_seconds": 13.0
+  },
+  {
+   "dataset": "qsar-biodeg",
+   "n": 1055,
+   "p": 41,
+   "classes": 2,
+   "cpu_seconds": 12.3
+  },
+  {
+   "dataset": "vowel",
+   "n": 990,
+   "p": 10,
+   "classes": 11,
+   "cpu_seconds": 12.3
+  },
+  {
+   "dataset": "electricity",
+   "n": 2500,
+   "p": 7,
+   "classes": 2,
+   "cpu_seconds": 11.5
+  },
+  {
+   "dataset": "yeast",
+   "n": 1484,
+   "p": 8,
+   "classes": 10,
+   "cpu_seconds": 10.8
+  },
+  {
+   "dataset": "vehicle",
+   "n": 846,
+   "p": 18,
+   "classes": 4,
+   "cpu_seconds": 9.4
+  },
+  {
+   "dataset": "adult",
+   "n": 2500,
+   "p": 6,
+   "classes": 2,
+   "cpu_seconds": 9.1
+  },
+  {
+   "dataset": "wdbc",
+   "n": 569,
+   "p": 30,
+   "classes": 2,
+   "cpu_seconds": 8.3
+  },
+  {
+   "dataset": "breast_cancer",
+   "n": 569,
+   "p": 30,
+   "classes": 2,
+   "cpu_seconds": 7.3
+  },
+  {
+   "dataset": "banknote",
+   "n": 1372,
+   "p": 4,
+   "classes": 2,
+   "cpu_seconds": 7.2
+  },
+  {
+   "dataset": "climate",
+   "n": 540,
+   "p": 20,
+   "classes": 2,
+   "cpu_seconds": 6.3
+  },
+  {
+   "dataset": "credit-g",
+   "n": 1000,
+   "p": 7,
+   "classes": 2,
+   "cpu_seconds": 5.7
+  },
+  {
+   "dataset": "ionosphere",
+   "n": 351,
+   "p": 33,
+   "classes": 2,
+   "cpu_seconds": 5.6
+  },
+  {
+   "dataset": "ilpd",
+   "n": 583,
+   "p": 9,
+   "classes": 2,
+   "cpu_seconds": 5.2
+  },
+  {
+   "dataset": "diabetes",
+   "n": 442,
+   "p": 10,
+   "classes": 3,
+   "cpu_seconds": 4.8
+  },
+  {
+   "dataset": "wine",
+   "n": 178,
+   "p": 13,
+   "classes": 3,
+   "cpu_seconds": 3.6
+  },
+  {
+   "dataset": "iris",
+   "n": 150,
+   "p": 4,
+   "classes": 3,
+   "cpu_seconds": 3.1
+  }
+ ]
+}

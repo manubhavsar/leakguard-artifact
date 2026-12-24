@@ -1,0 +1,6 @@
+talk_id,speaker,engagement_label,raw_composite_score,engagement_score_debiased,views,total_ratings
+daniel_libeskind_s_17_words_of_architectural_inspiration,Daniel Libeskind,Low,-0.6403810531886743,-1.198411794153708,784642,3779
+christophe_adami_finding_life_we_can_t_imagine,Christoph Adami,Low,0.4587935429056925,-0.12279473695551457,598693,1177
+vijay_kumar_the_future_of_flying_robots,Vijay Kumar,Medium,0.6480000000000001,0.03227590641451927,1349253,1250
+ray_anderson_on_the_business_logic_of_sustainability,Ray Anderson,High,0.7192530585962652,0.1675013423857702,881842,1553
+blaise_aguera_y_arcas_demos_photosynth,Blaise Agüera y Arcas,High,0.9401783562304171,0.43283978572248283,4772595,20745

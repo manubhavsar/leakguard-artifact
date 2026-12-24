@@ -1,0 +1,103 @@
+{
+  "generated_at_utc": "2026-08-20T04:09:17.190706+00:00",
+  "n": 1500,
+  "p": 40,
+  "composite_best_in": "5/9",
+  "rows": [
+    {
+      "regime": "narrow(k=1)",
+      "marginal": 0.6412,
+      "spread_max": -0.204,
+      "spread_forest": -0.2033,
+      "composite": 0.1351,
+      "best": "marginal",
+      "seconds": 642.9
+    },
+    {
+      "regime": "equal(k=2)",
+      "marginal": 0.3483,
+      "spread_max": -0.1617,
+      "spread_forest": -0.1277,
+      "composite": -0.2119,
+      "best": "marginal",
+      "seconds": 488.4
+    },
+    {
+      "regime": "equal(k=5)",
+      "marginal": 0.1112,
+      "spread_max": 0.008,
+      "spread_forest": 0.02,
+      "composite": 0.1063,
+      "best": "marginal",
+      "seconds": 439.6
+    },
+    {
+      "regime": "equal(k=10)",
+      "marginal": 0.0153,
+      "spread_max": 0.035,
+      "spread_forest": 0.0387,
+      "composite": 0.2061,
+      "best": "composite",
+      "seconds": 435.4
+    },
+    {
+      "regime": "equal(k=20)",
+      "marginal": -0.0475,
+      "spread_max": 0.099,
+      "spread_forest": 0.1007,
+      "composite": 0.5408,
+      "best": "composite",
+      "seconds": 435.9
+    },
+    {
+      "regime": "weighted(k=10)",
+      "marginal": 0.1469,
+      "spread_max": 0.0353,
+      "spread_forest": 0.0457,
+      "composite": 0.2455,
+      "best": "composite",
+      "seconds": 343.0
+    },
+    {
+      "regime": "noisy(k=8)",
+      "marginal": 0.0266,
+      "spread_max": -0.0653,
+      "spread_forest": -0.0543,
+      "composite": -0.2917,
+      "best": "marginal",
+      "seconds": 445.2
+    },
+    {
+      "regime": "quadratic(k=5)",
+      "marginal": -0.2535,
+      "spread_max": -0.601,
+      "spread_forest": -0.574,
+      "composite": 1.7582,
+      "best": "composite",
+      "seconds": 440.8
+    },
+    {
+      "regime": "interaction(k=4)",
+      "marginal": -0.2571,
+      "spread_max": -0.5893,
+      "spread_forest": -0.5677,
+      "composite": 1.47,
+      "best": "composite",
+      "seconds": 852.3
+    },
+    {
+      "regime": "honest_indep",
+      "control_verdicts": [
+        "pass",
+        "pass"
+      ]
+    },
+    {
+      "regime": "honest_linear",
+      "control_verdicts": [
+        "fail",
+        "fail"
+      ]
+    }
+  ]
+}

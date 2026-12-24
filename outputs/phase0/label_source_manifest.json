@@ -1,0 +1,18 @@
+{
+  "fetched_at_utc": "2026-08-15T10:28:46.594268+00:00",
+  "provenance": "ROC-HCI/tedanalytics (University of Rochester). Rating counts were crawled from ted.com by the dataset authors and used in Tanveer et al., 'Predicting TED Talk Ratings from Language and Prosody' (arXiv:1906.03940) and 'A Causality-Guided Prediction of the TED Talk Ratings...' (arXiv:1905.08392).",
+  "files": [
+    {
+      "url": "https://raw.githubusercontent.com/ROC-HCI/tedanalytics/master/index.csv",
+      "path": "data/raw/ted_ratings_index.csv",
+      "bytes": 504671,
+      "sha256": "891c47b2c107df12d7bf8c249e2f1f2af2bdcad4552cccde5866d3e8c473cebb"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/ROC-HCI/tedanalytics/master/TED%20Talks%20as%20of%2010.18.2017.csv",
+      "path": "data/raw/ted_talk_metadata.csv",
+      "bytes": 1422305,
+      "sha256": "2d95eacdbc12c8de58095fbd141b94b91f5ecfd9e1a31cd8f6ffd30009c3b823"
+    }
+  ]
+}

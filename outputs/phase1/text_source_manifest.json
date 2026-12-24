@@ -1,0 +1,21 @@
+{
+  "fetched_at_utc": "2026-08-15T11:00:17.040076+00:00",
+  "upstream_dataset": "rounakbanik/ted-talks (Kaggle), frozen 2017-09-21",
+  "mirror_used": "github.com/nanli-7/ted-talks",
+  "why_mirror": "Kaggle requires authentication; the mirror is verified against the independent ROC-HCI crawl in scripts/phase1_build_dataset.py",
+  "content_licence_note": "TED talk content is published by TED under CC BY-NC-ND. Metadata and ratings are used here for non-commercial research only.",
+  "files": [
+    {
+      "url": "https://raw.githubusercontent.com/nanli-7/ted-talks/master/ted_main.csv",
+      "path": "data/raw/ted_main.csv",
+      "bytes": 7579795,
+      "sha256": "801c01b1f88181bce3dc1af7d4416df45d45f5729e6384eccb60368c00fabd6e"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/nanli-7/ted-talks/master/transcripts.csv",
+      "path": "data/raw/ted_transcripts.csv",
+      "bytes": 28526129,
+      "sha256": "682b8d7e69cfabcdfabf4b0f9700190aa0f700ba0d05fa1561e6edcc4ac27556"
+    }
+  ]
+}

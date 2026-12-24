@@ -1,0 +1,42 @@
+{
+  "q1_all_published_labels": {
+    "entries": 71,
+    "received_a_verdict": 37,
+    "fail": 0,
+    "warn": 3,
+    "pass": 34,
+    "note": "every entry, including those the screen declined and those whose provenance is undocumented",
+    "fail_rate_wilson_on_entries": [
+      0.0,
+      0.0513
+    ]
+  },
+  "q2_received_a_verdict": {
+    "n": 37,
+    "fail": 0,
+    "wilson_upper": 0.0941,
+    "note": "the denominator that can produce a fail at all"
+  },
+  "q3_documented_clean_and_ruled_on": {
+    "externally_recorded_total": 49,
+    "of_those_received_a_verdict": 24,
+    "fail": 0,
+    "warn": 3,
+    "pass": 21,
+    "wilson_upper": 0.138,
+    "note": "the subset whose independence from the features the documentation evidences AND which the screen ruled on. Documentary provenance is not proof of statistical independence; it is the strongest evidence available without the construction code."
+  },
+  "feature_derived_entries": {
+    "names": [
+      "climate",
+      "electricity",
+      "hill-valley"
+    ],
+    "entries": 3,
+    "received_a_verdict": 2,
+    "fail": 0,
+    "warn": 0,
+    "pass": 2,
+    "note": "a fail here would be a correct detection, not a false positive, which is why they are excluded from q3"
+  }
+}

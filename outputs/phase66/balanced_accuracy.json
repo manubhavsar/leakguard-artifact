@@ -1,0 +1,264 @@
+{
+  "generated_at_utc": "2026-12-20T17:59:52.333854+00:00",
+  "skew_threshold": 0.7,
+  "entries": 7,
+  "verdict_agreement": 12,
+  "verdict_total": 14,
+  "published_fail_under_balanced": 1,
+  "log_loss_agreement": 9,
+  "published_fail_under_log_loss": [],
+  "rows": [
+    {
+      "dataset": "adult",
+      "base_rate": 0.7636,
+      "published": {
+        "accuracy": [
+          "pass",
+          0.16
+        ],
+        "balanced": [
+          "pass",
+          -0.6545
+        ],
+        "agree": true,
+        "log_loss": [
+          "inconclusive",
+          null
+        ],
+        "log_loss_agree": false
+      },
+      "constructed": {
+        "accuracy": [
+          "fail",
+          0.9067
+        ],
+        "balanced": [
+          "fail",
+          0.9061
+        ],
+        "agree": true,
+        "log_loss": [
+          "inconclusive",
+          null
+        ],
+        "log_loss_agree": false
+      }
+    },
+    {
+      "dataset": "churn",
+      "base_rate": 0.8588,
+      "published": {
+        "accuracy": [
+          "pass",
+          -0.3288
+        ],
+        "balanced": [
+          "pass",
+          -1.4711
+        ],
+        "agree": true,
+        "log_loss": [
+          "pass",
+          -0.2769
+        ],
+        "log_loss_agree": true
+      },
+      "constructed": {
+        "accuracy": [
+          "fail",
+          1.2928
+        ],
+        "balanced": [
+          "fail",
+          1.2926
+        ],
+        "agree": true,
+        "log_loss": [
+          "fail",
+          1.2872
+        ],
+        "log_loss_agree": true
+      }
+    },
+    {
+      "dataset": "climate",
+      "base_rate": 0.9148,
+      "published": {
+        "accuracy": [
+          "pass",
+          -0.0753
+        ],
+        "balanced": [
+          "pass",
+          0.1964
+        ],
+        "agree": true,
+        "log_loss": [
+          "pass",
+          -0.0215
+        ],
+        "log_loss_agree": true
+      },
+      "constructed": {
+        "accuracy": [
+          "fail",
+          0.914
+        ],
+        "balanced": [
+          "fail",
+          0.914
+        ],
+        "agree": true,
+        "log_loss": [
+          "fail",
+          1.0412
+        ],
+        "log_loss_agree": true
+      }
+    },
+    {
+      "dataset": "ilpd",
+      "base_rate": 0.7136,
+      "published": {
+        "accuracy": [
+          "warn",
+          0.5926
+        ],
+        "balanced": [
+          "pass",
+          -0.2725
+        ],
+        "agree": false,
+        "log_loss": [
+          "pass",
+          -0.0329
+        ],
+        "log_loss_agree": false
+      },
+      "constructed": {
+        "accuracy": [
+          "fail",
+          1.8429
+        ],
+        "balanced": [
+          "fail",
+          1.838
+        ],
+        "agree": true,
+        "log_loss": [
+          "fail",
+          2.1472
+        ],
+        "log_loss_agree": true
+      }
+    },
+    {
+      "dataset": "ozone",
+      "base_rate": 0.9364,
+      "published": {
+        "accuracy": [
+          "pass",
+          -0.0603
+        ],
+        "balanced": [
+          "fail",
+          0.8175
+        ],
+        "agree": false,
+        "log_loss": [
+          "pass",
+          0.0752
+        ],
+        "log_loss_agree": true
+      },
+      "constructed": {
+        "accuracy": [
+          "fail",
+          1.2414
+        ],
+        "balanced": [
+          "fail",
+          1.2416
+        ],
+        "agree": true,
+        "log_loss": [
+          "fail",
+          0.8341
+        ],
+        "log_loss_agree": true
+      }
+    },
+    {
+      "dataset": "page-blocks",
+      "base_rate": 0.8964,
+      "published": {
+        "accuracy": [
+          "pass",
+          -0.7302
+        ],
+        "balanced": [
+          "pass",
+          -5.9611
+        ],
+        "agree": true,
+        "log_loss": [
+          "inconclusive",
+          null
+        ],
+        "log_loss_agree": false
+      },
+      "constructed": {
+        "accuracy": [
+          "fail",
+          1.2698
+        ],
+        "balanced": [
+          "fail",
+          1.2698
+        ],
+        "agree": true,
+        "log_loss": [
+          "inconclusive",
+          null
+        ],
+        "log_loss_agree": false
+      }
+    },
+    {
+      "dataset": "phoneme",
+      "base_rate": 0.7128,
+      "published": {
+        "accuracy": [
+          "pass",
+          -2.0892
+        ],
+        "balanced": [
+          "pass",
+          -2.8695
+        ],
+        "agree": true,
+        "log_loss": [
+          "pass",
+          -1.4564
+        ],
+        "log_loss_agree": true
+      },
+      "constructed": {
+        "accuracy": [
+          "fail",
+          1.5605
+        ],
+        "balanced": [
+          "fail",
+          1.5607
+        ],
+        "agree": true,
+        "log_loss": [
+          "fail",
+          1.1149
+        ],
+        "log_loss_agree": true
+      }
+    }
+  ]
+}

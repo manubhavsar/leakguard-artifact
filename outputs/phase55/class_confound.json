@@ -1,0 +1,38 @@
+{
+ "n_decidable_with_class_counts": 21,
+ "class_counts_present": [
+  2,
+  3,
+  5,
+  6,
+  10,
+  11,
+  15,
+  26
+ ],
+ "association_tests": {
+  "published_label_ratio": {
+   "spearman_rho_vs_n_classes": -0.1172,
+   "p": 0.613
+  },
+  "planted_label_ratio": {
+   "spearman_rho_vs_n_classes": -0.2514,
+   "p": 0.2717
+  },
+  "anchor_spread": {
+   "spearman_rho_vs_n_classes": 0.015,
+   "p": 0.9486
+  }
+ },
+ "binary_vs_multiclass": {
+  "n_binary": 9,
+  "n_multiclass": 12,
+  "mean_published_ratio_binary": -0.9799,
+  "mean_published_ratio_multiclass": -0.6987,
+  "mann_whitney_p": 0.9151
+ },
+ "max_published_label_ratio": 0.5828,
+ "fail_threshold": 0.75,
+ "margin_to_threshold": 0.1672,
+ "conclusion": "No association between class count and the ratio on published labels, and no difference between binary and multiclass entries. The highest published-label ratio observed is well below the fail threshold, so the zero-false-fail result is not a set of near misses held up by class structure."
+}

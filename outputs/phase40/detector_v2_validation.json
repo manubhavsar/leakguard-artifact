@@ -1,0 +1,134 @@
+{
+  "generated_at_utc": "2026-08-20T03:26:54.989171+00:00",
+  "note": "Anchor is now the median of a three-shape panel (equal, weighted, noisy) rather than a single equal-weight composite. Thresholds are unchanged; only the unit of measurement moved.",
+  "circular_flagged": "14/18",
+  "honest_flagged": "3/9",
+  "rows": [
+    {
+      "condition": "honest_independent",
+      "leaky": false,
+      "mean_ratio": -0.1011,
+      "verdicts": [
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "n_fail": 0,
+      "n": 3,
+      "v1_verdict": "pass",
+      "v1_ratio": -0.066
+    },
+    {
+      "condition": "honest_linear",
+      "leaky": false,
+      "mean_ratio": 1.0926,
+      "verdicts": [
+        "fail",
+        "fail",
+        "fail"
+      ],
+      "n_fail": 3,
+      "n": 3,
+      "v1_verdict": "fail",
+      "v1_ratio": 0.905
+    },
+    {
+      "condition": "honest_nonlinear",
+      "leaky": false,
+      "mean_ratio": 0.2685,
+      "verdicts": [
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "n_fail": 0,
+      "n": 3,
+      "v1_verdict": "pass",
+      "v1_ratio": 0.237
+    },
+    {
+      "condition": "circular_linear",
+      "leaky": true,
+      "mean_ratio": 1.113,
+      "verdicts": [
+        "fail",
+        "fail",
+        "fail"
+      ],
+      "n_fail": 3,
+      "n": 3,
+      "v1_verdict": "fail",
+      "v1_ratio": 0.978
+    },
+    {
+      "condition": "circular_weighted",
+      "leaky": true,
+      "mean_ratio": 0.7924,
+      "verdicts": [
+        "warn",
+        "fail",
+        "fail"
+      ],
+      "n_fail": 2,
+      "n": 3,
+      "v1_verdict": "warn",
+      "v1_ratio": 0.645
+    },
+    {
+      "condition": "circular_noisy",
+      "leaky": true,
+      "mean_ratio": 0.5081,
+      "verdicts": [
+        "pass",
+        "warn",
+        "warn"
+      ],
+      "n_fail": 0,
+      "n": 3,
+      "v1_verdict": "pass",
+      "v1_ratio": 0.428
+    },
+    {
+      "condition": "circular_quadratic",
+      "leaky": true,
+      "mean_ratio": -3.7295,
+      "verdicts": [
+        "fail",
+        "fail",
+        "fail"
+      ],
+      "n_fail": 3,
+      "n": 3,
+      "v1_verdict": null,
+      "v1_ratio": null
+    },
+    {
+      "condition": "circular_interaction",
+      "leaky": true,
+      "mean_ratio": -2.8645,
+      "verdicts": [
+        "fail",
+        "fail",
+        "fail"
+      ],
+      "n_fail": 3,
+      "n": 3,
+      "v1_verdict": null,
+      "v1_ratio": null
+    },
+    {
+      "condition": "circular_xor",
+      "leaky": true,
+      "mean_ratio": -2.0827,
+      "verdicts": [
+        "fail",
+        "fail",
+        "fail"
+      ],
+      "n_fail": 3,
+      "n": 3,
+      "v1_verdict": null,
+      "v1_ratio": null
+    }
+  ]
+}

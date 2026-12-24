@@ -1,0 +1,305 @@
+{
+  "generated_at_utc": "2026-08-18T09:24:05.797350+00:00",
+  "n_talks": 1852,
+  "protocol": "speaker-disjoint StratifiedGroupKFold, 5 folds x 2 seeds",
+  "results": {
+    "three_class": {
+      "n": 1852,
+      "chance_floor": 0.3396,
+      "pipelines": {
+        "text": {
+          "n_features": 70,
+          "by_model": {
+            "logistic_regression": {
+              "accuracy": 0.4711,
+              "accuracy_std": 0.0159,
+              "auc": null,
+              "qwk": 0.357
+            },
+            "svm_rbf": {
+              "accuracy": 0.4746,
+              "accuracy_std": 0.014,
+              "auc": null,
+              "qwk": 0.3441
+            },
+            "random_forest": {
+              "accuracy": 0.4808,
+              "accuracy_std": 0.02,
+              "auc": null,
+              "qwk": 0.343
+            },
+            "hist_gradient_boosting": {
+              "accuracy": 0.4703,
+              "accuracy_std": 0.0127,
+              "auc": null,
+              "qwk": 0.3445
+            },
+            "mlp": {
+              "accuracy": 0.4301,
+              "accuracy_std": 0.0188,
+              "auc": null,
+              "qwk": 0.2353
+            },
+            "ensemble_soft_vote": {
+              "accuracy": 0.4816,
+              "accuracy_std": 0.0157,
+              "auc": null,
+              "qwk": 0.3619
+            }
+          },
+          "best_model": "ensemble_soft_vote",
+          "best_accuracy": 0.4816,
+          "lift_over_chance": 0.142
+        },
+        "audio": {
+          "n_features": 174,
+          "by_model": {
+            "logistic_regression": {
+              "accuracy": 0.4149,
+              "accuracy_std": 0.0258,
+              "auc": null,
+              "qwk": 0.1869
+            },
+            "svm_rbf": {
+              "accuracy": 0.4101,
+              "accuracy_std": 0.016,
+              "auc": null,
+              "qwk": 0.1821
+            },
+            "random_forest": {
+              "accuracy": 0.402,
+              "accuracy_std": 0.0236,
+              "auc": null,
+              "qwk": 0.1646
+            },
+            "hist_gradient_boosting": {
+              "accuracy": 0.4158,
+              "accuracy_std": 0.0115,
+              "auc": null,
+              "qwk": 0.1785
+            },
+            "mlp": {
+              "accuracy": 0.3775,
+              "accuracy_std": 0.0175,
+              "auc": null,
+              "qwk": 0.157
+            },
+            "ensemble_soft_vote": {
+              "accuracy": 0.4204,
+              "accuracy_std": 0.0197,
+              "auc": null,
+              "qwk": 0.1924
+            }
+          },
+          "best_model": "ensemble_soft_vote",
+          "best_accuracy": 0.4204,
+          "lift_over_chance": 0.0808
+        },
+        "fused": {
+          "n_features": 244,
+          "by_model": {
+            "logistic_regression": {
+              "accuracy": 0.4592,
+              "accuracy_std": 0.0251,
+              "auc": null,
+              "qwk": 0.3266
+            },
+            "svm_rbf": {
+              "accuracy": 0.4714,
+              "accuracy_std": 0.0299,
+              "auc": null,
+              "qwk": 0.3316
+            },
+            "random_forest": {
+              "accuracy": 0.4757,
+              "accuracy_std": 0.0243,
+              "auc": null,
+              "qwk": 0.3267
+            },
+            "hist_gradient_boosting": {
+              "accuracy": 0.4897,
+              "accuracy_std": 0.0166,
+              "auc": null,
+              "qwk": 0.3638
+            },
+            "mlp": {
+              "accuracy": 0.4349,
+              "accuracy_std": 0.0258,
+              "auc": null,
+              "qwk": 0.2777
+            },
+            "ensemble_soft_vote": {
+              "accuracy": 0.4906,
+              "accuracy_std": 0.023,
+              "auc": null,
+              "qwk": 0.3711
+            }
+          },
+          "best_model": "ensemble_soft_vote",
+          "best_accuracy": 0.4906,
+          "lift_over_chance": 0.151
+        }
+      },
+      "tuned_ceiling": {
+        "pipeline": "fused",
+        "best_accuracy_inner_cv": 0.5103,
+        "best_params": {
+          "clf__min_samples_leaf": 40,
+          "clf__max_leaf_nodes": 31,
+          "clf__max_iter": 150,
+          "clf__learning_rate": 0.05,
+          "clf__l2_regularization": 0.0
+        }
+      }
+    },
+    "binary_high_vs_low": {
+      "n": 1231,
+      "chance_floor": 0.511,
+      "pipelines": {
+        "text": {
+          "n_features": 70,
+          "by_model": {
+            "logistic_regression": {
+              "accuracy": 0.7149,
+              "accuracy_std": 0.0281,
+              "auc": 0.7887,
+              "qwk": null
+            },
+            "svm_rbf": {
+              "accuracy": 0.7084,
+              "accuracy_std": 0.0249,
+              "auc": 0.7801,
+              "qwk": null
+            },
+            "random_forest": {
+              "accuracy": 0.7072,
+              "accuracy_std": 0.022,
+              "auc": 0.7774,
+              "qwk": null
+            },
+            "hist_gradient_boosting": {
+              "accuracy": 0.7125,
+              "accuracy_std": 0.0219,
+              "auc": 0.7919,
+              "qwk": null
+            },
+            "mlp": {
+              "accuracy": 0.6665,
+              "accuracy_std": 0.0138,
+              "auc": 0.7384,
+              "qwk": null
+            },
+            "ensemble_soft_vote": {
+              "accuracy": 0.7287,
+              "accuracy_std": 0.0259,
+              "auc": 0.8031,
+              "qwk": null
+            }
+          },
+          "best_model": "ensemble_soft_vote",
+          "best_accuracy": 0.7287,
+          "lift_over_chance": 0.2177
+        },
+        "audio": {
+          "n_features": 174,
+          "by_model": {
+            "logistic_regression": {
+              "accuracy": 0.6166,
+              "accuracy_std": 0.0272,
+              "auc": 0.6628,
+              "qwk": null
+            },
+            "svm_rbf": {
+              "accuracy": 0.6069,
+              "accuracy_std": 0.0257,
+              "auc": 0.66,
+              "qwk": null
+            },
+            "random_forest": {
+              "accuracy": 0.6114,
+              "accuracy_std": 0.0215,
+              "auc": 0.6487,
+              "qwk": null
+            },
+            "hist_gradient_boosting": {
+              "accuracy": 0.5987,
+              "accuracy_std": 0.0145,
+              "auc": 0.6455,
+              "qwk": null
+            },
+            "mlp": {
+              "accuracy": 0.6004,
+              "accuracy_std": 0.0261,
+              "auc": 0.6368,
+              "qwk": null
+            },
+            "ensemble_soft_vote": {
+              "accuracy": 0.6248,
+              "accuracy_std": 0.0271,
+              "auc": 0.6752,
+              "qwk": null
+            }
+          },
+          "best_model": "ensemble_soft_vote",
+          "best_accuracy": 0.6248,
+          "lift_over_chance": 0.1138
+        },
+        "fused": {
+          "n_features": 244,
+          "by_model": {
+            "logistic_regression": {
+              "accuracy": 0.6999,
+              "accuracy_std": 0.0197,
+              "auc": 0.7584,
+              "qwk": null
+            },
+            "svm_rbf": {
+              "accuracy": 0.7096,
+              "accuracy_std": 0.0235,
+              "auc": 0.7831,
+              "qwk": null
+            },
+            "random_forest": {
+              "accuracy": 0.6954,
+              "accuracy_std": 0.0301,
+              "auc": 0.7603,
+              "qwk": null
+            },
+            "hist_gradient_boosting": {
+              "accuracy": 0.7157,
+              "accuracy_std": 0.0256,
+              "auc": 0.7899,
+              "qwk": null
+            },
+            "mlp": {
+              "accuracy": 0.6986,
+              "accuracy_std": 0.0168,
+              "auc": 0.7609,
+              "qwk": null
+            },
+            "ensemble_soft_vote": {
+              "accuracy": 0.7173,
+              "accuracy_std": 0.0223,
+              "auc": 0.8025,
+              "qwk": null
+            }
+          },
+          "best_model": "ensemble_soft_vote",
+          "best_accuracy": 0.7173,
+          "lift_over_chance": 0.2063
+        }
+      },
+      "tuned_ceiling": {
+        "pipeline": "text",
+        "best_accuracy_inner_cv": 0.732,
+        "best_params": {
+          "clf__min_samples_leaf": 40,
+          "clf__max_leaf_nodes": 31,
+          "clf__max_iter": 300,
+          "clf__learning_rate": 0.2,
+          "clf__l2_regularization": 0.0
+        }
+      }
+    }
+  }
+}

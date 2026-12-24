@@ -1,0 +1,363 @@
+{
+ "entries": 71,
+ "not_constructible": [],
+ "decidable": [
+  "adult",
+  "banknote",
+  "breast_cancer",
+  "california_housing",
+  "churn",
+  "climate",
+  "credit-g",
+  "diabetes",
+  "digits",
+  "eeg-eye-state",
+  "electricity",
+  "gas-drift",
+  "ilpd",
+  "ionosphere",
+  "iris",
+  "isolet",
+  "letter",
+  "libras",
+  "mfeat-factors",
+  "mfeat-fourier",
+  "mfeat-karhunen",
+  "mfeat-zernike",
+  "ozone",
+  "page-blocks",
+  "pendigits",
+  "philippine",
+  "phoneme",
+  "qsar-biodeg",
+  "segment",
+  "steel-plates",
+  "sylvine",
+  "synthetic_control",
+  "vehicle",
+  "vowel",
+  "waveform",
+  "wdbc",
+  "wine",
+  "wine-quality-red",
+  "wine-quality-white",
+  "yeast"
+ ],
+ "coverage": {
+  "k": 40,
+  "n": 71,
+  "rate": 0.5634,
+  "wilson": [
+   0.4477,
+   0.6725
+  ]
+ },
+ "sensitivity": {
+  "k": 33,
+  "n": 40,
+  "rate": 0.825,
+  "wilson": [
+   0.6805,
+   0.9125
+  ]
+ },
+ "constructed_warn": 2,
+ "constructed_pass": 5,
+ "published_fail": [],
+ "published_warn": [
+  "mfeat-zernike",
+  "vehicle",
+  "ilpd"
+ ],
+ "externally_recorded": {
+  "decidable": 27,
+  "fail": 0,
+  "warn": 3,
+  "upper_on_fail": 0.1246
+ },
+ "paired_all": {
+  "k": 31,
+  "n": 40,
+  "rate": 0.775,
+  "wilson": [
+   0.625,
+   0.8768
+  ]
+ },
+ "paired_excluding_leaked": {
+  "k": 30,
+  "n": 39,
+  "rate": 0.7692,
+  "wilson": [
+   0.6166,
+   0.8735
+  ]
+ },
+ "leaked_decidable": [
+  "electricity"
+ ],
+ "legitimate_deterministic": {
+  "climate": "pass"
+ },
+ "collections_excluding_leaked": 35,
+ "cluster_bootstrap_95": [
+  0.6316,
+  0.8919
+ ],
+ "separation_auc_decidable": {
+  "max_abs_corr": {
+   "auc": 0.8269,
+   "ci95": [
+    0.7312,
+    0.9175
+   ]
+  },
+  "max_mutual_info": {
+   "auc": 0.4681,
+   "ci95": [
+    0.3569,
+    0.5919
+   ]
+  },
+  "best_single_auc": {
+   "auc": 0.7712,
+   "ci95": [
+    0.675,
+    0.8669
+   ]
+  },
+  "best_stump": {
+   "auc": 0.4606,
+   "ci95": [
+    0.3125,
+    0.61
+   ]
+  },
+  "linear_accuracy": {
+   "auc": 0.8003,
+   "ci95": [
+    0.6844,
+    0.8997
+   ]
+  },
+  "linear_minus_forest": {
+   "auc": 0.9763,
+   "ci95": [
+    0.9444,
+    0.9969
+   ]
+  },
+  "linear_minus_boosting": {
+   "auc": 0.9341,
+   "ci95": [
+    0.8831,
+    0.9756
+   ]
+  },
+  "family_spread": {
+   "auc": 0.9516,
+   "ci95": [
+    0.9053,
+    0.9847
+   ]
+  },
+  "importance_concentration": {
+   "auc": 0.5422,
+   "ci95": [
+    0.5066,
+    0.5931
+   ]
+  },
+  "pps": {
+   "auc": 0.5994,
+   "ci95": [
+    0.4894,
+    0.7113
+   ]
+  },
+  "calibrated_ratio": {
+   "auc": 0.9591,
+   "ci95": [
+    0.9128,
+    0.9919
+   ]
+  }
+ },
+ "pps_at_0.8": {
+  "constructed": 0,
+  "published": [
+   "iris"
+  ]
+ },
+ "class_count_vs_ratio": {
+  "n": 40,
+  "rho": -0.1428,
+  "p": 0.3793
+ },
+ "skewed_decidable": [
+  "ozone",
+  "churn",
+  "page-blocks",
+  "adult",
+  "climate",
+  "ilpd",
+  "phoneme"
+ ],
+ "undecided_shape": [
+  [
+   "musk",
+   2500,
+   166
+  ],
+  [
+   "20newsgroups",
+   2000,
+   300
+  ],
+  [
+   "covtype",
+   5000,
+   54
+  ],
+  [
+   "scene",
+   2407,
+   294
+  ],
+  [
+   "gina",
+   2500,
+   400
+  ],
+  [
+   "micro-mass",
+   571,
+   400
+  ],
+  [
+   "madelon",
+   2500,
+   400
+  ],
+  [
+   "optdigits",
+   2500,
+   62
+  ],
+  [
+   "nomao",
+   2500,
+   89
+  ],
+  [
+   "optdigits-2",
+   2500,
+   62
+  ],
+  [
+   "har",
+   2500,
+   400
+  ],
+  [
+   "spambase",
+   2500,
+   57
+  ],
+  [
+   "first-order",
+   2500,
+   51
+  ],
+  [
+   "hill-valley",
+   1212,
+   100
+  ],
+  [
+   "texture",
+   2500,
+   40
+  ],
+  [
+   "satimage",
+   2500,
+   36
+  ],
+  [
+   "cardiotocography",
+   2126,
+   35
+  ],
+  [
+   "olivetti_faces",
+   400,
+   4096
+  ],
+  [
+   "wall-robot",
+   2500,
+   24
+  ],
+  [
+   "pc3",
+   1563,
+   37
+  ],
+  [
+   "pc4",
+   1458,
+   37
+  ],
+  [
+   "kc1",
+   2109,
+   21
+  ],
+  [
+   "jm1",
+   2500,
+   21
+  ],
+  [
+   "pc1",
+   1109,
+   21
+  ],
+  [
+   "abalone",
+   2500,
+   7
+  ],
+  [
+   "sonar",
+   208,
+   60
+  ],
+  [
+   "mammography",
+   2500,
+   6
+  ],
+  [
+   "mfeat-morphological",
+   2000,
+   6
+  ],
+  [
+   "kc2",
+   522,
+   21
+  ],
+  [
+   "robot-nav",
+   2500,
+   4
+  ],
+  [
+   "blood-transfusion",
+   748,
+   4
+  ]
+ ]
+}

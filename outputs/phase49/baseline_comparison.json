@@ -1,0 +1,205 @@
+{
+ "n_decidable": 21,
+ "decidable_datasets": [
+  "churn",
+  "climate",
+  "eeg-eye-state",
+  "ionosphere",
+  "isolet",
+  "letter",
+  "libras",
+  "mfeat-factors",
+  "mfeat-karhunen",
+  "mfeat-zernike",
+  "ozone",
+  "page-blocks",
+  "pendigits",
+  "philippine",
+  "steel-plates",
+  "sylvine",
+  "vowel",
+  "waveform",
+  "wdbc",
+  "wine-quality-red",
+  "yeast"
+ ],
+ "note": "Separation AUC on the benchmarks where the screen claims resolution. Decidability depends on X and the anchor panel only and is fixed before the observed label is read, so this is not selection on the outcome. Every screen is scored on the same datasets.",
+ "on_decidable": [
+  {
+   "statistic": "linear_minus_forest",
+   "label": "linear minus random forest",
+   "ours": true,
+   "separation_auc": 0.9977,
+   "ci95": [
+    0.9864,
+    1.0
+   ]
+  },
+  {
+   "statistic": "calibrated_ratio",
+   "label": "calibrated ratio R (shipped)",
+   "ours": true,
+   "separation_auc": 0.9887,
+   "ci95": [
+    0.9615,
+    1.0
+   ]
+  },
+  {
+   "statistic": "linear_minus_boosting",
+   "label": "linear minus gradient boosting",
+   "ours": true,
+   "separation_auc": 0.9841,
+   "ci95": [
+    0.9501,
+    1.0
+   ]
+  },
+  {
+   "statistic": "family_spread",
+   "label": "model-family spread S",
+   "ours": true,
+   "separation_auc": 0.9841,
+   "ci95": [
+    0.9524,
+    1.0
+   ]
+  },
+  {
+   "statistic": "max_abs_corr",
+   "label": "strongest single-feature Spearman",
+   "ours": false,
+   "separation_auc": 0.8345,
+   "ci95": [
+    0.6961,
+    0.9524
+   ]
+  },
+  {
+   "statistic": "linear_accuracy",
+   "label": "linear accuracy (`too good to be true')",
+   "ours": false,
+   "separation_auc": 0.8073,
+   "ci95": [
+    0.6507,
+    0.9342
+   ]
+  },
+  {
+   "statistic": "best_single_auc",
+   "label": "best single-feature AUC",
+   "ours": false,
+   "separation_auc": 0.7483,
+   "ci95": [
+    0.5986,
+    0.8866
+   ]
+  },
+  {
+   "statistic": "importance_concentration",
+   "label": "random-forest importance concentration",
+   "ours": false,
+   "separation_auc": 0.5533,
+   "ci95": [
+    0.4785,
+    0.6418
+   ]
+  },
+  {
+   "statistic": "best_stump",
+   "label": "best single-feature decision stump",
+   "ours": false,
+   "separation_auc": 0.4762,
+   "ci95": [
+    0.2857,
+    0.6804
+   ]
+  },
+  {
+   "statistic": "max_mutual_info",
+   "label": "strongest single-feature mutual information",
+   "ours": false,
+   "separation_auc": 0.3855,
+   "ci95": [
+    0.2154,
+    0.5624
+   ]
+  }
+ ],
+ "on_all_71_from_phase38": {
+  "max_abs_corr": {
+   "separation_auc": 0.8506,
+   "ci95": [
+    0.7798,
+    0.9143
+   ],
+   "n": 71
+  },
+  "max_mutual_info": {
+   "separation_auc": 0.5737,
+   "ci95": [
+    0.4749,
+    0.6749
+   ],
+   "n": 71
+  },
+  "best_single_auc": {
+   "separation_auc": 0.7582,
+   "ci95": [
+    0.6749,
+    0.8328
+   ],
+   "n": 71
+  },
+  "best_stump": {
+   "separation_auc": 0.4347,
+   "ci95": [
+    0.3239,
+    0.5438
+   ],
+   "n": 71
+  },
+  "linear_accuracy": {
+   "separation_auc": 0.7565,
+   "ci95": [
+    0.67,
+    0.8366
+   ],
+   "n": 71
+  },
+  "linear_minus_forest": {
+   "separation_auc": 0.8729,
+   "ci95": [
+    0.8098,
+    0.9288
+   ],
+   "n": 71
+  },
+  "linear_minus_boosting": {
+   "separation_auc": 0.7813,
+   "ci95": [
+    0.7056,
+    0.855
+   ],
+   "n": 71
+  },
+  "family_spread": {
+   "separation_auc": 0.8073,
+   "ci95": [
+    0.7366,
+    0.8763
+   ],
+   "n": 71
+  },
+  "importance_concentration": {
+   "separation_auc": 0.5708,
+   "ci95": [
+    0.4778,
+    0.6655
+   ],
+   "n": 71
+  }
+ },
+ "bootstrap_draws": 2000,
+ "seed": 0
+}

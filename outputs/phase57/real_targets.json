@@ -1,0 +1,107 @@
+{
+  "cases": [
+    {
+      "name": "climate",
+      "data_id": 1467,
+      "provenance_class": "T",
+      "documented": "simulation crashes from the simulator's own input parameters, which are the feature columns",
+      "n": 540,
+      "p": 20,
+      "n_classes": 2,
+      "screen": {
+        "raw_verdict": "pass",
+        "raw_spread": null,
+        "calibrated_verdict": "pass",
+        "ratio": -0.0753,
+        "anchor_spread": 0.1722
+      },
+      "composite": {
+        "available": true,
+        "verdict": "pass",
+        "components": {
+          "narrow": 0.3206,
+          "distributed": -0.0683,
+          "nonlinear": 0.0588
+        },
+        "strongest": "narrow",
+        "score": 0.3206
+      },
+      "diagnosis": {
+        "base_rate": 0.9148,
+        "best_linear_all_features": 0.9111,
+        "best_flexible_all_features": 0.913,
+        "spread_linear_minus_flexible": -0.0019,
+        "best_single_feature": "V1",
+        "best_single_feature_accuracy": 0.9148,
+        "stump_beats_linear_on_all_features": true
+      },
+      "localiser": {
+        "available": true,
+        "verdict": "info",
+        "suspects": [
+          "V15",
+          "V4",
+          "V3",
+          "V16"
+        ],
+        "n_suspects": 4,
+        "k_chosen": null
+      }
+    },
+    {
+      "name": "hill-valley",
+      "data_id": 1479,
+      "provenance_class": "T",
+      "documented": "hill or valley, a shape property of the 100 ordinate columns",
+      "n": 1212,
+      "p": 100,
+      "n_classes": 2,
+      "screen": {
+        "raw_verdict": "fail",
+        "raw_spread": null,
+        "calibrated_verdict": "inconclusive",
+        "ratio": null,
+        "anchor_spread": -0.1064
+      },
+      "composite": {
+        "available": true,
+        "verdict": "pass",
+        "components": {
+          "narrow": 0.0678,
+          "distributed": -1.1807,
+          "nonlinear": -1.1046
+        },
+        "strongest": "narrow",
+        "score": 0.0678
+      },
+      "diagnosis": {
+        "base_rate": 0.5,
+        "best_linear_all_features": 0.9612,
+        "best_flexible_all_features": 0.5726,
+        "spread_linear_minus_flexible": 0.3886,
+        "best_single_feature": "V74",
+        "best_single_feature_accuracy": 0.5313,
+        "stump_beats_linear_on_all_features": false
+      },
+      "localiser": {
+        "available": true,
+        "verdict": "info",
+        "suspects": [
+          "V1",
+          "V99",
+          "V100",
+          "V2",
+          "V3",
+          "V96",
+          "V97",
+          "V98",
+          "V5",
+          "V4"
+        ],
+        "n_suspects": 15,
+        "k_chosen": null
+      }
+    }
+  ],
+  "note": "The three benchmarks whose OpenML documentation describes a label computed from the feature columns are electricity (phase 48), climate and hill-valley (here). The provenance classes were assigned in phase 47 from the documentation alone, before any of these screens was run."
+}

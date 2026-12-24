@@ -1,0 +1,40 @@
+{
+  "feature_derived_in_suite": [
+    "climate",
+    "electricity",
+    "hill-valley"
+  ],
+  "feature_derived_and_decidable": [
+    {
+      "dataset": "electricity",
+      "constructed": "warn",
+      "published": "pass",
+      "detects": false
+    },
+    {
+      "dataset": "climate",
+      "constructed": "fail",
+      "published": "pass",
+      "detects": true
+    }
+  ],
+  "headline": {
+    "detected": 30,
+    "decidable": 37,
+    "rate": 0.8108,
+    "wilson": [
+      0.6579,
+      0.9052
+    ]
+  },
+  "excluding_feature_derived": {
+    "detected": 29,
+    "decidable": 35,
+    "rate": 0.8286,
+    "wilson": [
+      0.6732,
+      0.919
+    ]
+  },
+  "note": "A pass on a feature-derived published label is the wrong answer, so the headline rate credits the screen for one such pass (climate). The second decidable case (electricity) was already a miss. The excluding figure is the rate on labels we have no reason to believe are leaked."
+}

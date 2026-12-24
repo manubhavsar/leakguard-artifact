@@ -1,0 +1,26 @@
+{
+  "probed_at_utc": "2026-08-15T11:03:10.629305+00:00",
+  "dataset": "sanchit-gandhi/tedlium-data",
+  "revision": "refs/convert/parquet",
+  "n_parquet_files": 107,
+  "total_parquet_bytes": 52658646425,
+  "total_segments": 270323,
+  "distinct_talks": 2396,
+  "talks_by_split": {
+    "train": 2351,
+    "validation": 29,
+    "test": 16
+  },
+  "example_talk_ids": [
+    "911Mothers_2010W",
+    "AJJacobs_2007P",
+    "AJJacobs_2011P",
+    "AJJacobs_2014A",
+    "AalaElKhani_2016X",
+    "AaronHuey_2010X",
+    "AaronKoblin_2011",
+    "AaronOConnell_2011",
+    "AbeDavis_2015",
+    "AbhaDawesar_2013G"
+  ]
+}

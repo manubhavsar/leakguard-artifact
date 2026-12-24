@@ -1,0 +1,103 @@
+{
+  "generated_at_utc": "2026-08-20T02:51:42.883158+00:00",
+  "n": 2000,
+  "p": 50,
+  "rows": [
+    {
+      "shape": "equal",
+      "k": 1,
+      "corr_circular": 0.9428,
+      "corr_honest": 0.2964,
+      "corr_margin": 0.6464,
+      "spread_circular": -0.042,
+      "spread_honest": 0.1725,
+      "spread_margin": -0.2145,
+      "winner": "correlation",
+      "seconds": 212.8
+    },
+    {
+      "shape": "equal",
+      "k": 2,
+      "corr_circular": 0.6447,
+      "corr_honest": 0.3084,
+      "corr_margin": 0.3363,
+      "spread_circular": -0.0007,
+      "spread_honest": 0.1738,
+      "spread_margin": -0.1745,
+      "winner": "correlation",
+      "seconds": 297.8
+    },
+    {
+      "shape": "equal",
+      "k": 5,
+      "corr_circular": 0.4103,
+      "corr_honest": 0.3173,
+      "corr_margin": 0.093,
+      "spread_circular": 0.1373,
+      "spread_honest": 0.1682,
+      "spread_margin": -0.0308,
+      "winner": "neither",
+      "seconds": 302.8
+    },
+    {
+      "shape": "equal",
+      "k": 10,
+      "corr_circular": 0.3031,
+      "corr_honest": 0.3248,
+      "corr_margin": -0.0217,
+      "spread_circular": 0.2202,
+      "spread_honest": 0.1668,
+      "spread_margin": 0.0533,
+      "winner": "spread",
+      "seconds": 304.4
+    },
+    {
+      "shape": "equal",
+      "k": 20,
+      "corr_circular": 0.2302,
+      "corr_honest": 0.3196,
+      "corr_margin": -0.0894,
+      "spread_circular": 0.2627,
+      "spread_honest": 0.1685,
+      "spread_margin": 0.0942,
+      "winner": "spread",
+      "seconds": 6478.4
+    },
+    {
+      "shape": "equal",
+      "k": 40,
+      "corr_circular": 0.1748,
+      "corr_honest": 0.2903,
+      "corr_margin": -0.1154,
+      "spread_circular": 0.312,
+      "spread_honest": 0.1712,
+      "spread_margin": 0.1408,
+      "winner": "spread",
+      "seconds": 316.9
+    },
+    {
+      "shape": "weighted",
+      "k": 5,
+      "corr_circular": 0.6311,
+      "corr_honest": 0.3173,
+      "corr_margin": 0.3139,
+      "spread_circular": 0.0993,
+      "spread_honest": 0.1682,
+      "spread_margin": -0.0688,
+      "winner": "correlation",
+      "seconds": 318.4
+    },
+    {
+      "shape": "weighted",
+      "k": 20,
+      "corr_circular": 0.3298,
+      "corr_honest": 0.3196,
+      "corr_margin": 0.0102,
+      "spread_circular": 0.2463,
+      "spread_honest": 0.1685,
+      "spread_margin": 0.0778,
+      "winner": "spread",
+      "seconds": 676.5
+    }
+  ]
+}

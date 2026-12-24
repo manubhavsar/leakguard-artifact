@@ -1,0 +1,149 @@
+{
+  "generated_at_utc": "2026-08-15T11:15:03.894606+00:00",
+  "provenance_cross_validation": {
+    "performed": true,
+    "talks_matched_by_title": 2454,
+    "pearson_r_of_rating_share_per_category": {
+      "Fascinating": 0.9993,
+      "Inspiring": 0.9949,
+      "Jaw-dropping": 0.9997,
+      "Funny": 0.9999,
+      "Beautiful": 0.9996,
+      "Courageous": 0.9997,
+      "Ingenious": 0.9995,
+      "Persuasive": 0.999,
+      "Confusing": 0.9985,
+      "Longwinded": 0.9993,
+      "Unconvincing": 0.9993,
+      "Obnoxious": 0.9989,
+      "OK": 0.9989,
+      "Informative": 0.9995
+    },
+    "mean_r": 0.999,
+    "interpretation": "Two independent crawls of ted.com. High agreement means the mirrored Kaggle file is not a corrupted or fabricated copy."
+  },
+  "filtering": [
+    {
+      "step": "talks in ted_main.csv",
+      "n": 2550
+    },
+    {
+      "step": "after single-speaker only",
+      "n": 2492
+    },
+    {
+      "step": "after dropping music/dance/performance tags",
+      "n": 2129
+    },
+    {
+      "step": "after transcript >= 450 words",
+      "n": 2050
+    },
+    {
+      "step": "after >= 100 viewer ratings",
+      "n": 2047
+    }
+  ],
+  "normalisation_comparison": {
+    "per_million_views": {
+      "mean_abs_r_vs_views": 0.0731,
+      "mean_abs_r_vs_age": 0.2354
+    },
+    "share_of_ratings": {
+      "mean_abs_r_vs_views": 0.0852,
+      "mean_abs_r_vs_age": 0.1445
+    },
+    "raw_counts": {
+      "mean_abs_r_vs_views": 0.5451,
+      "mean_abs_r_vs_age": 0.1432
+    },
+    "selection_criterion": "lowest mean of (|r| vs views, |r| vs age)",
+    "chosen": "share_of_ratings"
+  },
+  "debiasing_regression": {
+    "target": "composite engagement (share_of_ratings)",
+    "predictors": [
+      "log_duration_sec",
+      "talk_age_days",
+      "speaker_prior_talks"
+    ],
+    "intercept": 0.416468,
+    "coefficients": {
+      "log_duration_sec": 0.03216941,
+      "talk_age_days": -2.803e-05,
+      "speaker_prior_talks": 0.00450978
+    },
+    "r_squared": 0.019304,
+    "note": "R^2 is the share of composite variance explained by fame/format confounds. It is small by design; the residual is the part of audience response not attributable to them.",
+    "residual_corr_with_views": 0.1793,
+    "composite_corr_with_views": 0.1804
+  },
+  "debiasing_sensitivity_including_log_views": {
+    "predictors": [
+      "log_duration_sec",
+      "talk_age_days",
+      "speaker_prior_talks",
+      "log_views"
+    ],
+    "coefficients": {
+      "log_duration_sec": 0.02535617,
+      "talk_age_days": -1.97e-05,
+      "speaker_prior_talks": -0.00201578,
+      "log_views": 0.0828779
+    },
+    "r_squared": 0.083371,
+    "residual_corr_with_views": -0.0158,
+    "spearman_vs_primary_residual": 0.9535
+  },
+  "labeling": {
+    "method": "tertiles of the debiased composite",
+    "thresholds": {
+      "low_upper": -0.06167,
+      "medium_upper": 0.121395
+    },
+    "class_counts": {
+      "Low": 683,
+      "Medium": 682,
+      "High": 682
+    },
+    "class_proportions": {
+      "Low": 0.3337,
+      "Medium": 0.3332,
+      "High": 0.3332
+    }
+  },
+  "audio_join": {
+    "performed": true,
+    "join_basis": "text-verified (scripts/phase1_verify_audio_join.py)",
+    "tedlium_talks_available": 2396,
+    "labelled_talks": 2047,
+    "matched_with_audio": 1854,
+    "match_rate": 0.9057,
+    "label_balance_of_matched_subset": {
+      "Low": 629,
+      "Medium": 622,
+      "High": 603
+    },
+    "missingness_independence_test": {
+      "test": "chi-square, engagement_label x has_audio",
+      "chi2": 5.8803,
+      "dof": 2,
+      "p_value": 0.0529,
+      "independent_at_0.05": true,
+      "contingency": {
+        "Low": {
+          "False": 54,
+          "True": 629
+        },
+        "Medium": {
+          "False": 60,
+          "True": 622
+        },
+        "High": {
+          "False": 79,
+          "True": 603
+        }
+      }
+    }
+  }
+}

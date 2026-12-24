@@ -1,0 +1,64 @@
+{
+  "generated_at_utc": "2026-08-18T06:38:56.931297+00:00",
+  "calls_logged": 3963,
+  "calls_parsed": 2826,
+  "parse_failure_rate": 0.2869,
+  "models_used": [
+    "gemini-3.5-flash-lite",
+    "llama3:latest",
+    "openai/gpt-oss-120b"
+  ],
+  "talks_with_any_score": 2047,
+  "reliability": {
+    "talks_with_3plus_runs": 57,
+    "clarity": {
+      "n_talks": 54,
+      "n_runs": 15,
+      "cronbach_alpha": 0.8833,
+      "icc_2k": 0.8837,
+      "mean_within_talk_sd": 0.3645,
+      "between_talk_sd": 0.3198,
+      "runs_needed_for_alpha_0.80": 7.9,
+      "usable": true
+    },
+    "structure": {
+      "n_talks": 54,
+      "n_runs": 15,
+      "cronbach_alpha": 0.8347,
+      "icc_2k": 0.8329,
+      "mean_within_talk_sd": 0.7114,
+      "between_talk_sd": 0.4853,
+      "runs_needed_for_alpha_0.80": 11.9,
+      "usable": true
+    }
+  },
+  "features": {
+    "talks": 2047,
+    "median_runs_per_talk": 1.0,
+    "clarity_mean": 7.878,
+    "clarity_sd": 0.5,
+    "structure_mean": 8.367
+  },
+  "readability_comparison": {
+    "n_talks": 2045,
+    "vs_engagement_spearman": {
+      "llm_clarity_mean": 0.0688,
+      "llm_structure_mean": -0.03,
+      "read_flesch_ease": 0.2805,
+      "read_flesch_kincaid": -0.2515,
+      "read_gunning_fog": -0.2623,
+      "read_smog": -0.2812,
+      "read_ari": -0.2524,
+      "read_pct_difficult_words": -0.1429
+    },
+    "llm_clarity_vs_readability_spearman": {
+      "read_flesch_ease": -0.0803,
+      "read_flesch_kincaid": 0.0818,
+      "read_gunning_fog": 0.0781,
+      "read_smog": 0.0711,
+      "read_ari": 0.0977,
+      "read_pct_difficult_words": 0.1255
+    },
+    "llm_clarity_beats_best_readability": false
+  }
+}

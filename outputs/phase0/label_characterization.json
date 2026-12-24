@@ -1,0 +1,246 @@
+{
+  "generated_at_utc": "2026-08-15T10:29:41.662249+00:00",
+  "category_sum_equals_total_count_fraction": 1.0,
+  "filtering": [
+    {
+      "step": "rows in index.csv",
+      "n": 2478
+    },
+    {
+      "step": "after dropping rows with unparseable ratings/views",
+      "n": 2478
+    },
+    {
+      "step": "after Is_a_Talk? == Yes (drops music/dance/performance)",
+      "n": 2383
+    },
+    {
+      "step": "after total_count >= 100 ratings",
+      "n": 2382
+    }
+  ],
+  "confound_check": {
+    "per_rating": [
+      {
+        "rating": "beautiful",
+        "raw_vs_views": 0.565,
+        "prop_vs_views": 0.0065,
+        "raw_vs_age": 0.0285,
+        "prop_vs_age": -0.1449
+      },
+      {
+        "rating": "funny",
+        "raw_vs_views": 0.6004,
+        "prop_vs_views": 0.1472,
+        "raw_vs_age": 0.108,
+        "prop_vs_age": 0.0991
+      },
+      {
+        "rating": "ingenious",
+        "raw_vs_views": 0.6034,
+        "prop_vs_views": -0.0547,
+        "raw_vs_age": 0.1839,
+        "prop_vs_age": 0.106
+      },
+      {
+        "rating": "ok",
+        "raw_vs_views": 0.7134,
+        "prop_vs_views": -0.1457,
+        "raw_vs_age": 0.2068,
+        "prop_vs_age": 0.1337
+      },
+      {
+        "rating": "fascinating",
+        "raw_vs_views": 0.776,
+        "prop_vs_views": 0.0425,
+        "raw_vs_age": 0.1534,
+        "prop_vs_age": 0.0577
+      },
+      {
+        "rating": "persuasive",
+        "raw_vs_views": 0.7319,
+        "prop_vs_views": -0.019,
+        "raw_vs_age": 0.1292,
+        "prop_vs_age": 0.0243
+      },
+      {
+        "rating": "inspiring",
+        "raw_vs_views": 0.7824,
+        "prop_vs_views": 0.0994,
+        "raw_vs_age": 0.0507,
+        "prop_vs_age": -0.1514
+      },
+      {
+        "rating": "longwinded",
+        "raw_vs_views": 0.4548,
+        "prop_vs_views": -0.1537,
+        "raw_vs_age": 0.3597,
+        "prop_vs_age": 0.3048
+      },
+      {
+        "rating": "informative",
+        "raw_vs_views": 0.7682,
+        "prop_vs_views": -0.085,
+        "raw_vs_age": 0.07,
+        "prop_vs_age": -0.1864
+      },
+      {
+        "rating": "jaw-dropping",
+        "raw_vs_views": 0.4364,
+        "prop_vs_views": 0.0922,
+        "raw_vs_age": 0.1762,
+        "prop_vs_age": 0.2298
+      },
+      {
+        "rating": "obnoxious",
+        "raw_vs_views": 0.2619,
+        "prop_vs_views": -0.1049,
+        "raw_vs_age": 0.1903,
+        "prop_vs_age": 0.1629
+      },
+      {
+        "rating": "confusing",
+        "raw_vs_views": 0.4135,
+        "prop_vs_views": -0.1132,
+        "raw_vs_age": 0.2719,
+        "prop_vs_age": 0.1952
+      },
+      {
+        "rating": "courageous",
+        "raw_vs_views": 0.5623,
+        "prop_vs_views": -0.0055,
+        "raw_vs_age": 0.0089,
+        "prop_vs_age": -0.1577
+      },
+      {
+        "rating": "unconvincing",
+        "raw_vs_views": 0.2806,
+        "prop_vs_views": -0.1293,
+        "raw_vs_age": 0.1826,
+        "prop_vs_age": 0.1418
+      }
+    ],
+    "mean_abs_correlation": {
+      "raw_vs_views": 0.5679,
+      "prop_vs_views": 0.0856,
+      "raw_vs_age": 0.1514,
+      "prop_vs_age": 0.1497
+    }
+  },
+  "candidate_labels": {
+    "captivation_pos": {
+      "positive_categories": [
+        "fascinating",
+        "jaw-dropping",
+        "inspiring",
+        "funny",
+        "beautiful",
+        "courageous",
+        "ingenious",
+        "persuasive"
+      ],
+      "negative_categories": [],
+      "score_min": 0.1618,
+      "score_max": 0.9803,
+      "score_mean": 0.7074,
+      "score_std": 0.147,
+      "tertile_cutpoints": [
+        0.6497,
+        0.7887
+      ],
+      "tertile_counts": {
+        "Low": 794,
+        "Medium": 794,
+        "High": 794
+      },
+      "corr_with_views": 0.1795,
+      "corr_with_age": -0.031
+    },
+    "disengagement_neg": {
+      "positive_categories": [],
+      "negative_categories": [
+        "confusing",
+        "longwinded",
+        "unconvincing",
+        "obnoxious",
+        "ok"
+      ],
+      "score_min": -0.8099,
+      "score_max": 0.0,
+      "score_mean": -0.1204,
+      "score_std": 0.1011,
+      "tertile_cutpoints": [
+        -0.1293,
+        -0.0616
+      ],
+      "tertile_counts": {
+        "Low": 794,
+        "Medium": 794,
+        "High": 794
+      },
+      "corr_with_views": 0.1741,
+      "corr_with_age": -0.2352
+    },
+    "net_engagement": {
+      "positive_categories": [
+        "fascinating",
+        "jaw-dropping",
+        "inspiring",
+        "funny",
+        "beautiful",
+        "courageous",
+        "ingenious",
+        "persuasive"
+      ],
+      "negative_categories": [
+        "confusing",
+        "longwinded",
+        "unconvincing",
+        "obnoxious",
+        "ok"
+      ],
+      "score_min": -0.6381,
+      "score_max": 0.9669,
+      "score_mean": 0.587,
+      "score_std": 0.2302,
+      "tertile_cutpoints": [
+        0.5257,
+        0.712
+      ],
+      "tertile_counts": {
+        "Low": 794,
+        "Medium": 794,
+        "High": 794
+      },
+      "corr_with_views": 0.1911,
+      "corr_with_age": -0.1231
+    },
+    "fascinating_only": {
+      "positive_categories": [
+        "fascinating"
+      ],
+      "negative_categories": [],
+      "score_min": 0.0087,
+      "score_max": 0.44,
+      "score_mean": 0.1279,
+      "score_std": 0.0733,
+      "tertile_cutpoints": [
+        0.0823,
+        0.1515
+      ],
+      "tertile_counts": {
+        "Low": 794,
+        "Medium": 794,
+        "High": 794
+      },
+      "corr_with_views": 0.0425,
+      "corr_with_age": 0.0577
+    }
+  },
+  "joinability": {
+    "scored_talks": 2382,
+    "matched_to_speaker_metadata_by_title": 2371,
+    "resolvable_to_speaker_year_key": 2371,
+    "note": "resolvable_to_speaker_year_key is the UPPER BOUND on how many talks could be joined to TED-LIUM audio (whose ids look like 'AlGore_2009'). The true overlap cannot be measured until the TED-LIUM talk list is obtainable; it is gated behind a HuggingFace licence acceptance. Do not estimate it."
+  }
+}

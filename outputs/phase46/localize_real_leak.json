@@ -1,0 +1,126 @@
+{
+  "note": "ground truth from the withdrawn prototype's own README, not from planting; the localiser was told neither k nor the set",
+  "n": 2045,
+  "p": 70,
+  "planted": [
+    "lex_ttr",
+    "read_flesch_ease",
+    "sent_swing_mean_abs",
+    "pace_words_per_sec",
+    "rhet_question_per100sent"
+  ],
+  "suspects": [
+    "rhet_question_per100sent",
+    "pace_words_per_sec",
+    "sent_swing_mean_abs",
+    "lex_ttr",
+    "read_flesch_ease"
+  ],
+  "recall": 1.0,
+  "precision": 1.0,
+  "k_chosen": 5,
+  "ranking_top25": [
+    {
+      "feature": "rhet_question_per100sent",
+      "importance": 3.265897
+    },
+    {
+      "feature": "pace_words_per_sec",
+      "importance": 3.160449
+    },
+    {
+      "feature": "sent_swing_mean_abs",
+      "importance": 2.941539
+    },
+    {
+      "feature": "lex_ttr",
+      "importance": 2.691903
+    },
+    {
+      "feature": "read_flesch_ease",
+      "importance": 1.932219
+    },
+    {
+      "feature": "read_flesch_kincaid",
+      "importance": 0.892376
+    },
+    {
+      "feature": "pace_sents_per_min",
+      "importance": 0.699947
+    },
+    {
+      "feature": "read_smog",
+      "importance": 0.585727
+    },
+    {
+      "feature": "rhet_you_and_question",
+      "importance": 0.487322
+    },
+    {
+      "feature": "read_ari",
+      "importance": 0.437003
+    },
+    {
+      "feature": "meta_n_sentences",
+      "importance": 0.417607
+    },
+    {
+      "feature": "lex_mean_word_len",
+      "importance": 0.406243
+    },
+    {
+      "feature": "lex_hapax_ratio",
+      "importance": 0.386241
+    },
+    {
+      "feature": "read_pct_difficult_words",
+      "importance": 0.279162
+    },
+    {
+      "feature": "read_gunning_fog",
+      "importance": 0.275856
+    },
+    {
+      "feature": "syn_sent_len_sd",
+      "importance": 0.268708
+    },
+    {
+      "feature": "lex_long_word_ratio",
+      "importance": 0.266319
+    },
+    {
+      "feature": "sent_sign_flips_per100",
+      "importance": 0.236871
+    },
+    {
+      "feature": "sent_neutral_ratio",
+      "importance": 0.231023
+    },
+    {
+      "feature": "sent_sd",
+      "importance": 0.224767
+    },
+    {
+      "feature": "disc_pron_second_per1k",
+      "importance": 0.222224
+    },
+    {
+      "feature": "syn_long_sent_ratio",
+      "importance": 0.203108
+    },
+    {
+      "feature": "syn_sent_len_mean",
+      "importance": 0.20014
+    },
+    {
+      "feature": "sent_swing_max_abs",
+      "importance": 0.180709
+    },
+    {
+      "feature": "sent_range",
+      "importance": 0.172571
+    }
+  ],
+  "verdict": "fail",
+  "ratio": 1.3136
+}

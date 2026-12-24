@@ -1,0 +1,24 @@
+n=2000 p=40 k=8, 3 seeds
+
+axis        level    ratio          verdicts   fail
+----------------------------------------------------
+blend        0.00   +0.033    pass/pass/pass0/3  
+blend        0.10   +0.000    pass/pass/pass0/3  
+blend        0.20   +0.073    pass/pass/pass0/3  
+blend        0.30   +0.190    pass/pass/pass0/3  
+blend        0.50   +0.363    pass/pass/pass0/3  
+blend        0.70   +0.732    warn/warn/fail1/3  
+blend        0.85   +1.090    fail/fail/fail3/3  
+blend        1.00   +1.540    fail/fail/fail3/3  
+fraction     0.00   +0.033    pass/pass/pass0/3  
+fraction     0.10   +0.040    pass/pass/pass0/3  
+fraction     0.25   +0.071    pass/pass/pass0/3  
+fraction     0.50   +0.340    pass/pass/pass0/3  
+fraction     0.75   +0.689    warn/warn/fail1/3  
+fraction     1.00   +1.540    fail/fail/fail3/3  
+
+====================================================
+  blend     first FAIL at 0.7    first WARN at 0.7
+  fraction  first FAIL at 0.75   first WARN at 0.75
+
+wrote outputs/phase42/partial_leakage.json

@@ -1,0 +1,11 @@
+condition                   ratio         verdict  expected
+--------------------------------------------------------------
+honest_independent         -0.071       pass/pass  PASS
+honest_linear              +1.060       fail/fail  PASS (hard neg)
+honest_nonlinear           +0.272       pass/pass  PASS
+circular_linear            +1.158       fail/fail  FAIL
+circular_weighted          +0.764       warn/fail  FAIL
+circular_noisy             +0.503       pass/warn  FAIL
+circular_quadratic         -3.740       pass/pass  FAIL
+circular_interaction       -2.899       pass/pass  FAIL
+circular_xor               -2.100       pass/pass  FAIL

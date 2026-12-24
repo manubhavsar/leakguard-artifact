@@ -1,0 +1,152 @@
+{
+  "generated_at_utc": "2026-08-17T19:53:08.629275+00:00",
+  "n_scripts": 28,
+  "n_requirements_pinned": 22,
+  "undeclared_imports": [],
+  "clean_install_ok": true,
+  "imports_ok": 28,
+  "imports_failed": 0,
+  "results": [
+    {
+      "script": "app.py",
+      "ok": true,
+      "error": ""
+    },
+    {
+      "script": "coaching.py",
+      "ok": true,
+      "error": ""
+    },
+    {
+      "script": "train_artifact.py",
+      "ok": true,
+      "error": ""
+    },
+    {
+      "script": "phase0_characterize_labels.py",
+      "ok": true,
+      "error": ""
+    },
+    {
+      "script": "phase0_fetch_label_source.py",
+      "ok": true,
+      "error": ""
+    },
+    {
+      "script": "phase0_probe_sources.py",
+      "ok": true,
+      "error": ""
+    },
+    {
+      "script": "phase10_coaching_audit.py",
+      "ok": true,
+      "error": ""
+    },
+    {
+      "script": "phase11_clean_env_test.py",
+      "ok": true,
+      "error": ""
+    },
+    {
+      "script": "phase1_build_dataset.py",
+      "ok": true,
+      "error": ""
+    },
+    {
+      "script": "phase1_fetch_text_sources.py",
+      "ok": true,
+      "error": ""
+    },
+    {
+      "script": "phase1_probe_audio_coverage.py",
+      "ok": true,
+      "error": ""
+    },
+    {
+      "script": "phase1_verify_audio_join.py",
+      "ok": true,
+      "error": ""
+    },
+    {
+      "script": "phase2_extract_acoustic.py",
+      "ok": true,
+      "error": ""
+    },
+    {
+      "script": "phase3_extract_text_features.py",
+      "ok": true,
+      "error": ""
+    },
+    {
+      "script": "phase3_leakage_audit.py",
+      "ok": true,
+      "error": ""
+    },
+    {
+      "script": "phase4_llm_clarity_aggregate.py",
+      "ok": true,
+      "error": ""
+    },
+    {
+      "script": "phase4_llm_clarity_scores.py",
+      "ok": true,
+      "error": ""
+    },
+    {
+      "script": "phase5_aggregate_acoustic.py",
+      "ok": true,
+      "error": ""
+    },
+    {
+      "script": "phase5_aggregate_acoustic_v2.py",
+      "ok": true,
+      "error": ""
+    },
+    {
+      "script": "phase5_audio_improve.py",
+      "ok": true,
+      "error": ""
+    },
+    {
+      "script": "phase5_modality_ablation.py",
+      "ok": true,
+      "error": ""
+    },
+    {
+      "script": "phase6_embeddings.py",
+      "ok": true,
+      "error": ""
+    },
+    {
+      "script": "phase6_per_category.py",
+      "ok": true,
+      "error": ""
+    },
+    {
+      "script": "phase6_tfidf_svd.py",
+      "ok": true,
+      "error": ""
+    },
+    {
+      "script": "phase6_tuning.py",
+      "ok": true,
+      "error": ""
+    },
+    {
+      "script": "phase7_generalization.py",
+      "ok": true,
+      "error": ""
+    },
+    {
+      "script": "phase8_figures.py",
+      "ok": true,
+      "error": ""
+    },
+    {
+      "script": "phase9_feature_hygiene.py",
+      "ok": true,
+      "error": ""
+    }
+  ],
+  "note": "Checks installability and importability from requirements.txt alone. Does not execute pipelines, which need credentials and hours; it targets the failure a new user actually hits."
+}

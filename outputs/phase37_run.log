@@ -1,0 +1,9 @@
+n=2000 p=40 seeds=2  conditions=21
+condition                 k   lam    ratio        verdict  flag
+--------------------------------------------------------------------
+honest_independent        5  1.00   -0.066      pass/pass0/   2
+honest_linear             5  1.00   +0.905      fail/fail2/   2
+honest_nonlinear          5  1.00   +0.237      pass/pass0/   2
+circular_linear           5  1.00   +0.978      fail/fail2/   2
+circular_weighted         5  1.00   +0.645      warn/warn0/   2
+circular_noisy            5  1.00   +0.428      pass/pass0/   2

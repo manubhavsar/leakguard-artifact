@@ -1,0 +1,23 @@
+n=1500 p=40, 2 seeds. Margin = circular - honest score.
+regime              marginal   spr_max  spr_forest  COMPOSITE   best
+--------------------------------------------------------------------------
+narrow(k=1)           +0.641    -0.204      -0.203     +0.135   marginal
+equal(k=2)            +0.348    -0.162      -0.128     -0.212   marginal
+equal(k=5)            +0.111    +0.008      +0.020     +0.106   marginal
+equal(k=10)           +0.015    +0.035      +0.039     +0.206   composite
+equal(k=20)           -0.047    +0.099      +0.101     +0.541   composite
+weighted(k=10)        +0.147    +0.035      +0.046     +0.245   composite
+noisy(k=8)            +0.027    -0.065      -0.054     -0.292   marginal
+quadratic(k=5)        -0.254    -0.601      -0.574     +1.758   composite
+interaction(k=4)      -0.257    -0.589      -0.568     +1.470   composite
+
+  honest controls (composite must stay quiet):
+    honest_indep     pass/pass
+    honest_linear    fail/fail
+
+==========================================================================
+  regimes where composite is best      : 5/9
+  regimes where it is not the worst    : 7/9
+  regimes where a single stat inverts  : 6/9
+
+wrote outputs/phase44/composite_vs_all.json

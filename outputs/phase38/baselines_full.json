@@ -1,0 +1,2069 @@
+{
+  "generated_at_utc": "2026-08-20T00:22:04.691251+00:00",
+  "note": "Threshold-free comparison over the full suite. Privacy definitions are deliberately excluded: they address individual re-identification, not target leakage.",
+  "n_benchmarks": 71,
+  "summary": {
+    "max_abs_corr": {
+      "separation_auc": 0.8506,
+      "ci95": [
+        0.7798,
+        0.9143
+      ],
+      "n": 71
+    },
+    "max_mutual_info": {
+      "separation_auc": 0.5737,
+      "ci95": [
+        0.4749,
+        0.6749
+      ],
+      "n": 71
+    },
+    "best_single_auc": {
+      "separation_auc": 0.7582,
+      "ci95": [
+        0.6749,
+        0.8328
+      ],
+      "n": 71
+    },
+    "best_stump": {
+      "separation_auc": 0.4347,
+      "ci95": [
+        0.3239,
+        0.5438
+      ],
+      "n": 71
+    },
+    "linear_accuracy": {
+      "separation_auc": 0.7565,
+      "ci95": [
+        0.67,
+        0.8366
+      ],
+      "n": 71
+    },
+    "linear_minus_forest": {
+      "separation_auc": 0.8729,
+      "ci95": [
+        0.8098,
+        0.9288
+      ],
+      "n": 71
+    },
+    "linear_minus_boosting": {
+      "separation_auc": 0.7813,
+      "ci95": [
+        0.7056,
+        0.855
+      ],
+      "n": 71
+    },
+    "family_spread": {
+      "separation_auc": 0.8073,
+      "ci95": [
+        0.7366,
+        0.8763
+      ],
+      "n": 71
+    },
+    "importance_concentration": {
+      "separation_auc": 0.5708,
+      "ci95": [
+        0.4778,
+        0.6655
+      ],
+      "n": 71
+    }
+  },
+  "rows": [
+    {
+      "dataset": "iris",
+      "n": 150,
+      "p": 4,
+      "circular": {
+        "max_abs_corr": 0.88914,
+        "max_mutual_info": 0.74293,
+        "best_single_auc": 0.9665,
+        "best_stump": 0.66,
+        "linear_accuracy": 0.96667,
+        "linear_minus_forest": 0.02,
+        "linear_minus_boosting": 0.09333,
+        "family_spread": 0.02,
+        "importance_concentration": 1.0
+      },
+      "honest": {
+        "max_abs_corr": 0.93818,
+        "max_mutual_info": 0.99257,
+        "best_single_auc": 0.9911,
+        "best_stump": 0.66667,
+        "linear_accuracy": 0.95333,
+        "linear_minus_forest": -0.00667,
+        "linear_minus_boosting": 0.01333,
+        "family_spread": -0.00667,
+        "importance_concentration": 1.0
+      },
+      "seconds": 13.4
+    },
+    {
+      "dataset": "wine",
+      "n": 178,
+      "p": 13,
+      "circular": {
+        "max_abs_corr": 0.69093,
+        "max_mutual_info": 0.37449,
+        "best_single_auc": 0.91668,
+        "best_stump": 0.58397,
+        "linear_accuracy": 0.89857,
+        "linear_minus_forest": 0.09603,
+        "linear_minus_boosting": 0.07905,
+        "family_spread": 0.07905,
+        "importance_concentration": 0.58618
+      },
+      "honest": {
+        "max_abs_corr": 0.85491,
+        "max_mutual_info": 0.6676,
+        "best_single_auc": 0.98478,
+        "best_stump": 0.69667,
+        "linear_accuracy": 0.98333,
+        "linear_minus_forest": 0.00032,
+        "linear_minus_boosting": 0.01714,
+        "family_spread": 0.00032,
+        "importance_concentration": 0.74681
+      },
+      "seconds": 16.4
+    },
+    {
+      "dataset": "breast_cancer",
+      "n": 569,
+      "p": 30,
+      "circular": {
+        "max_abs_corr": 0.80942,
+        "max_mutual_info": 0.53552,
+        "best_single_auc": 0.96514,
+        "best_stump": 0.62562,
+        "linear_accuracy": 0.93849,
+        "linear_minus_forest": 0.08255,
+        "linear_minus_boosting": 0.06497,
+        "family_spread": 0.06497,
+        "importance_concentration": 0.39037
+      },
+      "honest": {
+        "max_abs_corr": 0.79632,
+        "max_mutual_info": 0.47184,
+        "best_single_auc": 0.5,
+        "best_stump": 0.92267,
+        "linear_accuracy": 0.97367,
+        "linear_minus_forest": 0.0211,
+        "linear_minus_boosting": 0.00705,
+        "family_spread": 0.00705,
+        "importance_concentration": 0.56897
+      },
+      "seconds": 36.9
+    },
+    {
+      "dataset": "diabetes",
+      "n": 442,
+      "p": 10,
+      "circular": {
+        "max_abs_corr": 0.76207,
+        "max_mutual_info": 0.41165,
+        "best_single_auc": 0.90688,
+        "best_stump": 0.59724,
+        "linear_accuracy": 0.95702,
+        "linear_minus_forest": 0.07005,
+        "linear_minus_boosting": 0.08358,
+        "family_spread": 0.07005,
+        "importance_concentration": 0.7875
+      },
+      "honest": {
+        "max_abs_corr": 0.32423,
+        "max_mutual_info": 0.18399,
+        "best_single_auc": 0.54806,
+        "best_stump": 0.51818,
+        "linear_accuracy": 0.5656,
+        "linear_minus_forest": -0.00689,
+        "linear_minus_boosting": 0.03621,
+        "family_spread": -0.00689,
+        "importance_concentration": 0.65486
+      },
+      "seconds": 41.8
+    },
+    {
+      "dataset": "digits",
+      "n": 1797,
+      "p": 61,
+      "circular": {
+        "max_abs_corr": 0.48954,
+        "max_mutual_info": 0.28137,
+        "best_single_auc": 0.71484,
+        "best_stump": 0.56649,
+        "linear_accuracy": 0.93489,
+        "linear_minus_forest": 0.07124,
+        "linear_minus_boosting": -0.00389,
+        "family_spread": -0.00389,
+        "importance_concentration": 0.39493
+      },
+      "honest": {
+        "max_abs_corr": 0.38633,
+        "max_mutual_info": 0.42896,
+        "best_single_auc": 0.7298,
+        "best_stump": 0.19922,
+        "linear_accuracy": 0.97107,
+        "linear_minus_forest": -0.0089,
+        "linear_minus_boosting": -0.00445,
+        "family_spread": -0.0089,
+        "importance_concentration": 0.20933
+      },
+      "seconds": 160.8
+    },
+    {
+      "dataset": "california_housing",
+      "n": 3000,
+      "p": 8,
+      "circular": {
+        "max_abs_corr": 0.6826,
+        "max_mutual_info": 0.31513,
+        "best_single_auc": 0.8858,
+        "best_stump": 0.55167,
+        "linear_accuracy": 0.96233,
+        "linear_minus_forest": 0.12533,
+        "linear_minus_boosting": 0.08133,
+        "family_spread": 0.08133,
+        "importance_concentration": 0.80305
+      },
+      "honest": {
+        "max_abs_corr": 0.29436,
+        "max_mutual_info": 0.25264,
+        "best_single_auc": 0.59736,
+        "best_stump": 0.53867,
+        "linear_accuracy": 0.70867,
+        "linear_minus_forest": -0.06,
+        "linear_minus_boosting": -0.06533,
+        "family_spread": -0.06533,
+        "importance_concentration": 0.78085
+      },
+      "seconds": 104.2
+    },
+    {
+      "dataset": "covtype",
+      "n": 5000,
+      "p": 54,
+      "circular": {
+        "max_abs_corr": 0.88976,
+        "max_mutual_info": 0.94676,
+        "best_single_auc": 0.95427,
+        "best_stump": 0.6632,
+        "linear_accuracy": 0.9754,
+        "linear_minus_forest": -0.018,
+        "linear_minus_boosting": -0.015,
+        "family_spread": -0.018,
+        "importance_concentration": 0.79666
+      },
+      "honest": {
+        "max_abs_corr": 0.49408,
+        "max_mutual_info": 0.43517,
+        "best_single_auc": 0.74945,
+        "best_stump": 0.6326,
+        "linear_accuracy": 0.7154,
+        "linear_minus_forest": -0.0506,
+        "linear_minus_boosting": -0.052,
+        "family_spread": -0.052,
+        "importance_concentration": 0.51172
+      },
+      "seconds": 161.6
+    },
+    {
+      "dataset": "olivetti_faces",
+      "n": 400,
+      "p": 4096,
+      "circular": {
+        "max_abs_corr": 0.74481,
+        "max_mutual_info": 0.40369,
+        "best_single_auc": 0.90251,
+        "best_stump": 0.6075,
+        "linear_accuracy": 0.795,
+        "linear_minus_forest": 0.0525,
+        "linear_minus_boosting": 0.04,
+        "family_spread": 0.04,
+        "importance_concentration": 0.02935
+      },
+      "honest": {
+        "max_abs_corr": 0.32665,
+        "max_mutual_info": 1.05071,
+        "best_single_auc": 0.68776,
+        "best_stump": 0.05,
+        "linear_accuracy": 0.975,
+        "linear_minus_forest": 0.0225,
+        "linear_minus_boosting": 0.0425,
+        "family_spread": 0.0225,
+        "importance_concentration": 0.01029
+      },
+      "seconds": 409.4
+    },
+    {
+      "dataset": "20newsgroups",
+      "n": 2000,
+      "p": 300,
+      "circular": {
+        "max_abs_corr": 0.62369,
+        "max_mutual_info": 0.40395,
+        "best_single_auc": 0.74539,
+        "best_stump": 0.5835,
+        "linear_accuracy": 0.771,
+        "linear_minus_forest": -0.086,
+        "linear_minus_boosting": -0.151,
+        "family_spread": -0.151,
+        "importance_concentration": 0.25567
+      },
+      "honest": {
+        "max_abs_corr": 0.18439,
+        "max_mutual_info": 0.11953,
+        "best_single_auc": 0.63094,
+        "best_stump": 0.09,
+        "linear_accuracy": 0.3005,
+        "linear_minus_forest": -0.0345,
+        "linear_minus_boosting": -0.0325,
+        "family_spread": -0.0345,
+        "importance_concentration": 0.06784
+      },
+      "seconds": 700.7
+    },
+    {
+      "dataset": "synthetic_control",
+      "n": 2000,
+      "p": 30,
+      "circular": {
+        "max_abs_corr": 0.59538,
+        "max_mutual_info": 0.20177,
+        "best_single_auc": 0.81762,
+        "best_stump": 0.5435,
+        "linear_accuracy": 0.9765,
+        "linear_minus_forest": 0.1305,
+        "linear_minus_boosting": 0.1165,
+        "family_spread": 0.1165,
+        "importance_concentration": 0.47232
+      },
+      "honest": {
+        "max_abs_corr": 0.23239,
+        "max_mutual_info": 0.11757,
+        "best_single_auc": 0.71135,
+        "best_stump": 0.483,
+        "linear_accuracy": 0.6565,
+        "linear_minus_forest": -0.161,
+        "linear_minus_boosting": -0.178,
+        "family_spread": -0.178,
+        "importance_concentration": 0.31518
+      },
+      "seconds": 334.8
+    },
+    {
+      "dataset": "adult",
+      "n": 2500,
+      "p": 6,
+      "circular": {
+        "max_abs_corr": 0.57502,
+        "max_mutual_info": 0.24522,
+        "best_single_auc": 0.79388,
+        "best_stump": 0.5404,
+        "linear_accuracy": 0.988,
+        "linear_minus_forest": 0.0288,
+        "linear_minus_boosting": 0.0272,
+        "family_spread": 0.0272,
+        "importance_concentration": 0.97167
+      },
+      "honest": {
+        "max_abs_corr": 0.3222,
+        "max_mutual_info": 0.07676,
+        "best_single_auc": 0.71364,
+        "best_stump": 0.8012,
+        "linear_accuracy": 0.808,
+        "linear_minus_forest": 0.0064,
+        "linear_minus_boosting": 0.0048,
+        "family_spread": 0.0048,
+        "importance_concentration": 0.95667
+      },
+      "seconds": 188.6
+    },
+    {
+      "dataset": "credit-g",
+      "n": 1000,
+      "p": 7,
+      "circular": {
+        "max_abs_corr": 0.55491,
+        "max_mutual_info": 0.17717,
+        "best_single_auc": 0.80619,
+        "best_stump": 0.548,
+        "linear_accuracy": 0.983,
+        "linear_minus_forest": 0.066,
+        "linear_minus_boosting": 0.075,
+        "family_spread": 0.066,
+        "importance_concentration": 0.88914
+      },
+      "honest": {
+        "max_abs_corr": 0.20568,
+        "max_mutual_info": 0.03911,
+        "best_single_auc": 0.5,
+        "best_stump": 0.7,
+        "linear_accuracy": 0.709,
+        "linear_minus_forest": 0.009,
+        "linear_minus_boosting": 0.048,
+        "family_spread": 0.009,
+        "importance_concentration": 0.92562
+      },
+      "seconds": 147.2
+    },
+    {
+      "dataset": "spambase",
+      "n": 2500,
+      "p": 57,
+      "circular": {
+        "max_abs_corr": 0.57365,
+        "max_mutual_info": 0.38012,
+        "best_single_auc": 0.71179,
+        "best_stump": 0.5356,
+        "linear_accuracy": 0.9556,
+        "linear_minus_forest": -0.0024,
+        "linear_minus_boosting": -0.0216,
+        "family_spread": -0.0216,
+        "importance_concentration": 0.5197
+      },
+      "honest": {
+        "max_abs_corr": 0.59234,
+        "max_mutual_info": 0.19741,
+        "best_single_auc": 0.82722,
+        "best_stump": 0.766,
+        "linear_accuracy": 0.914,
+        "linear_minus_forest": -0.0288,
+        "linear_minus_boosting": -0.04,
+        "family_spread": -0.04,
+        "importance_concentration": 0.42281
+      },
+      "seconds": 169.0
+    },
+    {
+      "dataset": "phoneme",
+      "n": 2500,
+      "p": 5,
+      "circular": {
+        "max_abs_corr": 0.39701,
+        "max_mutual_info": 0.19844,
+        "best_single_auc": 0.72916,
+        "best_stump": 0.5044,
+        "linear_accuracy": 0.9836,
+        "linear_minus_forest": 0.1068,
+        "linear_minus_boosting": 0.098,
+        "family_spread": 0.098,
+        "importance_concentration": 1.0
+      },
+      "honest": {
+        "max_abs_corr": 0.33512,
+        "max_mutual_info": 0.18138,
+        "best_single_auc": 0.71381,
+        "best_stump": 0.7764,
+        "linear_accuracy": 0.7576,
+        "linear_minus_forest": -0.1312,
+        "linear_minus_boosting": -0.1184,
+        "family_spread": -0.1312,
+        "importance_concentration": 1.0
+      },
+      "seconds": 179.4
+    },
+    {
+      "dataset": "vehicle",
+      "n": 846,
+      "p": 18,
+      "circular": {
+        "max_abs_corr": 0.83772,
+        "max_mutual_info": 0.63491,
+        "best_single_auc": 0.98456,
+        "best_stump": 0.64185,
+        "linear_accuracy": 0.96336,
+        "linear_minus_forest": 0.03784,
+        "linear_minus_boosting": 0.03191,
+        "family_spread": 0.03191,
+        "importance_concentration": 0.48714
+      },
+      "honest": {
+        "max_abs_corr": 0.35007,
+        "max_mutual_info": 0.41992,
+        "best_single_auc": 0.64547,
+        "best_stump": 0.40423,
+        "linear_accuracy": 0.78844,
+        "linear_minus_forest": 0.03194,
+        "linear_minus_boosting": 0.02369,
+        "family_spread": 0.02369,
+        "importance_concentration": 0.40477
+      },
+      "seconds": 155.7
+    },
+    {
+      "dataset": "segment",
+      "n": 2310,
+      "p": 17,
+      "circular": {
+        "max_abs_corr": 0.8317,
+        "max_mutual_info": 0.70181,
+        "best_single_auc": 0.90696,
+        "best_stump": 0.62771,
+        "linear_accuracy": 0.97662,
+        "linear_minus_forest": -0.01039,
+        "linear_minus_boosting": -0.01082,
+        "family_spread": -0.01082,
+        "importance_concentration": 0.67549
+      },
+      "honest": {
+        "max_abs_corr": 0.3736,
+        "max_mutual_info": 1.21392,
+        "best_single_auc": 0.78417,
+        "best_stump": 0.28571,
+        "linear_accuracy": 0.9329,
+        "linear_minus_forest": -0.0381,
+        "linear_minus_boosting": -0.04719,
+        "family_spread": -0.04719,
+        "importance_concentration": 0.6002
+      },
+      "seconds": 204.4
+    },
+    {
+      "dataset": "satimage",
+      "n": 2500,
+      "p": 36,
+      "circular": {
+        "max_abs_corr": 0.90942,
+        "max_mutual_info": 0.78691,
+        "best_single_auc": 0.97533,
+        "best_stump": 0.6496,
+        "linear_accuracy": 0.9796,
+        "linear_minus_forest": 0.032,
+        "linear_minus_boosting": 0.0192,
+        "family_spread": 0.0192,
+        "importance_concentration": 0.5444
+      },
+      "honest": {
+        "max_abs_corr": 0.7267,
+        "max_mutual_info": 0.79733,
+        "best_single_auc": 0.94726,
+        "best_stump": 0.4328,
+        "linear_accuracy": 0.8492,
+        "linear_minus_forest": -0.0516,
+        "linear_minus_boosting": -0.0676,
+        "family_spread": -0.0676,
+        "importance_concentration": 0.2701
+      },
+      "seconds": 229.0
+    },
+    {
+      "dataset": "optdigits",
+      "n": 2500,
+      "p": 62,
+      "circular": {
+        "max_abs_corr": 0.5032,
+        "max_mutual_info": 0.28598,
+        "best_single_auc": 0.72201,
+        "best_stump": 0.5752,
+        "linear_accuracy": 0.94,
+        "linear_minus_forest": 0.0616,
+        "linear_minus_boosting": -0.0216,
+        "family_spread": -0.0216,
+        "importance_concentration": 0.39462
+      },
+      "honest": {
+        "max_abs_corr": 0.36426,
+        "max_mutual_info": 0.45232,
+        "best_single_auc": 0.75877,
+        "best_stump": 0.2004,
+        "linear_accuracy": 0.9588,
+        "linear_minus_forest": -0.0124,
+        "linear_minus_boosting": -0.0168,
+        "family_spread": -0.0168,
+        "importance_concentration": 0.21367
+      },
+      "seconds": 280.7
+    },
+    {
+      "dataset": "mfeat-fourier",
+      "n": 2000,
+      "p": 76,
+      "circular": {
+        "max_abs_corr": 0.57364,
+        "max_mutual_info": 0.19878,
+        "best_single_auc": 0.81551,
+        "best_stump": 0.481,
+        "linear_accuracy": 0.946,
+        "linear_minus_forest": 0.1925,
+        "linear_minus_boosting": 0.115,
+        "family_spread": 0.115,
+        "importance_concentration": 0.28789
+      },
+      "honest": {
+        "max_abs_corr": 0.27121,
+        "max_mutual_info": 0.75124,
+        "best_single_auc": 0.66641,
+        "best_stump": 0.196,
+        "linear_accuracy": 0.8135,
+        "linear_minus_forest": -0.017,
+        "linear_minus_boosting": -0.028,
+        "family_spread": -0.028,
+        "importance_concentration": 0.28464
+      },
+      "seconds": 300.8
+    },
+    {
+      "dataset": "wine-quality-white",
+      "n": 2500,
+      "p": 11,
+      "circular": {
+        "max_abs_corr": 0.64477,
+        "max_mutual_info": 0.28143,
+        "best_single_auc": 0.84922,
+        "best_stump": 0.562,
+        "linear_accuracy": 0.9828,
+        "linear_minus_forest": 0.1108,
+        "linear_minus_boosting": 0.0776,
+        "family_spread": 0.0776,
+        "importance_concentration": 0.71871
+      },
+      "honest": {
+        "max_abs_corr": 0.41959,
+        "max_mutual_info": 0.14359,
+        "best_single_auc": 0.74374,
+        "best_stump": 0.4764,
+        "linear_accuracy": 0.5416,
+        "linear_minus_forest": -0.0904,
+        "linear_minus_boosting": -0.0696,
+        "family_spread": -0.0904,
+        "importance_concentration": 0.50229
+      },
+      "seconds": 265.1
+    },
+    {
+      "dataset": "electricity",
+      "n": 2500,
+      "p": 7,
+      "circular": {
+        "max_abs_corr": 0.65146,
+        "max_mutual_info": 0.49787,
+        "best_single_auc": 0.8428,
+        "best_stump": 0.57,
+        "linear_accuracy": 0.9824,
+        "linear_minus_forest": 0.0468,
+        "linear_minus_boosting": 0.0336,
+        "family_spread": 0.0336,
+        "importance_concentration": 0.86365
+      },
+      "honest": {
+        "max_abs_corr": 0.46237,
+        "max_mutual_info": 0.17134,
+        "best_single_auc": 0.7713,
+        "best_stump": 0.7524,
+        "linear_accuracy": 0.748,
+        "linear_minus_forest": -0.0668,
+        "linear_minus_boosting": -0.0676,
+        "family_spread": -0.0676,
+        "importance_concentration": 0.85447
+      },
+      "seconds": 115.1
+    },
+    {
+      "dataset": "banknote",
+      "n": 1372,
+      "p": 4,
+      "circular": {
+        "max_abs_corr": 0.74012,
+        "max_mutual_info": 0.412,
+        "best_single_auc": 0.90452,
+        "best_stump": 0.60933,
+        "linear_accuracy": 0.97667,
+        "linear_minus_forest": 0.03206,
+        "linear_minus_boosting": 0.0226,
+        "family_spread": 0.0226,
+        "importance_concentration": 1.0
+      },
+      "honest": {
+        "max_abs_corr": 0.7356,
+        "max_mutual_info": 0.37797,
+        "best_single_auc": 0.92733,
+        "best_stump": 0.85204,
+        "linear_accuracy": 0.98105,
+        "linear_minus_forest": -0.01165,
+        "linear_minus_boosting": -0.01385,
+        "family_spread": -0.01385,
+        "importance_concentration": 1.0
+      },
+      "seconds": 105.7
+    },
+    {
+      "dataset": "kc1",
+      "n": 2109,
+      "p": 21,
+      "circular": {
+        "max_abs_corr": 0.93152,
+        "max_mutual_info": 0.89913,
+        "best_single_auc": 0.98717,
+        "best_stump": 0.6643,
+        "linear_accuracy": 0.96681,
+        "linear_minus_forest": -0.00664,
+        "linear_minus_boosting": -0.01186,
+        "family_spread": -0.01186,
+        "importance_concentration": 0.59958
+      },
+      "honest": {
+        "max_abs_corr": 0.37985,
+        "max_mutual_info": 0.09719,
+        "best_single_auc": 0.79718,
+        "best_stump": 0.84542,
+        "linear_accuracy": 0.85491,
+        "linear_minus_forest": -0.00617,
+        "linear_minus_boosting": 0.0,
+        "family_spread": -0.00617,
+        "importance_concentration": 0.36585
+      },
+      "seconds": 104.4
+    },
+    {
+      "dataset": "pc3",
+      "n": 1563,
+      "p": 37,
+      "circular": {
+        "max_abs_corr": 0.48012,
+        "max_mutual_info": 0.21663,
+        "best_single_auc": 0.75278,
+        "best_stump": 0.50926,
+        "linear_accuracy": 0.96544,
+        "linear_minus_forest": 0.08957,
+        "linear_minus_boosting": 0.04734,
+        "family_spread": 0.04734,
+        "importance_concentration": 0.41822
+      },
+      "honest": {
+        "max_abs_corr": 0.33429,
+        "max_mutual_info": 0.07004,
+        "best_single_auc": 0.8162,
+        "best_stump": 0.89763,
+        "linear_accuracy": 0.89827,
+        "linear_minus_forest": -0.00447,
+        "linear_minus_boosting": 0.00705,
+        "family_spread": -0.00447,
+        "importance_concentration": 0.25912
+      },
+      "seconds": 111.3
+    },
+    {
+      "dataset": "ilpd",
+      "n": 583,
+      "p": 9,
+      "circular": {
+        "max_abs_corr": 0.53386,
+        "max_mutual_info": 0.19571,
+        "best_single_auc": 0.75359,
+        "best_stump": 0.50597,
+        "linear_accuracy": 0.94856,
+        "linear_minus_forest": 0.12178,
+        "linear_minus_boosting": 0.10113,
+        "family_spread": 0.10113,
+        "importance_concentration": 0.761
+      },
+      "honest": {
+        "max_abs_corr": 0.3089,
+        "max_mutual_info": 0.06497,
+        "best_single_auc": 0.69722,
+        "best_stump": 0.71356,
+        "linear_accuracy": 0.71699,
+        "linear_minus_forest": 0.03252,
+        "linear_minus_boosting": 0.03255,
+        "family_spread": 0.03252,
+        "importance_concentration": 0.65205
+      },
+      "seconds": 58.5
+    },
+    {
+      "dataset": "blood-transfusion",
+      "n": 748,
+      "p": 4,
+      "circular": {
+        "max_abs_corr": 0.86425,
+        "max_mutual_info": 0.66534,
+        "best_single_auc": 0.94854,
+        "best_stump": 0.62567,
+        "linear_accuracy": 0.9746,
+        "linear_minus_forest": 0.01071,
+        "linear_minus_boosting": 0.01874,
+        "family_spread": 0.01071,
+        "importance_concentration": 1.0
+      },
+      "honest": {
+        "max_abs_corr": 0.29563,
+        "max_mutual_info": 0.06636,
+        "best_single_auc": 0.69788,
+        "best_stump": 0.76204,
+        "linear_accuracy": 0.77271,
+        "linear_minus_forest": 0.02407,
+        "linear_minus_boosting": 0.02403,
+        "family_spread": 0.02403,
+        "importance_concentration": 1.0
+      },
+      "seconds": 68.5
+    },
+    {
+      "dataset": "sonar",
+      "n": 208,
+      "p": 60,
+      "circular": {
+        "max_abs_corr": 0.62251,
+        "max_mutual_info": 0.23932,
+        "best_single_auc": 0.8606,
+        "best_stump": 0.48072,
+        "linear_accuracy": 0.73531,
+        "linear_minus_forest": 0.1158,
+        "linear_minus_boosting": 0.0676,
+        "family_spread": 0.0676,
+        "importance_concentration": 0.23028
+      },
+      "honest": {
+        "max_abs_corr": 0.48585,
+        "max_mutual_info": 0.14519,
+        "best_single_auc": 0.78114,
+        "best_stump": 0.74541,
+        "linear_accuracy": 0.78362,
+        "linear_minus_forest": -0.05296,
+        "linear_minus_boosting": -0.05784,
+        "family_spread": -0.05784,
+        "importance_concentration": 0.23238
+      },
+      "seconds": 21.9
+    },
+    {
+      "dataset": "ionosphere",
+      "n": 351,
+      "p": 33,
+      "circular": {
+        "max_abs_corr": 0.56224,
+        "max_mutual_info": 0.30086,
+        "best_single_auc": 0.81741,
+        "best_stump": 0.53855,
+        "linear_accuracy": 0.87751,
+        "linear_minus_forest": 0.04539,
+        "linear_minus_boosting": 0.04833,
+        "family_spread": 0.04539,
+        "importance_concentration": 0.3288
+      },
+      "honest": {
+        "max_abs_corr": 0.46561,
+        "max_mutual_info": 0.33074,
+        "best_single_auc": 0.5,
+        "best_stump": 0.82612,
+        "linear_accuracy": 0.88592,
+        "linear_minus_forest": -0.04853,
+        "linear_minus_boosting": -0.05706,
+        "family_spread": -0.05706,
+        "importance_concentration": 0.45973
+      },
+      "seconds": 37.1
+    },
+    {
+      "dataset": "waveform",
+      "n": 2500,
+      "p": 40,
+      "circular": {
+        "max_abs_corr": 0.42861,
+        "max_mutual_info": 0.10269,
+        "best_single_auc": 0.73213,
+        "best_stump": 0.4732,
+        "linear_accuracy": 0.974,
+        "linear_minus_forest": 0.2072,
+        "linear_minus_boosting": 0.1408,
+        "family_spread": 0.1408,
+        "importance_concentration": 0.40215
+      },
+      "honest": {
+        "max_abs_corr": 0.55237,
+        "max_mutual_info": 0.27041,
+        "best_single_auc": 0.88263,
+        "best_stump": 0.5652,
+        "linear_accuracy": 0.8592,
+        "linear_minus_forest": 0.0172,
+        "linear_minus_boosting": 0.0208,
+        "family_spread": 0.0172,
+        "importance_concentration": 0.35375
+      },
+      "seconds": 176.2
+    },
+    {
+      "dataset": "mfeat-karhunen",
+      "n": 2000,
+      "p": 64,
+      "circular": {
+        "max_abs_corr": 0.47837,
+        "max_mutual_info": 0.1361,
+        "best_single_auc": 0.76116,
+        "best_stump": 0.5015,
+        "linear_accuracy": 0.9535,
+        "linear_minus_forest": 0.191,
+        "linear_minus_boosting": 0.1305,
+        "family_spread": 0.1305,
+        "importance_concentration": 0.29346
+      },
+      "honest": {
+        "max_abs_corr": 0.27975,
+        "max_mutual_info": 0.70667,
+        "best_single_auc": 0.72446,
+        "best_stump": 0.196,
+        "linear_accuracy": 0.9465,
+        "linear_minus_forest": -0.015,
+        "linear_minus_boosting": -0.014,
+        "family_spread": -0.015,
+        "importance_concentration": 0.28894
+      },
+      "seconds": 279.2
+    },
+    {
+      "dataset": "mfeat-zernike",
+      "n": 2000,
+      "p": 47,
+      "circular": {
+        "max_abs_corr": 0.64972,
+        "max_mutual_info": 0.31894,
+        "best_single_auc": 0.85193,
+        "best_stump": 0.551,
+        "linear_accuracy": 0.9675,
+        "linear_minus_forest": 0.13,
+        "linear_minus_boosting": 0.091,
+        "family_spread": 0.091,
+        "importance_concentration": 0.31331
+      },
+      "honest": {
+        "max_abs_corr": 0.25394,
+        "max_mutual_info": 0.54156,
+        "best_single_auc": 0.62687,
+        "best_stump": 0.195,
+        "linear_accuracy": 0.8265,
+        "linear_minus_forest": 0.0445,
+        "linear_minus_boosting": 0.044,
+        "family_spread": 0.044,
+        "importance_concentration": 0.22358
+      },
+      "seconds": 324.1
+    },
+    {
+      "dataset": "mfeat-morphological",
+      "n": 2000,
+      "p": 6,
+      "circular": {
+        "max_abs_corr": 0.70311,
+        "max_mutual_info": 0.5994,
+        "best_single_auc": 0.91811,
+        "best_stump": 0.602,
+        "linear_accuracy": 0.973,
+        "linear_minus_forest": 0.0025,
+        "linear_minus_boosting": 0.005,
+        "family_spread": 0.0025,
+        "importance_concentration": 0.94249
+      },
+      "honest": {
+        "max_abs_corr": 0.37645,
+        "max_mutual_info": 1.17951,
+        "best_single_auc": 0.65358,
+        "best_stump": 0.199,
+        "linear_accuracy": 0.743,
+        "linear_minus_forest": 0.028,
+        "linear_minus_boosting": 0.05,
+        "family_spread": 0.028,
+        "importance_concentration": 0.90209
+      },
+      "seconds": 339.7
+    },
+    {
+      "dataset": "mfeat-factors",
+      "n": 2000,
+      "p": 216,
+      "circular": {
+        "max_abs_corr": 0.81522,
+        "max_mutual_info": 0.50667,
+        "best_single_auc": 0.95402,
+        "best_stump": 0.6275,
+        "linear_accuracy": 0.9375,
+        "linear_minus_forest": 0.063,
+        "linear_minus_boosting": 0.0325,
+        "family_spread": 0.0325,
+        "importance_concentration": 0.16689
+      },
+      "honest": {
+        "max_abs_corr": 0.35425,
+        "max_mutual_info": 0.91757,
+        "best_single_auc": 0.76471,
+        "best_stump": 0.197,
+        "linear_accuracy": 0.9765,
+        "linear_minus_forest": 0.0115,
+        "linear_minus_boosting": 0.011,
+        "family_spread": 0.011,
+        "importance_concentration": 0.09865
+      },
+      "seconds": 268.4
+    },
+    {
+      "dataset": "pendigits",
+      "n": 2500,
+      "p": 16,
+      "circular": {
+        "max_abs_corr": 0.60651,
+        "max_mutual_info": 0.24818,
+        "best_single_auc": 0.81622,
+        "best_stump": 0.5724,
+        "linear_accuracy": 0.97,
+        "linear_minus_forest": 0.088,
+        "linear_minus_boosting": 0.0664,
+        "family_spread": 0.0664,
+        "importance_concentration": 0.49305
+      },
+      "honest": {
+        "max_abs_corr": 0.28034,
+        "max_mutual_info": 0.85669,
+        "best_single_auc": 0.7142,
+        "best_stump": 0.2256,
+        "linear_accuracy": 0.9384,
+        "linear_minus_forest": -0.0428,
+        "linear_minus_boosting": -0.0376,
+        "family_spread": -0.0428,
+        "importance_concentration": 0.4286
+      },
+      "seconds": 273.4
+    },
+    {
+      "dataset": "letter",
+      "n": 2500,
+      "p": 16,
+      "circular": {
+        "max_abs_corr": 0.50266,
+        "max_mutual_info": 0.18292,
+        "best_single_auc": 0.77765,
+        "best_stump": 0.4984,
+        "linear_accuracy": 0.9808,
+        "linear_minus_forest": 0.102,
+        "linear_minus_boosting": 0.0792,
+        "family_spread": 0.0792,
+        "importance_concentration": 0.58451
+      },
+      "honest": {
+        "max_abs_corr": 0.34921,
+        "max_mutual_info": 0.61467,
+        "best_single_auc": 0.70355,
+        "best_stump": 0.0796,
+        "linear_accuracy": 0.7212,
+        "linear_minus_forest": -0.1488,
+        "linear_minus_boosting": -0.1336,
+        "family_spread": -0.1488,
+        "importance_concentration": 0.45326
+      },
+      "seconds": 669.6
+    },
+    {
+      "dataset": "wine-quality-red",
+      "n": 1599,
+      "p": 11,
+      "circular": {
+        "max_abs_corr": 0.58382,
+        "max_mutual_info": 0.25247,
+        "best_single_auc": 0.81707,
+        "best_stump": 0.56034,
+        "linear_accuracy": 0.97561,
+        "linear_minus_forest": 0.1032,
+        "linear_minus_boosting": 0.08006,
+        "family_spread": 0.08006,
+        "importance_concentration": 0.66919
+      },
+      "honest": {
+        "max_abs_corr": 0.47853,
+        "max_mutual_info": 0.18296,
+        "best_single_auc": 0.82249,
+        "best_stump": 0.54722,
+        "linear_accuracy": 0.59974,
+        "linear_minus_forest": -0.09381,
+        "linear_minus_boosting": -0.08632,
+        "family_spread": -0.09381,
+        "importance_concentration": 0.55488
+      },
+      "seconds": 234.9
+    },
+    {
+      "dataset": "kc2",
+      "n": 522,
+      "p": 21,
+      "circular": {
+        "max_abs_corr": 0.92445,
+        "max_mutual_info": 0.87312,
+        "best_single_auc": 0.98991,
+        "best_stump": 0.66474,
+        "linear_accuracy": 0.95013,
+        "linear_minus_forest": -0.00766,
+        "linear_minus_boosting": -0.01337,
+        "family_spread": -0.01337,
+        "importance_concentration": 0.59208
+      },
+      "honest": {
+        "max_abs_corr": 0.49563,
+        "max_mutual_info": 0.15599,
+        "best_single_auc": 0.85324,
+        "best_stump": 0.85436,
+        "linear_accuracy": 0.83529,
+        "linear_minus_forest": 5e-05,
+        "linear_minus_boosting": 0.00767,
+        "family_spread": 5e-05,
+        "importance_concentration": 0.38859
+      },
+      "seconds": 46.2
+    },
+    {
+      "dataset": "pc1",
+      "n": 1109,
+      "p": 21,
+      "circular": {
+        "max_abs_corr": 0.89049,
+        "max_mutual_info": 0.72194,
+        "best_single_auc": 0.96813,
+        "best_stump": 0.65286,
+        "linear_accuracy": 0.96031,
+        "linear_minus_forest": 0.02433,
+        "linear_minus_boosting": 0.0036,
+        "family_spread": 0.0036,
+        "importance_concentration": 0.54259
+      },
+      "honest": {
+        "max_abs_corr": 0.22651,
+        "max_mutual_info": 0.05663,
+        "best_single_auc": 0.75511,
+        "best_stump": 0.93508,
+        "linear_accuracy": 0.92966,
+        "linear_minus_forest": -0.00723,
+        "linear_minus_boosting": 0.0009,
+        "family_spread": -0.00723,
+        "importance_concentration": 0.35131
+      },
+      "seconds": 94.9
+    },
+    {
+      "dataset": "pc4",
+      "n": 1458,
+      "p": 37,
+      "circular": {
+        "max_abs_corr": 0.49364,
+        "max_mutual_info": 0.27141,
+        "best_single_auc": 0.77017,
+        "best_stump": 0.50344,
+        "linear_accuracy": 0.96502,
+        "linear_minus_forest": 0.09192,
+        "linear_minus_boosting": 0.06175,
+        "family_spread": 0.06175,
+        "importance_concentration": 0.36579
+      },
+      "honest": {
+        "max_abs_corr": 0.47578,
+        "max_mutual_info": 0.13141,
+        "best_single_auc": 0.86778,
+        "best_stump": 0.87792,
+        "linear_accuracy": 0.91221,
+        "linear_minus_forest": 0.00892,
+        "linear_minus_boosting": -0.00343,
+        "family_spread": -0.00343,
+        "importance_concentration": 0.35686
+      },
+      "seconds": 110.7
+    },
+    {
+      "dataset": "jm1",
+      "n": 2500,
+      "p": 21,
+      "circular": {
+        "max_abs_corr": 0.83618,
+        "max_mutual_info": 0.68586,
+        "best_single_auc": 0.94733,
+        "best_stump": 0.6376,
+        "linear_accuracy": 0.9636,
+        "linear_minus_forest": 0.01,
+        "linear_minus_boosting": -0.0068,
+        "family_spread": -0.0068,
+        "importance_concentration": 0.50032
+      },
+      "honest": {
+        "max_abs_corr": 0.27254,
+        "max_mutual_info": 0.0435,
+        "best_single_auc": 0.69795,
+        "best_stump": 0.8068,
+        "linear_accuracy": 0.8084,
+        "linear_minus_forest": 0.0104,
+        "linear_minus_boosting": 0.0048,
+        "family_spread": 0.0048,
+        "importance_concentration": 0.34004
+      },
+      "seconds": 109.5
+    },
+    {
+      "dataset": "climate",
+      "n": 540,
+      "p": 20,
+      "circular": {
+        "max_abs_corr": 0.4467,
+        "max_mutual_info": 0.11258,
+        "best_single_auc": 0.74951,
+        "best_stump": 0.48333,
+        "linear_accuracy": 0.92963,
+        "linear_minus_forest": 0.16852,
+        "linear_minus_boosting": 0.15741,
+        "family_spread": 0.15741,
+        "importance_concentration": 0.54311
+      },
+      "honest": {
+        "max_abs_corr": 0.30227,
+        "max_mutual_info": 0.05543,
+        "best_single_auc": 0.5,
+        "best_stump": 0.91481,
+        "linear_accuracy": 0.90185,
+        "linear_minus_forest": -0.01296,
+        "linear_minus_boosting": -0.00185,
+        "family_spread": -0.01296,
+        "importance_concentration": 0.43541
+      },
+      "seconds": 54.3
+    },
+    {
+      "dataset": "steel-plates",
+      "n": 1941,
+      "p": 33,
+      "circular": {
+        "max_abs_corr": 0.54103,
+        "max_mutual_info": 0.22508,
+        "best_single_auc": 0.72488,
+        "best_stump": 0.5461,
+        "linear_accuracy": 0.9593,
+        "linear_minus_forest": 0.05616,
+        "linear_minus_boosting": 0.03452,
+        "family_spread": 0.03452,
+        "importance_concentration": 0.42164
+      },
+      "honest": {
+        "max_abs_corr": 0.37234,
+        "max_mutual_info": 0.10703,
+        "best_single_auc": 0.65852,
+        "best_stump": 0.70015,
+        "linear_accuracy": 0.99897,
+        "linear_minus_forest": 0.00618,
+        "linear_minus_boosting": -0.00103,
+        "family_spread": -0.00103,
+        "importance_concentration": 0.46985
+      },
+      "seconds": 94.3
+    },
+    {
+      "dataset": "qsar-biodeg",
+      "n": 1055,
+      "p": 41,
+      "circular": {
+        "max_abs_corr": 0.62978,
+        "max_mutual_info": 0.29484,
+        "best_single_auc": 0.82025,
+        "best_stump": 0.53934,
+        "linear_accuracy": 0.92701,
+        "linear_minus_forest": 0.03507,
+        "linear_minus_boosting": -0.00664,
+        "family_spread": -0.00664,
+        "importance_concentration": 0.39554
+      },
+      "honest": {
+        "max_abs_corr": 0.48923,
+        "max_mutual_info": 0.17878,
+        "best_single_auc": 0.79868,
+        "best_stump": 0.74502,
+        "linear_accuracy": 0.87014,
+        "linear_minus_forest": 0.00284,
+        "linear_minus_boosting": -0.00664,
+        "family_spread": -0.00664,
+        "importance_concentration": 0.33611
+      },
+      "seconds": 99.8
+    },
+    {
+      "dataset": "wdbc",
+      "n": 569,
+      "p": 30,
+      "circular": {
+        "max_abs_corr": 0.80942,
+        "max_mutual_info": 0.53552,
+        "best_single_auc": 0.96514,
+        "best_stump": 0.62562,
+        "linear_accuracy": 0.93849,
+        "linear_minus_forest": 0.08255,
+        "linear_minus_boosting": 0.06497,
+        "family_spread": 0.06497,
+        "importance_concentration": 0.39037
+      },
+      "honest": {
+        "max_abs_corr": 0.79632,
+        "max_mutual_info": 0.47184,
+        "best_single_auc": 0.97545,
+        "best_stump": 0.92267,
+        "linear_accuracy": 0.97367,
+        "linear_minus_forest": 0.0211,
+        "linear_minus_boosting": 0.00705,
+        "family_spread": 0.00705,
+        "importance_concentration": 0.56897
+      },
+      "seconds": 59.2
+    },
+    {
+      "dataset": "churn",
+      "n": 2500,
+      "p": 16,
+      "circular": {
+        "max_abs_corr": 0.40976,
+        "max_mutual_info": 0.09532,
+        "best_single_auc": 0.71972,
+        "best_stump": 0.472,
+        "linear_accuracy": 0.9868,
+        "linear_minus_forest": 0.1412,
+        "linear_minus_boosting": 0.1148,
+        "family_spread": 0.1148,
+        "importance_concentration": 0.50341
+      },
+      "honest": {
+        "max_abs_corr": 0.18493,
+        "max_mutual_info": 0.06001,
+        "best_single_auc": 0.6533,
+        "best_stump": 0.8696,
+        "linear_accuracy": 0.8696,
+        "linear_minus_forest": -0.0288,
+        "linear_minus_boosting": -0.0292,
+        "family_spread": -0.0292,
+        "importance_concentration": 0.47351
+      },
+      "seconds": 117.3
+    },
+    {
+      "dataset": "cardiotocography",
+      "n": 2126,
+      "p": 35,
+      "circular": {
+        "max_abs_corr": 0.55313,
+        "max_mutual_info": 0.18793,
+        "best_single_auc": 0.76642,
+        "best_stump": 0.54986,
+        "linear_accuracy": 0.96378,
+        "linear_minus_forest": 0.06539,
+        "linear_minus_boosting": 0.0381,
+        "family_spread": 0.0381,
+        "importance_concentration": 0.4335
+      },
+      "honest": {
+        "max_abs_corr": 0.67747,
+        "max_mutual_info": 0.63747,
+        "best_single_auc": 0.84526,
+        "best_stump": 0.45297,
+        "linear_accuracy": 1.0,
+        "linear_minus_forest": 0.0,
+        "linear_minus_boosting": 0.0,
+        "family_spread": 0.0,
+        "importance_concentration": 0.52331
+      },
+      "seconds": 147.6
+    },
+    {
+      "dataset": "eeg-eye-state",
+      "n": 2500,
+      "p": 14,
+      "circular": {
+        "max_abs_corr": 0.75893,
+        "max_mutual_info": 0.40128,
+        "best_single_auc": 0.89719,
+        "best_stump": 0.5996,
+        "linear_accuracy": 0.9808,
+        "linear_minus_forest": 0.0672,
+        "linear_minus_boosting": 0.0568,
+        "family_spread": 0.0568,
+        "importance_concentration": 0.66619
+      },
+      "honest": {
+        "max_abs_corr": 0.18325,
+        "max_mutual_info": 0.04299,
+        "best_single_auc": 0.60612,
+        "best_stump": 0.6036,
+        "linear_accuracy": 0.6384,
+        "linear_minus_forest": -0.214,
+        "linear_minus_boosting": -0.2152,
+        "family_spread": -0.2152,
+        "importance_concentration": 0.4657
+      },
+      "seconds": 68.6
+    },
+    {
+      "dataset": "madelon",
+      "n": 2500,
+      "p": 400,
+      "circular": {
+        "max_abs_corr": 0.4132,
+        "max_mutual_info": 0.09292,
+        "best_single_auc": 0.72922,
+        "best_stump": 0.48,
+        "linear_accuracy": 0.8148,
+        "linear_minus_forest": 0.1124,
+        "linear_minus_boosting": -0.0016,
+        "family_spread": -0.0016,
+        "importance_concentration": 0.16149
+      },
+      "honest": {
+        "max_abs_corr": 0.24014,
+        "max_mutual_info": 0.03144,
+        "best_single_auc": 0.63864,
+        "best_stump": 0.6252,
+        "linear_accuracy": 0.5452,
+        "linear_minus_forest": -0.1264,
+        "linear_minus_boosting": -0.2492,
+        "family_spread": -0.2492,
+        "importance_concentration": 0.08373
+      },
+      "seconds": 87.7
+    },
+    {
+      "dataset": "scene",
+      "n": 2407,
+      "p": 294,
+      "circular": {
+        "max_abs_corr": 0.66893,
+        "max_mutual_info": 0.33926,
+        "best_single_auc": 0.88225,
+        "best_stump": 0.57042,
+        "linear_accuracy": 0.8737,
+        "linear_minus_forest": 0.08351,
+        "linear_minus_boosting": -0.02036,
+        "family_spread": -0.02036,
+        "importance_concentration": 0.15796
+      },
+      "honest": {
+        "max_abs_corr": 0.31065,
+        "max_mutual_info": 0.07632,
+        "best_single_auc": 0.73389,
+        "best_stump": 0.82094,
+        "linear_accuracy": 0.85418,
+        "linear_minus_forest": -0.02783,
+        "linear_minus_boosting": -0.04819,
+        "family_spread": -0.04819,
+        "importance_concentration": 0.0663
+      },
+      "seconds": 81.2
+    },
+    {
+      "dataset": "musk",
+      "n": 2500,
+      "p": 166,
+      "circular": {
+        "max_abs_corr": 0.70188,
+        "max_mutual_info": 0.41321,
+        "best_single_auc": 0.85722,
+        "best_stump": 0.5852,
+        "linear_accuracy": 0.9572,
+        "linear_minus_forest": 0.0212,
+        "linear_minus_boosting": 0.014,
+        "family_spread": 0.014,
+        "importance_concentration": 0.15073
+      },
+      "honest": {
+        "max_abs_corr": 0.34215,
+        "max_mutual_info": 0.18439,
+        "best_single_auc": 0.77127,
+        "best_stump": 0.8628,
+        "linear_accuracy": 0.944,
+        "linear_minus_forest": -0.0144,
+        "linear_minus_boosting": -0.0284,
+        "family_spread": -0.0284,
+        "importance_concentration": 0.14079
+      },
+      "seconds": 73.6
+    },
+    {
+      "dataset": "hill-valley",
+      "n": 1212,
+      "p": 100,
+      "circular": {
+        "max_abs_corr": 0.94276,
+        "max_mutual_info": 1.09125,
+        "best_single_auc": 1.0,
+        "best_stump": 0.66584,
+        "linear_accuracy": 0.88616,
+        "linear_minus_forest": -0.10642,
+        "linear_minus_boosting": -0.10229,
+        "family_spread": -0.10642,
+        "importance_concentration": 0.20328
+      },
+      "honest": {
+        "max_abs_corr": 0.0639,
+        "max_mutual_info": 0.02941,
+        "best_single_auc": 0.53689,
+        "best_stump": 0.51815,
+        "linear_accuracy": 0.69557,
+        "linear_minus_forest": 0.12958,
+        "linear_minus_boosting": 0.12212,
+        "family_spread": 0.12212,
+        "importance_concentration": 0.07769
+      },
+      "seconds": 36.7
+    },
+    {
+      "dataset": "ozone",
+      "n": 2500,
+      "p": 72,
+      "circular": {
+        "max_abs_corr": 0.76805,
+        "max_mutual_info": 0.43162,
+        "best_single_auc": 0.87663,
+        "best_stump": 0.6052,
+        "linear_accuracy": 0.9632,
+        "linear_minus_forest": 0.1096,
+        "linear_minus_boosting": 0.0576,
+        "family_spread": 0.0576,
+        "importance_concentration": 0.26839
+      },
+      "honest": {
+        "max_abs_corr": 0.26776,
+        "max_mutual_info": 0.0502,
+        "best_single_auc": 0.81667,
+        "best_stump": 0.9364,
+        "linear_accuracy": 0.9404,
+        "linear_minus_forest": -0.0028,
+        "linear_minus_boosting": -0.0004,
+        "family_spread": -0.0028,
+        "importance_concentration": 0.12375
+      },
+      "seconds": 68.9
+    },
+    {
+      "dataset": "mammography",
+      "n": 2500,
+      "p": 6,
+      "circular": {
+        "max_abs_corr": 0.79998,
+        "max_mutual_info": 0.55899,
+        "best_single_auc": 0.92402,
+        "best_stump": 0.6584,
+        "linear_accuracy": 0.9816,
+        "linear_minus_forest": 0.0224,
+        "linear_minus_boosting": 0.0244,
+        "family_spread": 0.0224,
+        "importance_concentration": 0.90038
+      },
+      "honest": {
+        "max_abs_corr": 0.23067,
+        "max_mutual_info": 0.03614,
+        "best_single_auc": 0.8569,
+        "best_stump": 0.982,
+        "linear_accuracy": 0.9812,
+        "linear_minus_forest": -0.0036,
+        "linear_minus_boosting": -0.0024,
+        "family_spread": -0.0036,
+        "importance_concentration": 0.89991
+      },
+      "seconds": 63.1
+    },
+    {
+      "dataset": "wall-robot",
+      "n": 2500,
+      "p": 24,
+      "circular": {
+        "max_abs_corr": 0.38177,
+        "max_mutual_info": 0.2252,
+        "best_single_auc": 0.72475,
+        "best_stump": 0.5012,
+        "linear_accuracy": 0.9644,
+        "linear_minus_forest": 0.0396,
+        "linear_minus_boosting": -0.0016,
+        "family_spread": -0.0016,
+        "importance_concentration": 0.45874
+      },
+      "honest": {
+        "max_abs_corr": 0.24829,
+        "max_mutual_info": 0.57746,
+        "best_single_auc": 0.67382,
+        "best_stump": 0.6968,
+        "linear_accuracy": 0.712,
+        "linear_minus_forest": -0.2776,
+        "linear_minus_boosting": -0.2856,
+        "family_spread": -0.2856,
+        "importance_concentration": 0.62957
+      },
+      "seconds": 91.4
+    },
+    {
+      "dataset": "yeast",
+      "n": 1484,
+      "p": 8,
+      "circular": {
+        "max_abs_corr": 0.51419,
+        "max_mutual_info": 0.18361,
+        "best_single_auc": 0.78655,
+        "best_stump": 0.50875,
+        "linear_accuracy": 0.9791,
+        "linear_minus_forest": 0.09365,
+        "linear_minus_boosting": 0.08086,
+        "family_spread": 0.08086,
+        "importance_concentration": 0.91123
+      },
+      "honest": {
+        "max_abs_corr": 0.22966,
+        "max_mutual_info": 0.33029,
+        "best_single_auc": 0.63609,
+        "best_stump": 0.40701,
+        "linear_accuracy": 0.58762,
+        "linear_minus_forest": -0.03371,
+        "linear_minus_boosting": 0.00338,
+        "family_spread": -0.03371,
+        "importance_concentration": 0.87564
+      },
+      "seconds": 188.8
+    },
+    {
+      "dataset": "gina",
+      "n": 2500,
+      "p": 400,
+      "circular": {
+        "max_abs_corr": 0.66484,
+        "max_mutual_info": 0.36058,
+        "best_single_auc": 0.90202,
+        "best_stump": 0.6252,
+        "linear_accuracy": 0.8756,
+        "linear_minus_forest": -0.0176,
+        "linear_minus_boosting": -0.1032,
+        "family_spread": -0.1032,
+        "importance_concentration": 0.30375
+      },
+      "honest": {
+        "max_abs_corr": 0.48692,
+        "max_mutual_info": 0.14304,
+        "best_single_auc": 0.74615,
+        "best_stump": 0.728,
+        "linear_accuracy": 0.814,
+        "linear_minus_forest": -0.0952,
+        "linear_minus_boosting": -0.13,
+        "family_spread": -0.13,
+        "importance_concentration": 0.14795
+      },
+      "seconds": 79.8
+    },
+    {
+      "dataset": "sylvine",
+      "n": 2500,
+      "p": 20,
+      "circular": {
+        "max_abs_corr": 0.4618,
+        "max_mutual_info": 0.13024,
+        "best_single_auc": 0.74883,
+        "best_stump": 0.4756,
+        "linear_accuracy": 0.9808,
+        "linear_minus_forest": 0.1464,
+        "linear_minus_boosting": 0.1108,
+        "family_spread": 0.1108,
+        "importance_concentration": 0.56108
+      },
+      "honest": {
+        "max_abs_corr": 0.79641,
+        "max_mutual_info": 0.46345,
+        "best_single_auc": 0.95985,
+        "best_stump": 0.904,
+        "linear_accuracy": 0.9056,
+        "linear_minus_forest": -0.0204,
+        "linear_minus_boosting": -0.0292,
+        "family_spread": -0.0292,
+        "importance_concentration": 0.77864
+      },
+      "seconds": 67.8
+    },
+    {
+      "dataset": "philippine",
+      "n": 2500,
+      "p": 308,
+      "circular": {
+        "max_abs_corr": 0.42448,
+        "max_mutual_info": 0.09414,
+        "best_single_auc": 0.71376,
+        "best_stump": 0.4588,
+        "linear_accuracy": 0.9004,
+        "linear_minus_forest": 0.2128,
+        "linear_minus_boosting": 0.0708,
+        "family_spread": 0.0708,
+        "importance_concentration": 0.17365
+      },
+      "honest": {
+        "max_abs_corr": 0.46829,
+        "max_mutual_info": 0.21182,
+        "best_single_auc": 0.5,
+        "best_stump": 0.7336,
+        "linear_accuracy": 0.7092,
+        "linear_minus_forest": -0.0224,
+        "linear_minus_boosting": -0.0224,
+        "family_spread": -0.0224,
+        "importance_concentration": 0.08686
+      },
+      "seconds": 87.7
+    },
+    {
+      "dataset": "nomao",
+      "n": 2500,
+      "p": 89,
+      "circular": {
+        "max_abs_corr": 0.68734,
+        "max_mutual_info": 0.39855,
+        "best_single_auc": 0.86194,
+        "best_stump": 0.4324,
+        "linear_accuracy": 0.9524,
+        "linear_minus_forest": 0.0032,
+        "linear_minus_boosting": 0.008,
+        "family_spread": 0.0032,
+        "importance_concentration": 0.47943
+      },
+      "honest": {
+        "max_abs_corr": 0.66158,
+        "max_mutual_info": 0.25259,
+        "best_single_auc": 0.5,
+        "best_stump": 0.86,
+        "linear_accuracy": 0.9368,
+        "linear_minus_forest": -0.0116,
+        "linear_minus_boosting": -0.0152,
+        "family_spread": -0.0152,
+        "importance_concentration": 0.37122
+      },
+      "seconds": 69.0
+    },
+    {
+      "dataset": "vowel",
+      "n": 990,
+      "p": 10,
+      "circular": {
+        "max_abs_corr": 0.63392,
+        "max_mutual_info": 0.28842,
+        "best_single_auc": 0.88302,
+        "best_stump": 0.52626,
+        "linear_accuracy": 0.95354,
+        "linear_minus_forest": 0.05455,
+        "linear_minus_boosting": 0.06364,
+        "family_spread": 0.05455,
+        "importance_concentration": 0.66287
+      },
+      "honest": {
+        "max_abs_corr": 0.54724,
+        "max_mutual_info": 0.77898,
+        "best_single_auc": 0.69302,
+        "best_stump": 0.17576,
+        "linear_accuracy": 0.66162,
+        "linear_minus_forest": -0.29495,
+        "linear_minus_boosting": -0.27475,
+        "family_spread": -0.29495,
+        "importance_concentration": 0.65919
+      },
+      "seconds": 153.5
+    },
+    {
+      "dataset": "abalone",
+      "n": 2500,
+      "p": 7,
+      "circular": {
+        "max_abs_corr": 0.93706,
+        "max_mutual_info": 0.96522,
+        "best_single_auc": 0.99645,
+        "best_stump": 0.6556,
+        "linear_accuracy": 0.9888,
+        "linear_minus_forest": 0.0184,
+        "linear_minus_boosting": 0.014,
+        "family_spread": 0.014,
+        "importance_concentration": 0.91788
+      },
+      "honest": {
+        "max_abs_corr": 0.34092,
+        "max_mutual_info": 0.43863,
+        "best_single_auc": 0.84071,
+        "best_stump": 0.2084,
+        "linear_accuracy": 0.2832,
+        "linear_minus_forest": 0.0464,
+        "linear_minus_boosting": 0.0924,
+        "family_spread": 0.0464,
+        "importance_concentration": 0.77104
+      },
+      "seconds": 300.8
+    },
+    {
+      "dataset": "page-blocks",
+      "n": 2500,
+      "p": 10,
+      "circular": {
+        "max_abs_corr": 0.71193,
+        "max_mutual_info": 0.37783,
+        "best_single_auc": 0.8906,
+        "best_stump": 0.5884,
+        "linear_accuracy": 0.9704,
+        "linear_minus_forest": 0.0344,
+        "linear_minus_boosting": 0.032,
+        "family_spread": 0.032,
+        "importance_concentration": 0.8191
+      },
+      "honest": {
+        "max_abs_corr": 0.42008,
+        "max_mutual_info": 0.21998,
+        "best_single_auc": 0.90098,
+        "best_stump": 0.9284,
+        "linear_accuracy": 0.9532,
+        "linear_minus_forest": -0.0184,
+        "linear_minus_boosting": -0.0172,
+        "family_spread": -0.0184,
+        "importance_concentration": 0.76685
+      },
+      "seconds": 108.1
+    },
+    {
+      "dataset": "optdigits-2",
+      "n": 2500,
+      "p": 62,
+      "circular": {
+        "max_abs_corr": 0.5032,
+        "max_mutual_info": 0.28598,
+        "best_single_auc": 0.72201,
+        "best_stump": 0.5752,
+        "linear_accuracy": 0.94,
+        "linear_minus_forest": 0.0616,
+        "linear_minus_boosting": -0.0216,
+        "family_spread": -0.0216,
+        "importance_concentration": 0.39462
+      },
+      "honest": {
+        "max_abs_corr": 0.3735,
+        "max_mutual_info": 0.07837,
+        "best_single_auc": 0.855,
+        "best_stump": 0.8992,
+        "linear_accuracy": 0.99,
+        "linear_minus_forest": 0.0056,
+        "linear_minus_boosting": 0.0008,
+        "family_spread": 0.0008,
+        "importance_concentration": 0.36648
+      },
+      "seconds": 68.1
+    },
+    {
+      "dataset": "texture",
+      "n": 2500,
+      "p": 40,
+      "circular": {
+        "max_abs_corr": 0.89643,
+        "max_mutual_info": 0.75804,
+        "best_single_auc": 0.98067,
+        "best_stump": 0.6536,
+        "linear_accuracy": 0.9852,
+        "linear_minus_forest": 0.0152,
+        "linear_minus_boosting": 0.0156,
+        "family_spread": 0.0152,
+        "importance_concentration": 0.33263
+      },
+      "honest": {
+        "max_abs_corr": 0.55587,
+        "max_mutual_info": 1.12225,
+        "best_single_auc": 0.86844,
+        "best_stump": 0.1844,
+        "linear_accuracy": 0.9908,
+        "linear_minus_forest": 0.03,
+        "linear_minus_boosting": 0.018,
+        "family_spread": 0.018,
+        "importance_concentration": 0.30805
+      },
+      "seconds": 155.3
+    },
+    {
+      "dataset": "robot-nav",
+      "n": 2500,
+      "p": 4,
+      "circular": {
+        "max_abs_corr": 0.46639,
+        "max_mutual_info": 0.28729,
+        "best_single_auc": 0.75212,
+        "best_stump": 0.5132,
+        "linear_accuracy": 0.9704,
+        "linear_minus_forest": -0.0008,
+        "linear_minus_boosting": -0.0044,
+        "family_spread": -0.0044,
+        "importance_concentration": 1.0
+      },
+      "honest": {
+        "max_abs_corr": 0.29077,
+        "max_mutual_info": 0.78948,
+        "best_single_auc": 0.79606,
+        "best_stump": 0.7868,
+        "linear_accuracy": 0.9336,
+        "linear_minus_forest": -0.066,
+        "linear_minus_boosting": -0.066,
+        "family_spread": -0.066,
+        "importance_concentration": 1.0
+      },
+      "seconds": 33.5
+    },
+    {
+      "dataset": "first-order",
+      "n": 2500,
+      "p": 51,
+      "circular": {
+        "max_abs_corr": 0.77661,
+        "max_mutual_info": 0.58354,
+        "best_single_auc": 0.90225,
+        "best_stump": 0.6264,
+        "linear_accuracy": 0.9668,
+        "linear_minus_forest": 0.0208,
+        "linear_minus_boosting": 0.0068,
+        "family_spread": 0.0068,
+        "importance_concentration": 0.30276
+      },
+      "honest": {
+        "max_abs_corr": 0.21509,
+        "max_mutual_info": 0.23742,
+        "best_single_auc": 0.62123,
+        "best_stump": 0.4296,
+        "linear_accuracy": 0.4544,
+        "linear_minus_forest": -0.09,
+        "linear_minus_boosting": -0.0928,
+        "family_spread": -0.0928,
+        "importance_concentration": 0.17804
+      },
+      "seconds": 50.0
+    },
+    {
+      "dataset": "gas-drift",
+      "n": 2500,
+      "p": 128,
+      "circular": {
+        "max_abs_corr": 0.84754,
+        "max_mutual_info": 0.64755,
+        "best_single_auc": 0.94785,
+        "best_stump": 0.618,
+        "linear_accuracy": 0.9524,
+        "linear_minus_forest": 0.0104,
+        "linear_minus_boosting": 0.0076,
+        "family_spread": 0.0076,
+        "importance_concentration": 0.24454
+      },
+      "honest": {
+        "max_abs_corr": 0.51777,
+        "max_mutual_info": 0.68236,
+        "best_single_auc": 0.82191,
+        "best_stump": 0.3584,
+        "linear_accuracy": 0.9804,
+        "linear_minus_forest": 0.002,
+        "linear_minus_boosting": -0.0004,
+        "family_spread": -0.0004,
+        "importance_concentration": 0.14436
+      },
+      "seconds": 124.2
+    },
+    {
+      "dataset": "har",
+      "n": 2500,
+      "p": 400,
+      "circular": {
+        "max_abs_corr": 0.75402,
+        "max_mutual_info": 0.42578,
+        "best_single_auc": 0.93804,
+        "best_stump": 0.6348,
+        "linear_accuracy": 0.9164,
+        "linear_minus_forest": 0.0388,
+        "linear_minus_boosting": -0.008,
+        "family_spread": -0.008,
+        "importance_concentration": 0.18689
+      },
+      "honest": {
+        "max_abs_corr": 0.77426,
+        "max_mutual_info": 0.80415,
+        "best_single_auc": 0.87693,
+        "best_stump": 0.3688,
+        "linear_accuracy": 0.966,
+        "linear_minus_forest": 0.0156,
+        "linear_minus_boosting": -0.0036,
+        "family_spread": -0.0036,
+        "importance_concentration": 0.16352
+      },
+      "seconds": 152.3
+    },
+    {
+      "dataset": "isolet",
+      "n": 2500,
+      "p": 400,
+      "circular": {
+        "max_abs_corr": 0.70705,
+        "max_mutual_info": 0.34073,
+        "best_single_auc": 0.89941,
+        "best_stump": 0.602,
+        "linear_accuracy": 0.8868,
+        "linear_minus_forest": 0.076,
+        "linear_minus_boosting": 0.004,
+        "family_spread": 0.004,
+        "importance_concentration": 0.12659
+      },
+      "honest": {
+        "max_abs_corr": 0.3674,
+        "max_mutual_info": 0.78379,
+        "best_single_auc": 0.6924,
+        "best_stump": 0.0916,
+        "linear_accuracy": 0.8884,
+        "linear_minus_forest": 0.0072,
+        "linear_minus_boosting": 0.0008,
+        "family_spread": 0.0008,
+        "importance_concentration": 0.06175
+      },
+      "seconds": 361.8
+    },
+    {
+      "dataset": "micro-mass",
+      "n": 571,
+      "p": 400,
+      "circular": {
+        "max_abs_corr": 0.40746,
+        "max_mutual_info": 0.14971,
+        "best_single_auc": 0.65,
+        "best_stump": 0.43254,
+        "linear_accuracy": 0.51492,
+        "linear_minus_forest": -0.19085,
+        "linear_minus_boosting": -0.147,
+        "family_spread": -0.19085,
+        "importance_concentration": 0.12202
+      },
+      "honest": {
+        "max_abs_corr": 0.49483,
+        "max_mutual_info": 0.46056,
+        "best_single_auc": 0.76803,
+        "best_stump": 0.17864,
+        "linear_accuracy": 0.75312,
+        "linear_minus_forest": -0.11027,
+        "linear_minus_boosting": -0.09452,
+        "family_spread": -0.11027,
+        "importance_concentration": 0.08355
+      },
+      "seconds": 180.2
+    },
+    {
+      "dataset": "libras",
+      "n": 360,
+      "p": 90,
+      "circular": {
+        "max_abs_corr": 0.69001,
+        "max_mutual_info": 0.36442,
+        "best_single_auc": 0.852,
+        "best_stump": 0.56667,
+        "linear_accuracy": 0.94167,
+        "linear_minus_forest": 0.10833,
+        "linear_minus_boosting": 0.10556,
+        "family_spread": 0.10556,
+        "importance_concentration": 0.18708
+      },
+      "honest": {
+        "max_abs_corr": 0.28021,
+        "max_mutual_info": 0.76608,
+        "best_single_auc": 0.73518,
+        "best_stump": 0.125,
+        "linear_accuracy": 0.76111,
+        "linear_minus_forest": -0.06389,
+        "linear_minus_boosting": -0.03889,
+        "family_spread": -0.06389,
+        "importance_concentration": 0.10166
+      },
+      "seconds": 79.7
+    }
+  ]
+}
