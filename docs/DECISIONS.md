@@ -373,11 +373,11 @@ Headline numbers, which are misleading without the names:
 | rank | 12/24 | 1/29 |
 | `fail` on published label | 0/30 | 22/30 |
 
-Sixteen of the thirty are `fri_c*` Friedman synthetic benchmarks, whose labels
+Fifteen of the thirty are `fri_c*` Friedman synthetic benchmarks, whose labels
 are analytic functions of the features by construction. `puma32H`, `kin8nm` and
 `bank8FM` are simulator outputs. The composite's 22 `fail` verdicts are
 therefore mostly *correct detections* on genuinely feature-derived targets, and
-the default's clean 0/30 means it missed all sixteen.
+the default's clean 0/30 means it missed all fifteen.
 
 Two conclusions, and the second was nearly a published error:
 
@@ -395,10 +395,15 @@ synthetic versus externally recorded. Reported as-is it would be an
 overreach, and every composite claim in the paper is already scoped to the
 suite it was measured on, so the submission is not wrong without it.
 
-The follow-up value is high: sixteen non-planted feature-derived targets is
-five times the real-world evidence the paper currently has, and the default
-rule's miss on all sixteen is a sharper statement of its envelope than any
+The follow-up value is high: fifteen non-planted feature-derived targets is five times the real-world evidence the paper currently has, and the default
+rule's miss on all fifteen is a sharper statement of its envelope than any
 planted family.
+
+**Update (revision).** Reported in Sect. 4.4 with the provenance split taken
+from the OpenML names: of the composite's 22 `fail` verdicts, 15 are labels
+generated from the features by design (fourteen `fri_c*` and `puma32H`). The
+suite's manifest carries the released detector's hash, so it is also the
+held-out test of the released code that the first tranche cannot be.
 
 ---
 
@@ -417,9 +422,8 @@ Decisions taken in response to the reviews:
    wrong-column cases, and drop "never selects a wrong column". The R2R says why
    the numbers moved; the paper body does not carry revision history.
 3. **Settings overstated.** The paper said group-disjoint folds and repeated
-   seeds. Corrected to what ran, and measured the consequence (phase 64) instead
-   of rerunning everything with more seeds, which would have changed numbers the
-   reviewers did not question.
+   seeds. Corrected to what ran, and measured the consequence with five independent
+   draws (phase 64).
 4. **Deepchecks.** Implemented its FeatureLabelCorrelation check through
    ppscore with the documented default cut of 0.8, not installed Deepchecks
    itself, to keep the dependency set small. Method stated in phase 65.

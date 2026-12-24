@@ -91,8 +91,8 @@ performed worse than the shipped one-sided default, and was reverted --- which
 is the outcome the holdout was built to produce. The shipped detector therefore
 does not hash to the value the manifest recorded, and the flag correctly says
 so. What the manifest actually pre-registers is the *suite*: `ids_sha256` is
-unchanged, and `git log` on the manifest shows it committed before any result
-file existed.
+unchanged, and the manifest's `created_utc` precedes the `generated_at_utc` of
+every result file.
 
 `--evaluate` overwrites `frozen_results.json` in place, so both runs are kept:
 
@@ -105,10 +105,10 @@ file existed.
 exactly this reason: a variant run left in place would otherwise contradict
 the manuscript with nothing to catch it.
 
-The manifest was committed before evaluation. `git log` on
-`outputs/phase43/frozen_manifest.json` shows that commit preceding any result
-file, which is the only durable evidence that the suite was not chosen after
-seeing how it scored.
+The manifest was written before evaluation: its `created_utc` (2026-08-20
+03:46 UTC) precedes the first result file (04:54 UTC). Phase 58 below repeats
+the test with a manifest whose detector hash is that of the released
+`scripts/leakguard.py`, and `verify_claims.py` checks both hashes.
 
 ## What the numbers should be
 
@@ -273,3 +273,19 @@ leaked, so the paired rate excludes it alone.
 
 Afterwards `python artifact/verify_claims.py` should report every claim as ok.
 
+## Phase 58 — a second hashed suite, with the released detector
+
+```
+python scripts/phase58_second_sealed_tranche.py --evaluate --workers 10
+```
+
+Selects the next 30 OpenML datasets by the phase 43 rule, excluding every id
+already used. `outputs/phase58/second_manifest.json` records hashes of the
+identifier list and of the released `scripts/leakguard.py`, written before any
+label was built; `second_results.json` holds both rules' verdicts on the
+published labels and on the six constructed recipes. The default rule fails no
+published label and gives paired detections on 23 and 21 of 24 entries for the
+two panel recipes. The composite fails 22 of the 30 published labels; 15 of
+those are labels generated from the features by design (fourteen `fri_c*`
+Friedman functions and `puma32H`). Sect. 4.4 of the paper reports these
+numbers, and `verify_claims.py` checks them.

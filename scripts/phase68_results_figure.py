@@ -5,6 +5,8 @@
     constructed label, with the warn and fail cuts.
 (b) Power: share of runs returning `fail` against the variance the composite
     explains, k = 5, p = 30, three sample sizes (phase 63).
+(c) Detection rate by leak recipe on the 30 hashed datasets, default rule
+    against the composite (phase 67; the numbers of Table 2).
 
 Run:  python scripts/phase68_results_figure.py
 Writes paper/acm/figs/fig_results.pdf (and .png)
@@ -34,8 +36,8 @@ def main() -> int:
     FIG.mkdir(parents=True, exist_ok=True)
     plt.rcParams.update({"font.size": 8, "font.family": "serif",
                          "axes.spines.top": False, "axes.spines.right": False})
-    fig, (a, b) = plt.subplots(1, 2, figsize=(6.6, 2.35),
-                               gridspec_kw={"width_ratios": [1, 1.15]})
+    fig, (a, b, c) = plt.subplots(1, 3, figsize=(7.4, 2.25),
+                                  gridspec_kw={"width_ratios": [1, 1.1, 0.95]})
 
     pub, con = ratios()
     rng = np.random.default_rng(0)
@@ -70,12 +72,28 @@ def main() -> int:
                mfc="white" if n == 500 else "0.15", label=f"$n={n:,}$".replace(",", "{,}"))
     b.set_xlim(1.01, 0.49)
     b.set_xticks([1.0, 0.9, 0.8, 0.7, 0.6, 0.5])
-    b.set_xlabel("share of label variance the composite explains ($R^2$)")
+    b.set_xlabel("variance the composite explains ($R^2$)")
     b.set_ylabel("share of runs that fail")
     b.set_title("(b) power, $k=5$, $p=30$", fontsize=8, loc="left")
     b.legend(frameon=False, fontsize=7, loc="upper right")
     b.set_ylim(-0.03, 1.03)
-    fig.tight_layout(w_pad=1.4)
+
+    fam = json.loads((ROOT / "outputs/phase67/sensitivity_specificity.json").read_text())["sealed_30"]
+    recipes = [("equal", "unit $z$-sum"), ("weighted", "random $z$-sum"),
+               ("narrow", "two columns"), ("quadratic", "squared $z$"),
+               ("interaction", "pair products"), ("rank", "rank sum")]
+    ys = np.arange(len(recipes))[::-1]
+    h = 0.38
+    for off, rule, face in ((h / 2, "default", "0.25"), (-h / 2, "composite", "white")):
+        rates = [fam[rule][k]["sensitivity"]["rate"] for k, _ in recipes]
+        c.barh(ys + off, rates, height=h, color=face, edgecolor="0.15", lw=0.6, label=rule)
+    c.axhline(3.5, color="0.6", lw=0.6, ls=":")
+    c.set_yticks(ys); c.set_yticklabels([lab for _, lab in recipes])
+    c.set_xlim(0, 1.0); c.set_xticks([0, 0.5, 1.0])
+    c.set_xlabel("constructed labels that fail")
+    c.set_title("(c) hashed 30, by recipe", fontsize=8, loc="left")
+    c.legend(frameon=False, fontsize=6.5, loc="center right", bbox_to_anchor=(1.07, 0.565), handlelength=1.0, handletextpad=0.4, borderaxespad=0.1)
+    fig.tight_layout(w_pad=1.0)
     fig.savefig(FIG / "fig_results.pdf", bbox_inches="tight")
     fig.savefig(FIG / "fig_results.png", dpi=220, bbox_inches="tight")
     print(f"published n={len(pub)}  constructed n={len(con)}  wrote {FIG/'fig_results.pdf'}")

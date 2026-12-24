@@ -54,6 +54,7 @@ definitions, or a named confound.
 | Externally recorded labels | 27 decidable, **0** fail (Wilson 95% upper limit 12.5%) | `outputs/phase70/` |
 | Separation AUC, constructed vs published | calibrated ratio **0.959** on the 40 decidable entries; best existing check 0.827 | `outputs/phase70/` |
 | 30 datasets hashed before any label was built | default rule: verdict on 21, 18 of 21 detected, 0 published fails; composite catches every quadratic and interaction leak | `outputs/phase43/`, `outputs/phase67/` |
+| A second 30, hashed with the released detector before any label was built | default rule: **0** published fails; paired detections on 23 and 21 of 24 for the panel recipes | `outputs/phase58/` |
 | Localisation and removal, 150 controlled cases | precision **0.999**, recall **0.952**, exact set in 126; leak removed and signal kept in **142/150** | `outputs/phase39/` |
 | Localiser against L1, permutation, impurity, mutual information | equal ranking to L1, precision 0.999 against 0.635 | `outputs/phase62/` |
 | Power, Gaussian features | every run fails while the composite explains 99% of the label | `outputs/phase63/` |

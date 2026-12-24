@@ -24,5 +24,6 @@ When two classes seem to fit, pick the one the documentation states most
 directly, and say so in the reason. Rows with no OpenML description are
 scikit-learn datasets; use the scikit-learn documentation or the UCI page.
 
-When you are done, save the file and tell Claude. It will compute Cohen's
-kappa against the first rating and list every disagreement for discussion.
+When you are done, save the file and run
+`python docs/second_rater/kappa.py`. It computes Cohen's kappa against the
+first rating and lists every disagreement for discussion.
